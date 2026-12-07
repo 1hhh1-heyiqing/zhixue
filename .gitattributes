@@ -1,0 +1,10 @@
+# 默认 LF：shell 脚本和 nginx 配置在 Linux 上跑，带 CRLF 会直接坏掉
+* text=auto eol=lf
+
+# Windows 批处理必须 CRLF
+*.bat text eol=crlf
+
+# 二进制不进文本转换
+*.png binary
+*.jpg binary
+*.pdf binary

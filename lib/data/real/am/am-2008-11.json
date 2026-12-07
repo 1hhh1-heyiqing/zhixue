@@ -1,0 +1,910 @@
+{
+ "slug": "am-2008-11",
+ "year": 2008,
+ "session": "下",
+ "title": "2008年11月 网络工程师 上午卷（综合知识）真题",
+ "source": "2008年下半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "计算机内存一般分为静态数据区、代码区、栈区和堆区，若某指令的操作数之一采用立即数寻址方式，则该操作数位于 （ ） 。",
+   "options": [
+    "静态数据区",
+    "代码区",
+    "栈区",
+    "堆区"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "计算机在进行浮点数的相加（减）运算之前先进行对阶操作，若 x 的阶码大于 y 的阶码，则应将 （ ） 。",
+   "options": [
+    "x 的阶码缩小至与 y 的阶码相同，且使 x 的尾数部分进行算术左移。",
+    "x 的阶码缩小至与 y 的阶码相同，且使 x 的尾数部分进行算术右移。",
+    "y 的阶码扩大至与 x 的阶码相同，且使 y 的尾数部分进行算术左移。",
+    "y 的阶码扩大至与 x 的阶码相同，且使 y 的尾数部分进行算术右移。"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "在 cpu 中， （ ） 可用于传送和暂存用户数据，为 alu 执行算术逻辑运算提供工作区。",
+   "options": [
+    "程序计数器",
+    "累加寄存器",
+    "程序状态寄存器",
+    "地址寄存器"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "关于在 i/o 设备与主机间交换数据的叙述， （ ） 是错误的。",
+   "options": [
+    "中断方式下，cpu 需要执行程序来实现数据传送任务。",
+    "中断方式和 dma 方式下，cpu 与 i/o 设备都可同步工作。",
+    "中断方式和 dma 方式中，快速 i/o 设备更适合采用中断方式传递数据。",
+    "若同时接到 dma 请求和中断请求，cpu 优先响应 dma 请求。"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "cache 用于存放主存数据的部分拷贝，主存单元地址与 cache 单元地址之间的转换方式由 （ ） 完成。",
+   "options": [
+    "硬件",
+    "软件",
+    "用户",
+    "程序员"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "若一个项目由 9 个主要任务构成，其计划图（如下图所示）展示了任务之间的前后关系以及每个任务所需天数，该项目的关键路径是 （1） ，完成项目所需要的最短时间是 （2） 天。",
+   "options": [
+    "a→b→c→d→i",
+    "a→b→c→e→i",
+    "a→b→c→f→g→i",
+    "a→b→c→f→h→i"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "若一个项目由 9 个主要任务构成，其计划图（如下图所示）展示了任务之间的前后关系以及每个任务所需天数，该项目的关键路径是 （1） ，完成项目所需要的最短时间是 （2） 天。",
+   "options": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "软件能力成熟度模型（cmm）将软件能力成熟度自低到高依次划分为初试级、可重复级、定义级、管理级和优化级，其中 （ ） 对软件过程和产品都有定量的理解与控制。",
+   "options": [
+    "可重复级和定义级",
+    "定义级和管理级",
+    "管理级和优化级",
+    "定义级、管理级和优化级"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "iso/iec 9126 软件质量模型中第一层定义了六个质量特性，并为各质量特性定义了相应的质量子特性，子特性 （ ） 属于可靠性质量特性。",
+   "options": [
+    "准确性",
+    "易理解性",
+    "成熟性",
+    "易学性"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "李某在《电脑与编程》杂志上看到张某发表的一组程序，颇为欣赏，就复印了一百份作为程序设计辅导材料发给了学生。李某又将这组程序逐段加以评析，写成评论文章后投到《电脑编程技巧》杂志上发表。李某的行为 （ ） 。",
+   "options": [
+    "侵犯了张某的著作权，因为其未经许可，擅自复印张某的程序。",
+    "侵犯了张某的著作权，因为在评论文章中全文引用了发表的程序。",
+    "不侵犯张某的著作权，其行为属于合理使用。",
+    "侵犯了张某的著作权，因为其擅自复印，又在其发表的文章中全文引用了张某的程序。"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "光纤分为单模光纤与多模光纤，这两种光纤的区别是 （ ） 。",
+   "options": [
+    "单模光纤的纤芯大，多模光纤的纤芯小。",
+    "单模光纤比多模光纤采用的波长长。",
+    "单模光纤的传输频带窄，而多模光纤的传输频带宽。",
+    "单模光纤的光源采用发光二极管（light emitting diode），而多模光纤的光源采用激光二极管（laser diode）。"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "在光纤通信标准中，oc-3 的数据速率是 （ ） 。",
+   "options": [
+    "51mb/s",
+    "155mb/s",
+    "622mb/s",
+    "2488mb/s"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "下图所示是一种 （ ） 调制方式。",
+   "options": [
+    "ask",
+    "fsk",
+    "psk",
+    "dpsk"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "关于曼彻斯特编码，下面叙述中错误的是 （ ） 。",
+   "options": [
+    "曼彻斯特编码是一种双相码。",
+    "采用曼彻斯特编码，波特率是数据速率的 2 倍。",
+    "曼彻斯特编码可以自同步。",
+    "曼彻斯特编码效率高。"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "e1 信道的数据速率是 （1） ，其中的每个话音信道的数据速率是 （2） 。",
+   "options": [
+    "1.544mb/s",
+    "2.048mb/s",
+    "6.312mb/s",
+    "44.736mb/s"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "e1 信道的数据速率是 （1） ，其中的每个话音信道的数据速率是 （2） 。",
+   "options": [
+    "56kb/s",
+    "64kb/s",
+    "128kb/s",
+    "2048kb/s"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "在异步通信中，每个字符包含 1 位起始位、7 位数据位、1 位奇偶校验位和 1 位终止位。每秒钟传送 100个字符，则有效数据速率为 （ ） 。",
+   "options": [
+    "500b/s",
+    "600b/s",
+    "700b/s",
+    "800b/s"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "采用 crc 进行差错校验，声称多项式为 g(x)=x4+x+1，信息码字为 10110，则计算机的 crc 校验码是 （ ） 。",
+   "options": [
+    "0000",
+    "0100",
+    "0010",
+    "1111"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "采用海明码进行差错校验，信息码字为 1001011，为纠正一位错，则需要 （ ） 比特冗余位。",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "arp 协议数据单元封装在 （1） 中发送，icmp 协议数据单元封装在 （2） 中发送。",
+   "options": [
+    "ip 数据报",
+    "tcp 报文",
+    "以太帧",
+    "udp 报文"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "arp 协议数据单元封装在 （1） 中发送，icmp 协议数据单元封装在 （2） 中发送。",
+   "options": [
+    "ip 数据报",
+    "tcp 报文",
+    "以太帧",
+    "udp 报文"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "tcp 是互联网中的传输层协议，tcp 协议进行流量控制的方式是 （1） ，当 tcp 实体发出连接请求（syn）后，等待对方的 （2） 相应。",
+   "options": [
+    "使用停等 arq 协议",
+    "使用后退 n 帧 arq 协议",
+    "使用固定大小的滑动窗口协议",
+    "使用可变大小的滑动窗口协议"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "tcp 是互联网中的传输层协议，tcp 协议进行流量控制的方式是 （1） ，当 tcp 实体发出连接请求（syn）后，等待对方的 （2） 相应。",
+   "options": [
+    "syn",
+    "fin、ack",
+    "syn、ack",
+    "rst"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "rip 是一种基于 （1） 的路由协议，rip 规定，通路上经过的最大路由器数是 （2） 。",
+   "options": [
+    "链路状态算法",
+    "距离矢量算法",
+    "最短路径算法",
+    "最小费用算法"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "rip 是一种基于 （1） 的路由协议，rip 规定，通路上经过的最大路由器数是 （2） 。",
+   "options": [
+    "1024",
+    "512",
+    "16",
+    "8"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "在 ospf 网络中，路由器定时发出 hello 分组与特定的邻居进行联系，在默认情况下，如果 （ ） 没有收到这种分组，就认为对方不存在了。",
+   "options": [
+    "20 秒",
+    "30 秒",
+    "40 秒",
+    "50 秒"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "icmp 协议有多种控制报文。当网络中出现拥塞时，路由器发出 （ ） 报文。",
+   "options": [
+    "路由重定向",
+    "目标不可到达",
+    "源抑制",
+    "子网掩码请求"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "在 windows 中运行 （1） 命令后得到如下图所示的结果，该信息表明主机的以太网网卡 （2） ，图中 224.0.0.0 是 （3） 。",
+   "options": [
+    "ipconfig/renew",
+    "ping",
+    "netstat -r",
+    "nslookup"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "在 windows 中运行 （1） 命令后得到如下图所示的结果，该信息表明主机的以太网网卡 （2） ，图中 224.0.0.0 是 （3） 。",
+   "options": [
+    "ip 地址为 127.0.0.1，子网掩码为 255.255.255.0，默认网关为 127.0.0.1。",
+    "ip 地址为 102.217.115.132，子网掩码为 255.255.255.128。",
+    "ip 地址为 102.217.115.132，子网掩码为 255.255.255.255。",
+    "ip 地址为 255.255.255.255，子网掩码为 255.255.255.255。"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "在 windows 中运行 （1） 命令后得到如下图所示的结果，该信息表明主机的以太网网卡 （2） ，图中 224.0.0.0 是 （3） 。",
+   "options": [
+    "本地回路",
+    "默认路由",
+    "组播地址",
+    "私网地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在 windows server 2003 上启用 iis 6.0 提供 web 服务，创建一个 web 站点并将主页文件 index.asp 拷贝到该 web 站点的主目录下。在客户机的浏览器地址栏内输入网站的域名后提示没有权限访问网站，则可能的原因是 （ ） 。",
+   "options": [
+    "没有重新启动 web 站点。",
+    "没有在浏览器上指定该 web 站点的服务端口 80。",
+    "没有将 index.asp 添加到该 web 站点的默认启动文档中。",
+    "客户机安装的不是 windows 操作系统。"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "某 ip 网络连接如下图所示，主机 pc1 发出的一个全局广播消息，无法收到该广播消息的是 （ ） 。",
+   "options": [
+    "pc2",
+    "pc3",
+    "pc4",
+    "pc5"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "用 linux ls –al 命令列出下面的文件列表， （ ） 是块设备文件。",
+   "options": [
+    "drwx------ 1 hel users 1024 sep 10 08:10 aaa",
+    "-rw------- 2 hel –s users 56 sep 09 11:05 bbb",
+    "brw------- 2 hel s users 56 sep 09 11:05 ccc",
+    "lrwx------ 1 hel users 2024 sep 12 08:12 ddd"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "为保证在启动 linux 服务器时自动启动 dhcp 进程，应在 （ ） 文件中将配置项 dhcpd=no 改为dhcpd=yes。",
+   "options": [
+    "/etc/rc.d/rc.inet1",
+    "/etc/rc.d/rc.inet2",
+    "/etc/dhcpd.conf",
+    "/etc/rc.d/rc.s"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "在 linux 操作系统中，存放有主机名及对应 ip 地址的文件是 （ ） 。",
+   "options": [
+    "/etc/hostname",
+    "/etc/hosts",
+    "/etc/resolv.conf",
+    "/etc/networks"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "windows 操作系统下可以通过安装 （ ） 组件来提供 ftp 服务。",
+   "options": [
+    "iis",
+    "ie",
+    "outlook",
+    "apache"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "windows 系统下，通过运行 （ ） 命令可以打开 windows 管理控制台。",
+   "options": [
+    "regedit",
+    "cmd",
+    "mmc",
+    "mfc"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "在 windows server 2003 下若选择安全登录，则首先需要按 （ ） 组合键。",
+   "options": [
+    "shift+alt+esc",
+    "ctrl+alt+tab",
+    "ctrl+shift",
+    "ctrl+alt+del"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "为了防止电子邮件中的恶意代码，应该用 （ ） 方式阅读电子邮件。",
+   "options": [
+    "纯文本",
+    "网页",
+    "程序",
+    "会话"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "下面有关 dns 的说法中错误的是 （ ） 。",
+   "options": [
+    "主域名服务器运行域名服务器软件，有域名数据库",
+    "辅助域名服务器运行域名服务器软件，但是没有域名数据库",
+    "转发域名服务器负责非本地域名的本地查询",
+    "一个域有且只有一个主域名服务器"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "常用对称加密算法不包括 （ ） 。",
+   "options": [
+    "des",
+    "rc-5",
+    "idea",
+    "rsa"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "数字签名功能不包括 （ ） 。",
+   "options": [
+    "防止发送方的抵赖行为",
+    "发送方身份确认",
+    "接收方身份确认",
+    "保证数据的完整性"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "“tcp syn flooding”建立大量处于半连接状态的 tcp 连接，其攻击目标是网络的 （ ） 。",
+   "options": [
+    "保密性",
+    "完整性",
+    "真实性",
+    "可用性"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "tcp/ip 在多个层次引入了安全机制，其中 tls 协议位于 （ ） 。",
+   "options": [
+    "数据链路层",
+    "网络层",
+    "传输层",
+    "应用层"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "计算机感染特洛伊木马后的典型现象是 （ ） 。",
+   "options": [
+    "程序异常退出",
+    "有未知程序试图建立网络连接",
+    "邮箱被垃圾邮件填满",
+    "windows 系统黑屏"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "osi 定义的网络管理包括配置管理、故障管理、性能管理、计费管理和安全管理五大功能，下列操作中属于配置管理的是 （ ） 。",
+   "options": [
+    "网络管理者通过 getrequest 获得当前处理的消息数量",
+    "网络管理者通过 getrequest 获得计费参数",
+    "网络管理者通过 setrquest 更改系统的 log 级别",
+    "网管代理通过 trap 发送故障消息"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "下列安全协议中， （ ） 能保证交易双方无法抵赖。",
+   "options": [
+    "set",
+    "https",
+    "pgp",
+    "moss"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "windows server 2003 中的 iis 为 web 服务提供了许多选项，利用这些选项可以更好第配置 web 服务的性能、行为和安全等。如下图所示属性页中，“限制网络带宽”选项属于 （ ） 选项卡。",
+   "options": [
+    "http 头",
+    "性能",
+    "主目录",
+    "文档"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "windows server 2003 中能够发送 snmp 请求报文并能对 snmp 报文进行解析的服务为 （1） ；用以监听被管主机发送来的陷入报文的服务为 （2） 。",
+   "options": [
+    "nmp service",
+    "task scheduler",
+    "terminal services",
+    "snmp trap service"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "windows server 2003 中能够发送 snmp 请求报文并能对 snmp 报文进行解析的服务为 （1） ；用以监听被管主机发送来的陷入报文的服务为 （2） 。",
+   "options": [
+    "snmp service",
+    "task scheduler",
+    "terminal services",
+    "snmp trap service"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "使用 （ ） 协议远程配置交换机。",
+   "options": [
+    "telnet",
+    "ftp",
+    "http",
+    "ppp"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "一个 b 类网络的子网掩码为 255.255.192.0，则这个网络被划分成了 （ ） 个子网。",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "使用 cidr 技术把 4 个网络 100.100.0.0/18、100.100.64.0/18、100.100.128.0/18 和 100.100.192.0/18汇聚成一个超网，得到的地址是 （ ） 。",
+   "options": [
+    "100.100.0.0/16",
+    "100.100.0.0/18",
+    "100.100.128.0/18",
+    "100.100. 64.0/18"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "某公司网络的地址是 202.110.128.0/17，下面的选项中， （ ） 属于这个网络。",
+   "options": [
+    "202.110.44.0/17",
+    "202.110.162.0/20",
+    "202.110.144.0/16",
+    "202.110.24.0/20"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "私网地址用于配置公司内部网络，下面选项中， （ ） 属于私网地址。",
+   "options": [
+    "128.168.10.1",
+    "10.128.10.1",
+    "127.10.0.1",
+    "172.15.0.1"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "以下给出的地址中，不属于网络 222.15.64.0/20 的主机地址是 （ ） 。",
+   "options": [
+    "222.15.78.17",
+    "222.15.79.16",
+    "222.15.88.15",
+    "222.15.65.18"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "通过交换机连接的一组工作站 （ ） 。",
+   "options": [
+    "组成一个冲突域，但不是一个广播域",
+    "组成一个广播域，但不是一个冲突域",
+    "既是一个冲突域，又是一个广播域",
+    "既不是冲突域，也不是广播域"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "利用交换机可以把网络划分成多个虚拟局域网（vlan）。一般情况下，交换机默认的 vlan 是 （ ） 。",
+   "options": [
+    "vlan0",
+    "vlan1",
+    "vlan10",
+    "vlan1024"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "在 tcp/ip 网络中，为各种公共服务保留的端口号范围是 （ ） 。",
+   "options": [
+    "1～255",
+    "256~1023",
+    "1~1023",
+    "1024~65535"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "交换机命令 switcha(vlan)#vtp pruning 的作用是 （ ） 。",
+   "options": [
+    "退出 vlan 配置模式",
+    "删除一个 vlan",
+    "进入配置子模式",
+    "启动路由修剪功能"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "路由器命令 r1(config)#ip routing 的作用是 （ ） 。",
+   "options": [
+    "显示路由信息",
+    "配置默认路由",
+    "激活路由器端口",
+    "启动路由配置"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "关于 ieee 802.3 的 csma/cd 协议，下面结论中错误的是 （ ） 。",
+   "options": [
+    "csma/cd 是一种解决访问冲突的协议",
+    "csma/cd 协议适用于所有的 802.3 以太网",
+    "在网络负载较小时，csma/cd 协议的通信效率很高",
+    "这种网络协议适合传输非实时数据"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "以下关于 ieee 802.3ae 标准的描述中，错误的是 （ ） 。",
+   "options": [
+    "支持 802.3 标准中定义的最小和最大帧长",
+    "支持 802.3ad 链路汇聚协议",
+    "使用 1310nm 单模光纤作为传输介质，最大段长可达 10 公里",
+    "使用 850nm 多模光纤作为传输介质，最大段长可达 10 公里"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "关于无线局域网，下面叙述中正确的是 （ ） 。",
+   "options": [
+    "802.11a 和 802.11b 都可以在 2.4ghz 频段工作",
+    "802.11b 和 802.11g 都可以在 2.4ghz 频段工作",
+    "802.11a 和 802.11b 都可以在 5ghz 频段工作",
+    "802.11b 和 802.11g 都可以在 5ghz 频段工作"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "ieee 802.11i 标准增强了 wlan 的安全性，下面关于 802.11i 的描述中，错误的是 （ ） 。",
+   "options": [
+    "加密算法采用高级数据加密标准 aes",
+    "加密算法采用对等保密协议 wep",
+    "用 802.1x 实现了访问控制",
+    "使用 tkip 协议实现了动态的加密过程"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "adsl 是一种宽带接入技术，这种技术使用的传输介质是 （ ） 。",
+   "options": [
+    "电话线",
+    "catv 电缆",
+    "基带同轴电缆",
+    "无线通信网"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "文档的编制在网络项目开发工作中占有突出的地位。下列有关网络工程文档的叙述中，不正确的是 （ ） 。",
+   "options": [
+    "网络工程文档不能作为检查项目设计进度和设计质量的依据",
+    "网络工程文档是设计人员在一定阶段的工作成果和结束标识",
+    "网络工程文档的编制有助于提高设计效率",
+    "按照规范要求生成一套文档的过程，就是按照网络分析与设计规范完成网络项目分析与设计的过程"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "在层次化网络设计中， （ ） 不是核心层交换机的设备选型策略。",
+   "options": [
+    "高速数据转发",
+    "高可靠性",
+    "良好的可管理性",
+    "实现网络的访问策略控制"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "下面关于网络系统设计原则的说法中，正确的是 （ ） 。",
+   "options": [
+    "网络设备应该尽量采用先进的网络设备，获得最高的网络性能",
+    "网络总体设计过程中，只需要考虑近期目标即可，不需要考虑扩展性",
+    "网络系统应采用开放标准和技术",
+    "网络需求分析独立于应用系统的需求分析"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "下面关于通信子网规划设计的说法中，错误的是 （ ） 。",
+   "options": [
+    "网络拓扑结构必须具有一定的灵活性，易于重新配置",
+    "层次化设计的好处是可以有效地将全局通信问题分解考虑",
+    "网络拓扑结构设计应避免因个别节点损坏而影响整个网络的正常运行",
+    "应用服务器应该放置在接入层"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "the usual way to ensure reliable delivery is to provide the （1） with some feedback about what is happening at the other end of the line. typically, the protocol calls for the receiver to send back special （2） frame bearing positive or negative （3） about the incoming frames.if the sender receives a positive acknowledgement about a frame, it knows the the frame has arrived safely. on the other hand, a negative acknowledgement means that something has gone wrong, and the frame must be transmitted again.an additional complication comes from the possibility that hardware troubles may cause a frame to （4） completely. in this case, the receiver will not react at all, since it has no any reason to react. it should be clear that a protocol in which the sender transmits a frame and then waits for an acknowledgement, positive or negative, will hang forever if a frame is ever lost due to, for example, （5） hardware.。",
+   "options": [
+    "receiver",
+    "controller",
+    "sender",
+    "customer"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "the usual way to ensure reliable delivery is to provide the （1） with some feedback about what is happening at the other end of the line. typically, the protocol calls for the receiver to send back special （2） frame bearing positive or negative （3） about the incoming frames.if the sender receives a positive acknowledgement about a frame, it knows the the frame has arrived safely. on the other hand, a negative acknowledgement means that something has gone wrong, and the frame must be transmitted again.an additional complication comes from the possibility that hardware troubles may cause a frame to （4） completely. in this case, the receiver will not react at all, since it has no any reason to react. it should be clear that a protocol in which the sender transmits a frame and then waits for an acknowledgement, positive or negative, will hang forever if a frame is ever lost due to, for example, （5） hardware.。",
+   "options": [
+    "data",
+    "controll",
+    "request",
+    "session"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "the usual way to ensure reliable delivery is to provide the （1） with some feedback about what is happening at the other end of the line. typically, the protocol calls for the receiver to send back special （2） frame bearing positive or negative （3） about the incoming frames.if the sender receives a positive acknowledgement about a frame, it knows the the frame has arrived safely. on the other hand, a negative acknowledgement means that something has gone wrong, and the frame must be transmitted again.an additional complication comes from the possibility that hardware troubles may cause a frame to （4） completely. in this case, the receiver will not react at all, since it has no any reason to react. it should be clear that a protocol in which the sender transmits a frame and then waits for an acknowledgement, positive or negative, will hang forever if a frame is ever lost due to, for example, （5） hardware.。",
+   "options": [
+    "application",
+    "connection",
+    "stream",
+    "acknowledgement"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "the usual way to ensure reliable delivery is to provide the （1） with some feedback about what is happening at the other end of the line. typically, the protocol calls for the receiver to send back special （2） frame bearing positive or negative （3） about the incoming frames.if the sender receives a positive acknowledgement about a frame, it knows the the frame has arrived safely. on the other hand, a negative acknowledgement means that something has gone wrong, and the frame must be transmitted again.an additional complication comes from the possibility that hardware troubles may cause a frame to （4） completely. in this case, the receiver will not react at all, since it has no any reason to react. it should be clear that a protocol in which the sender transmits a frame and then waits for an acknowledgement, positive or negative, will hang forever if a frame is ever lost due to, for example, （5） hardware.。",
+   "options": [
+    "vanish",
+    "vary",
+    "appear",
+    "incline"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "the usual way to ensure reliable delivery is to provide the （1） with some feedback about what is happening at the other end of the line. typically, the protocol calls for the receiver to send back special （2） frame bearing positive or negative （3） about the incoming frames.if the sender receives a positive acknowledgement about a frame, it knows the the frame has arrived safely. on the other hand, a negative acknowledgement means that something has gone wrong, and the frame must be transmitted again.an additional complication comes from the possibility that hardware troubles may cause a frame to （4） completely. in this case, the receiver will not react at all, since it has no any reason to react. it should be clear that a protocol in which the sender transmits a frame and then waits for an acknowledgement, positive or negative, will hang forever if a frame is ever lost due to, for example, （5） hardware.。",
+   "options": [
+    "acting",
+    "working",
+    "malfunctioning",
+    "functioning"
+   ],
+   "answer": "C",
+   "why": ""
+  }
+ ]
+}

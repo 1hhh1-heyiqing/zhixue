@@ -1,0 +1,60 @@
+{
+ "slug": "pm-2010-05",
+ "year": 2010,
+ "session": "上",
+ "title": "网络工程师（中级）2010 年上半年下午卷 · 真题 5 大题 75 分",
+ "source": "2010年上半年网络工程师下午真题（案例分析）.pdf",
+ "count": 5,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "试题一（共 15 分）阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】 某校园网拓扑结构如图 1-1 所示。\n该网络中的部分需求如下：\n1．信息中心距图书馆 2 千米，距教学楼 300 米，距实验楼 200 米。\n2．图书馆的汇聚交换机置于图书馆主机房内，楼层设备间共 2 个，分别位于二层和四层，距图书馆主机房距\n离均大于 200 米，其中，二层设备间负责一、二层的计算机接入，四层设备间负责三、四、五层的计算机接入，\n各层信息点数如表 1-1 所示。\n3．所有计算机采用静态 ip 地址。\n4．学校网络要求千兆干线，百兆到桌面。\n5．信息中心有两条百兆出口线路，在防火墙上根据外网 ip 设置出口策略，分别从两个出口访问\ninternet 。\n6．信息中心共有多台服务器，通过交换机接入防火墙。\n7．信息中心提供的信息服务包括 web、ftp、数据库、流媒体等，数据流量较大，要求千兆接入。\n【问题 1】（4 分） 根据网络的需求和拓扑图，在满足网络功能的前提下，本着最节约成本的布线方式，\n传输介质 1 应采用 （1），传输介质 2 应采用 （2），传输介质 3 应采用 （3），传输介质 4 应采\n用 （4）\n（1）～（4）备选答案： a．单模光纤 b．多模光纤 c．基带同轴电\n缆 d．宽带同轴电缆 e．1 类双绞线 f．5 类双绞线\n【问题 2】（6 分） 学校根据网络需求选择了四种类型的交换机，其基本参数如表 1-2 所示。\n根据网络需求、拓扑图和交换机参数类型，在图 1-1 中，switch1 应采用 （5）类型交换机，switch2 应采\n用 （6）类型交换机，switch3 应采用 （7）类型交换机，switch4 应采用 （8）类型交换机。 根据\n需求描述和所选交换机类型，图书馆二层设备间最少需要交换机 （9）台，图书馆四层设备间最少需要交\n换机 （10）台。\n【问题 3】（3 分） 该网络采用核心层、汇聚层、接入层的三层架构。根据层次化网络设计的原则，数\n据包过滤、协议转换应在 （11）层完成。（12）层提供高速骨干线路，mac 层过滤和 ip 地址绑定应在 （13）\n层完成。\n【问题 4】（2 分） 根据该网络的需求，防火墙至少需要 （14）个百兆接口和 （15）个千兆接口。",
+   "figure": "/assets/figs/pm/pm-2010-05-c1.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "试题二（共 15 分）\n阅读以下说明，回答问题 1 至问题 5，将解答填入答题纸对应的解答栏内。\n【说明】在 linux 服务器中，inetd/xinetd 是 linux 系统中一个重要服务。\n【问题 1】（2 分） 下面选项中 （1）是 xinetd 的功能。\n（1）备选答案： a．网络服务的守护进程 b．定时任务的守护进程 c．负责配置网络接\n口 d．负责启动网卡\n【问题 2】（2 分） 默认情况下，xinetd 配置目录信息为：\ndrwxr-xr-x root root 4096 2009004-23 18:27 xinetd.d 则下列说法错误的是 （2）\n（2）备选答案：\na． root 用户拥有可执行权限。\nb．除 root 用户外，其它用户不拥有执行权限。\nc．root 用户拥有可写权限\nd．除 root 用户外，其它用户不拥有写权限。\n【问题 3】（4 分） 在 linux 系统中，inetd 服务的默认配置文件为 （3）\n（3）备选答案\na．/etc/inet.conf b．/etc/inetd.config c．/etc/inetd.conf d．/etc/inet.config\n在 linux 系统中，默认情况下，xinetd 所管理服务的配置文件存放在 （4）\n（4）备选答案：\na．/etc/xinetd/ b．/etc/xinetd.d/ c．/usr/etc/xinetd/ d．/usr/etc/xinetd.d/\n【问题 4】（4 分） 某 linux 服务器上通过 xinetd 来对各种网络服务进行管理，该服务器上提供 ftp 服务，\nftp 服务器程序文件为/usr/bin/ftpd，ftp 服务器的配置文件/etc/xinetd.d/ftp 内容如下所示，目前服务器\n属于开启状态：\nservice ftp\n{\nsocket-type =stream\nprotocol = （5）\nwait = no\nuser = root\nserver = （6）\nserver_args = -el\ndisable = no } 请完善该配置文件。\n（5）备选答案： a．tcp b．udp c．ip d．http\n(6) 备选答案： a．/usr/bin/ftpd b．ftpd c．ftp d．/bin/ftpd\n【问题 5】（3 分） xinetd 可使用 only_from，no_access 以及 access_time 等参数对用户进行访问控\n制。若服务器上 ftp 服务的配置信息如下所示：\nservice ftp {\n……\nonly_from = 192.168.3.0/24 172.16.0.0\nno_access = 172.16,{1,2}\naccess_times = 07:00-21:00\n……\n}\n则下列说法中错误的是 （7）\n。\n（7）备选答案：\na．允许 192.168.3.0/24 中的主机访问该 ftp 服务器\nb．172.16.3.0/24 网络中的主机可以访问该 ftp 服务器\nc．ip 地址为 172.16.x.x 的主机可以连接到此主机，但地址属于 172.16.1.x、172.16.2.x 的则不能连\n接\nd．ftp 服务器可以 24 小时提供服务",
+   "figure": "/assets/figs/pm/pm-2010-05-c2.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "试题三（共 15 分） 阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n终端服务可以使客户远程操作服务器，windows server2003 中开启终端服务时需要分别安装终端服务的服\n务器端和客户端，图 3-1 为客户机 host1 连接终端服务器 server1 的网络拓扑示意图。\nhost1 和 server1 账户如表 3-1 所示。\n图 3-2 是 server1“系统属性”的“远程”选项卡，图 3-3 是 server1“rdp-tcp 属性”的“环境”\n选项卡，图 3-4 为 host1 采用终端服务登录 server1 的用户登录界面。\n此外，在 server1 中为了通过日志了解每个用户的行踪，把“d:\\tom\\note.bat”设置成用户的登录脚本，\n通过脚本中的配置来记录日志。\n【问题 1】（3 分） 默认情况下，rdu2 对终端服务具有 （1）和 （2） 权限。\n（1）、（2）备选答案： a．完全控制 b．用户访问 c．来宾访问 d．特别权限\n【问题 2】（7 分） 将 rdu2 设置为 server1 的终端服务用户后，在 host1 中登录 server1 时，图 3-4 中“计\n算机”栏应填入 （3） ；“用户名”栏应填入 （4）\n此时发现 host1 不能远程登录终端服务器，可能原因是 （5）\n【问题 3】（2 分） 在图 3-3“程序路径和文件名”栏中应输入 （6）\n【问题 4】（3 分） note.bat 脚本文件如下：\ntime /t>>note.log\nnetstat –n –p tcp︱find“:3389”>>note.log\nstart explorer\n第一行代码用于记录用户登录的时间，“time /t”的意思是返回系统时间，使用符号“>>”把这个时间记入\n“note.log”作为日志的时间字段。请解释下面命令的含义。\nnetstat –n –p tcp︱find“:3389”>>note.log",
+   "figure": "/assets/figs/pm/pm-2010-05-c3.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "试题四（共 15 分）\n阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n在 windows sever 2003 系统中，用户分为本地用户和域用户，本地用户的安全策略用“本地安全策略”设置，\n域用户的安全策略通过活动目录管理。\n【问题 1】（2 分） 在“本地安全设置”中启用了“密码必须符合复杂性要求”功能，如图 4-1 所示，\n则用户“abc”可以采用的密码是 （1）\n（1）备选答案： a．abc007 b．dee#3 c．test123 d．adsjfs\n【问题 2】（4 分） 在“本地安全设置”中,用户账户锁定策略如图 4-2 所示，当 3 次无效登录后，用户\n账户被锁定的实际时间是 （2）如果“账户锁定时间”设置为 0，其含义为 （3）\n（2）备选答案： a．30 分钟 b．10 分钟 c．0 分钟 d．永久锁定\n（3）备选答案： a．账户将一直锁定，直到管理员明确解除对它的锁定\nb．账户将永久锁定，无法使用\nc．账户锁定时间无效\nd．账户锁定时间由锁定计数器复位时间决定\n【问题3】（3分） 在windows sever 2003 中活动目录必须安装在 （4）分区上，并且需要有 （5）\n服务的支持。 （4）备选答案： a．ntfs b．fat32 c．fat16 d．ext2\n（5）备选答案： a．web b．dhcp c．iis d．dns\n【问题 4】（6 分） 在 windows sever 2003 中活动目录中，用户分为全局组（global groups）、域本\n地组（domain local groups）和通用组（universal groups）。全局组的访问权限是 （6），域本地组\n的访问权限是 （7），通用组的访问权限是 （8）\n（6）~（8）备选答案：\na．可以授予多个域中的访问权限\nb．可以访问域林中的任何资源\nc．只能访问本地域中的资源",
+   "figure": "/assets/figs/pm/pm-2010-05-c4.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "name": "案例五",
+   "stem": "试题五（共 15 分）阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n某单位网络内部部署有 ipv4 主机和 ipv6 主机，该单位计划采用 isatap 隧道技术实现两类主机的通信，其网\n络拓扑结构如图 5-1 所示，路由器 r1、r2、r3 通过串口经 ipv4 网络连接，路由器 r1 连接 ipv4 网络，路由器\nr3 连接 ipv6 网段。通过 isatap 隧道将 ipv6 的数据包封装到 ipv4 的数据包中，实现 pc1 和 pc2 的数据传输。\n【问题 1】（2 分）\n双栈主机使用 isatap 隧道时，ipv6 报文的目的地址和隧道接口的 ipv6 地址都要采用特殊的 isatap 地址。\n在 isatap 地址中，前 64 位是向 isatap 路由器发送请求得到的，后 64 位中由两部分构成，其中前 32 位\n是 （1），后 32 位是 （2）\n（1）备选答案： a．0:5efe b．5efe:0 c．ffff:ffff d．0:0\n（2）备选答案： a．ipv4 广播地址 b．ipv4 组播地址 c．ipv4 单播地址\n【问题 2】（6 分） 根据网络拓扑和需求说明，完成路由器 r1 的配置。\nr1(config)# interface serial 1/0\nr1(config-if)# ip address （3） 255.255.255.0 (设置串口地址)\nr1(config-if)#no shutdown (开启串口)\nr1(config)# interface fastetherne0/0\nr1(config-if)#ip address （4）255.255.255.0 (设置以太口地址)\nr1(config-if)#exit\nr1(config)#router ospf 1\nr1(config-router)#network 192.0.0.1 （5）area 0\nr1(config-router)#network 192.1.1.1 （6）area 0\n【问题 3】（6 分） 根据网络拓扑和需求说明，解释路由器 r3 的 isatap 隧道配置。\n……\nr3(config)#interface tunnel 0 （7）\nr3(config-if)# ipv6 address 2001:da8:8000:3::/64 eui-64 为 tunnel 配置 ipv6 地址\nr3(config-if)#no ipv6 nd suppress-ra 启用了隧道口的路由器广播\nr3(config-if)#tunnel source s1/0 （8）\nr3(config-if)#tunnel mode ipv6ip isatap （9）\n【问题 4】（1 分）实现 isatap。需要在 pc1 进行配置，请完成下面的命令。\nc:/>netsh interface ipv6 isatap set router （10）",
+   "figure": "/assets/figs/pm/pm-2010-05-c5.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  }
+ ]
+}

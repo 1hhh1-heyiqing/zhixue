@@ -1,0 +1,50 @@
+{
+ "slug": "pm-2019-05",
+ "year": 2019,
+ "session": "上",
+ "title": "网络工程师（中级）2019 年上半年下午卷 · 真题 4 大题 75 分",
+ "source": "2019年上半年网络工程师下午真题（案例分析）.pdf",
+ "count": 4,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "试题一、阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n某企业分支与总部组网方案如图 1-1 所示，企业分支网络规划如表 1-1 所示。\n企业分支与总部组网说明：\n1. 企业分支采用双链路接入 Internet，其中 ADSL 有线链路作为企业分支的主 Internet 接口； 3G/LTE Cellular\n无线链路作为企业分支的备用 Internet 接口。\n2. 指定 Router1 作为企业出口网关，由 Router1 为企业内网用户分配 IP 地址。\n3. 在Router1上配置缺省路由，使企业分支内网的流量可以通过xDSL和 3G/LTE Cellular无线链路访问Internet。\n4. 企业分支与总部之间的 3G/LTE Cellular 无线链路采用加密传输。\n【问题 1】（每空 2 分，共 4 分）\n依据组网方案，为企业分支 Router1 配置互联网接口板卡，应该在是（ 1 ）和（ 2 ）单板中选择配置。\n（1） ～ （2）备选答案：\nA. xDSL B.以太 WAN C. 3G/LTE D. E3/T3\n【问题 2】（每空 2 分，共 6 分）\n在 Router1 上配置 DHCP 服务的命令片段如下所示，请将相关内容补充完整。\n[Huawei] dhcp enable\n[Huawei] interface vlanif 123\n[Huawei-Vlanif123] dhcp select global // （ 3 ）\n[Huawei-Vlanif123 ] quit\n[Huawei] ip（ 4 ）lan\n[Huawei-ip-pool-lan] gateway-list（ 5 ）\n[Huawei-ip-pool-lan] network 192.168.100.0 mask 24\n[Huawei-ip-pool-lan] quit\n【问题 3】（每空 1 分，共 6 分）\n在 Router1 配置上行接口的命令如下所示，请将相关内容补充完整。.\n#配置 NAT 地址转换\n[Huawei] acl number 3002\n[Huawei-acl-adv-3002] rule 5 permit ip source 192.168.100.0 0.0.0.255\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n[Huawei-acl-adv-3002] quit\n[Huawei] interface virtual-template 10 // （ 6 ）\n[Huawei-Virtual-Template 10] ip address ppp-negotiate\n[Huawei-Virtual-Template 10] nat outbound （ 7 ）\n[Huawei-Virtual-Template 10] quit\n#配置 ATM 接口\n[Huawei] interface atm 1/0/0\n[Huawei-Atm1/0/0] pvc voip 1/35 //创建 PVC （ATM 虚电路）\n[Huawei-atm-pvc-Atm1/0/0-1/35-voip] map ppp virtual-template 10 //配置 PVC 上的 PPPoA 映射\n[Huawei-atm-pvc-Atm1/0/0-1/35-voip] quit\n[Huawei-Atm1/0/0] standby interface cellular 0/0/0 // （ 8 ）\n[Huawei-Atm1/0/0] quit\n#配置 APN 与网络连接方式\n[Huawei] apn profile 3gprofile\n[Huawei-apn-profile-3gprofile] apn wcdma\n[Huawei-apn-profile-3gprofile] quit\n[Huawei] interface cellular 0/0/0\n[Huawei-Cellular0/0/0] mode wcdma （ 9 ） //配置 3G modem\n[Huawei-Cellular0/0/0] dialer enable-circular //使能轮询 DCC 功能\n[Huawei-Cellular0/0/0] apn-profile （ 10 ） //配置 3G Cellular 接口绑定 APN 模板\n[Huawei-Cellular0/0/0] shutdown\n[Huawei-Cellular0/0/0] undo shutdown\n[Huawei-Cellular0/0/0] quit\n#配置轮询 DCC 拨号连接\n[Huawei] dialer-rule\n[Huawei-dialer-rule] dialer-rule 1 ip permit\n[Huawei-dialer-rule] quit\n[Huawei] interface cellular 0/0/0\n[Huawei-Cellular0/0/0] link-protocol ppp\n[Huawei-Cellular0/0/0] ip address ppp-negotiate\n[Huawei-Cellular0/0/0] dialer-group 1\n[Huawei-Cellular0/0/0] dialer timer idle （ 11 ）\n[Huawei-Cellular0/0/0] dialer number *99#\n[Huawei-Cellular0/0/0] nat outbound 3002\n[Huawei-Cellular0/0/0] quit\n【问题 4】（每空 2 分，共 4 分）\n在现有组网方案的基础上，为确保分支机构与总部之间的数据传输安全，配置（ 12 ）协议，实现在网络层端对端\n的（ 13 ）。\n（12）备选答案：\nA. IPSec B. PPTP C. L2TP D. SSL",
+   "figure": "/assets/figs/pm/pm-2019-05-c1.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n（1）A\n（2）C\n\n问题2：\n（3）DHCP采用全局地址池方式\n（4）pool\n（5）192.168.100.1\n\n问题3：\n（6）创建虚拟接口\n（7）3002\n（8）配置 3G 接口为备份接口，优先级默认为 0\n（9）wcdma-only\n（10）3gprofile\n（11）100\n\n问题4：\n（12） A\n（13）数据加密传输及身份认证",
+   "why": "问题4：\n解析：从 OSI七层网络结构的角度来看：\n 在物理层采用防窃听技术来加强通信线路的安全；\n 在数据链路层使用通信保密技术进行链路加密，使用 L2TP、PPTP 来实现二层隧道通信；\n 在网络层采用防火墙来处理信息内外网络边界的流动，利用 IPSec建立透明的安全加密\n信道；\n 在传输层使用 SSL 对底层安全服务进行抽象和屏蔽；"
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "试题二、阅读以下说明，回答问题 1 至问题 3，将解答填入答题纸对应的解答栏内。\n【说明】\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n图 2-1 为某公司数据中心拓扑图，两台存储设备用于存储关系型数据库的结构化数据和文档、音视频等非结构化文\n档，规划采用的 RAID 组合方式如图 2-2、图 2-3 所示。\n【问题 1】（每空 1 分，共 6 分）\n图 2-2 所示的 RAID 方式是（1），其中磁盘 0 和磁盘 1 的 RAID 组成方式是（2）。 当磁盘 1 故障后，磁盘（3）故\n障不会造成数据丢失，磁盘（4）故障将会造成数据丢失。\n图 2-3 所示的 RAID 方式是（5），当磁盘 1 故障后，至少再有（6）块磁盘故障， 就会造成数据丢失。\n【问题 2】（每空 1.5 分，共 6 分）\n图 2-2 所示的 RAID 方式的磁盘利用率是（7） %，图 2-3 所示的 RAID 方式的磁盘利用率是（8）%。\n根据上述两种 RAID 组合方式的特性，结合业务需求，图（9）所示 RAID 适合存储安全要求高、小数量读写的关系\n型数据库；图（10）所示 RAID 适合存储空间利用率要求高、大文件存储的非结构化文档。\n【问题 3】（每空 2 分，共 8 分）\n该公司的 Web 系统频繁遭受 DDoS 和其他网络攻击，造成服务中断、数据泄露。图 2-4 为服务器日志片段，该攻击\n为（11），针对该攻击行为，可部署（12）设备进行防护；针对 DDoS （分布式拒绝服务）攻击，可采用（13）、\n（14）措施，保障 Web 系统正常对外提供服务。\n（11）备选答案：\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\nA.跨站脚本攻击 B. SQL 注入攻击\nC.远程命令执行 D. CC 攻击\n（12）备选答案：\nA.漏洞扫描系统 B.堡垒机\nC. Web 应用防火墙 D.入侵检测系统\n（13）～（14）备选答案：\nA.部署流量清洗设备 B.购买流量清洗服务\nC.服务器增加内存 D.服务器增加磁盘\nE.部署入侵检测系统 F.安装杀毒软件",
+   "figure": "/assets/figs/pm/pm-2019-05-c2.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n（1）RAID10\n（2）RAID1\n（3）2或者 3\n（4）0\n（5）RAID5\n（6）1\n\n问题2：\n（7）50\n（8）75\n（9）图 2-2\n（10）图 2-3\n\n问题3：\n（11）B\n（12）C\n（13）A\n（14）B 13-14可交换位置",
+   "why": "问题2：\n解析：\n小 io 的数据库类型操作，建议采用 RAID10,而大型文件存储，数据仓库，则从空间利用的\n角度，可以采用 RAID5"
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "试题三、阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n如图 3-1 所示在 Windows Server 2008 R2 网关上设置相应的 IPSec 策略，在 Windows Server 2008 R2 网关和第三\n方网关之间建立一条 IPSec 隧道，使得主机 A 和主机 B 之间建立起安全的通信通道。\n【问题 1】（每空 2 分，共 6 分）\n两台计算机通过 IPSec 协议通信之前必须先进行协商，协商结果称为 SA（Security Association）。IKE（Internet\nKey Exchange）协议将协商工作分为两个阶段，第一阶段协商（1）模式 SA （又称 IKE SA），新建一个安全的、\n经过身份验证的通信管道，之后在第二阶段中协商（2）模式 SA （又称 IPSec SA）后，便可以通过这个安全的信\n道来通信。使用（3）命令，可以查看协商结果。\n（1）～（2）备选答案\nA.主 B.快速 C.传输 D.信道\n（3）备选答案\nA. display ike proposal B. display ipsec proposal\nC. display ike sa D. display ike peer\n【问题 2】（每空 2 分，共 4 分）\n在 Windows Server 2008 R2 网关上配置 IPSec 策略，包括：创建 IPSec 策略、（4）、（5）以及进行策略指派 4\n个步骤。\n（4）～（5）备选答案\nA.配置本地安全策略 B.创建 IP 安全策略\nC.创建筛选器列表 D.设置账户密码策略\nE.配置隧道规则 F.构建组策略对象\n【问题 3】（每空 2 分，共 6 分）\n在主机 A 和主机 B 之间建立起安全的通信通道，需要创建两个筛选器列表，一个用于匹配从主机 A 到主机 B （隧道\n1）的数据包，另一个用于匹配从主机 B 到主机 A （隧道 2）的数据包。在创建隧道 1 时需添加“IP 筛选列表”，\n图 3-2 所示的“IP 筛选器属性”中“源地址”的“IP 地址或子网”应该填（6），“目的地址”的“IP 地址或子网”\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n应该填（7）。配置隧道 1 不筛选特定的协议或端口，图 3-3 中“选择协议类型”应该选择（8）。\n【问题 4】（每空 2 分，共 4 分）\nIPSec 隧道由两个规则组成，每个规则指定一个隧道终结点。为从主机 A 到主机 B 的隧道配置隧道规则时，图 3-4\n中所示的“IPv4 隧道终结点”应该填写的 IP 地址为（9）。 在配置新筛选器时，如果设置不允许与未受到 IPSec\n保护的计算机进行通信，则图 3-5“安全方法”配置窗口所示的配置中需要做出的修改是（10）。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站",
+   "figure": "/assets/figs/pm/pm-2019-05-c3.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n（1）A\n（2）B\n（3）C\n\n问题2：\n（4）C\n（5）E\n\n问题3：\n（6）192.168.5.2 255.255.255.255\n（7）192.168.6.3 255.255.255.255\n（8）任何\n\n问题4：\n（9）202.1.1.2\n（10）将图 3-5中的“接送受不安全的通信，但始终用 Ipsec响应”前的选中“”去掉。",
+   "why": "问题1：\n解析:\nSAKMP/IKE第一阶段称为ISAKMP/IKE的管理连接阶段.使用双向的UDP端口为500的数据连\n接,来共享 IPSEC 消息.\n第一阶段\n有主模式和积极模式 2 种。\n主模式执行 3 步,6 个数据包的双向交换.过程如下:\n1.对等体间协商如何来保护管理连接.(使用加密变换集来保护)\n2.对等体间使用 DH 算法来共享密钥以及保护连接.\n3.对等体间进行彼此的验证.\n积极模式执行的过程:\n1.交换保护管理连接的策略,DH算法建立公钥/密钥对并在对等体间进行认证.\n2.对收到的数据包做验证,DH算法来共享加密的密钥,并查看连接是否成功建立.\nPS:除了预共享密钥认证外.其他的认证方式默认为主模式.\n第二阶段\n快速模式\n协商 IPSEC SA 使用的安全参数,创建 IPSEC SA,使用 AH 或 ESP来加密 IP数据流\n\n问题2：\n解析：\nIPSec策略配置:\n 创建 IPSec策略\n 创建筛选器列表\n 配置隧道规则\n 进行策略指派"
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "试题四、阅读以下说明，回答问题 1 至问题 3，将解答填入答题纸对应的解答栏内。\n【说明】\n公司的两个分支机构各有 1 台采用 IPv6 的主机，计划采用 IPv6-over-IPv4 自动隧道技术实现两个分支机构的 IPv6\n主机通信，其网络拓扑结构如图 4-1 所示。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n【问题 1】（每空 1 分，共 5 分）\n根据说明，将 RouterA 的配置代码补充完整。\n……\n<Huawei> （1）\n[Huawei] sysname （2）\n[RouterA]（3） //开启 IPv6 报文转发功能\n[RouterA] interface s0\n[RouterA-s0] ip address 12.1.1.1（4）\n[RouterA-s0] quit\n[RouterA] interface gigabitethernet 0/0/1\n[RouterA-GigabitEthernet0/0/1 ] （5）address 2002:: 1/64\n[RouterA-GigabitEthernet0/0/1 ] quit\n......\n【问题 2】（每空 1 分，共 6 分）\n根据说明，将 RouterA 的配置代码或者代码说明补充完整。\n......\n[RouterA] interface tunnel 0/0/1 // （6）\n[RouterA-Tunnel0/0/1 ] （7）ipv6-ipv4 （8）//指定 Tunnel 为自动隧道模式\n[RouterA-Tunnel0/0/1 ] ipv6 （9）\n[RouterA-Tunnel0/0/1 ] ipv6 address ::12.1.1.1/96 // （10）\n[RouterA-Tunnel0/0/1 ] source s0 //（11）\n[RouterA-Tunnel0/0/1 ] quit\n......\n【问题 3】（每小题 2 分，共 4 分）\n1. 问题 2 中，Tunnel 接口使用的地址为 IPv4（12）IPv6 地址；\n（12）备选答案\nA.兼容 B.映射\n2. 192.168.1.1 是否存在对应的 IPv6 地址，为什么？",
+   "figure": "/assets/figs/pm/pm-2019-05-c4.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n（1）system-view\n（2）RouterA\n（3）IPv6\n（4）24或者 255.255.255.0\n（5）IPv6\n\n问题2：\n(6)创建隧道接口 tunnel 0/0/1\n(7) tunnel-protocol\n(8) auto-tunnel\n(9) enable\n(10)为接口设置 IPv6地址\n(11)指定隧道的源接口为 S0\n\n问题3：\n（12）A\n（13）存在，因为使用的隧道是 IPv6 兼容 IPv4地址方案，因此对于 IPv4 地址会通过",
+   "why": "问题3：\nipv6地址前 96位填充 0，后 32 位为对应的 IPv4地址即可。"
+  }
+ ]
+}

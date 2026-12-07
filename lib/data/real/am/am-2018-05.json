@@ -1,0 +1,910 @@
+{
+ "slug": "am-2018-05",
+ "year": 2018,
+ "session": "上",
+ "title": "2018年05月 网络工程师 上午卷（综合知识）真题",
+ "source": "2018年上半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "浮点数的表示分为阶和尾数两部分。两个浮点数相加时,需要先对阶,即（）（n 为阶差的绝对值）。",
+   "options": [
+    "将大阶向小阶对齐,同时将尾数左移 n 位",
+    "将大阶向小阶对齐,同时将尾数右移 n 位",
+    "将小阶向大阶对齐,同时将尾数左移 n 位",
+    "将小阶向大阶对齐,同时将尾数右移 n 位"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "计算机运行过程中，遇到突发事件，要求 CPU暂时停止正在运行的程序，转去为突发事件服务，服务完毕，再自动返回原程序继续执行，这个过程称为（2），其处理过程中保存现场的目的是（3）。",
+   "options": [
+    "阻塞",
+    "中断",
+    "动态绑定",
+    "静态绑定"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "计算机运行过程中，遇到突发事件，要求 CPU暂时停止正在运行的程序，转去为突发事件服务，服务完毕，再自动返回原程序继续执行，这个过程称为（2），其处理过程中保存现场的目的是（3）。",
+   "options": [
+    "防止丢失数据",
+    "防止对其他部件造成影响",
+    "返回去继续执行原程序",
+    "为中断处理程序提供数据"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "著作权中，（）的保护期不受限制。",
+   "options": [
+    "发表权",
+    "发行权",
+    "署名权",
+    "展览权"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "王某是某公司的软件设计师，完成某项软件开发后按公司规定进行软件归档。以下有关该软件的著作权的叙述中，正确的是（）。",
+   "options": [
+    "著作权应由公司和王某共同享有",
+    "著作权应由公司享有",
+    "著作权应由王某享有",
+    "除署名权以外，著作权的其它权利由王某享有"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "海明码是一种纠错码，其方法是为需要校验的数据位增加若干校验位，使得校验位的值决定于某些被校位的数据，当被校数据出错时，可根据校验位的值的变化找到出错位，从而纠正错误。对于 32 位的数据，至少需要增加（6）个校验位才能构成海明码。以 10 位数据为例，其海明码表示为 D9D8D7D6D5D4P4D3D2D1P3D0P2P1中，其中 Di（0≤i≤9）表示数据位，Pj（1≤j≤4）表示校验位，数据位 D9 由 P4、P3 和 P2 进行校验（从右至左 D9 的位序为 14，即等于 8+4+2，因此用第 8 位的 P4、第 4 位的 P3 和第 2 位的 P2 校验），数据位 D5 由（7）进行校验。",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "海明码是一种纠错码，其方法是为需要校验的数据位增加若干校验位，使得校验位的值决定于某些被校位的数据，当被校数据出错时，可根据校验位的值的变化找到出错位，从而纠正错误。对于 32 位的数据，至少需要增加（6）个校验位才能构成海明码。以 10 位数据为例，其海明码表示为 D9D8D7D6D5D4P4D3D2D1P3D0P2P1中，其中 Di（0≤i≤9）表示数据位，Pj（1≤j≤4）表示校验位，数据位 D9 由 P4、P3 和 P2 进行校验（从右至左 D9 的位序为 14，即等于 8+4+2，因此用第 8 位的 P4、第 4 位的 P3 和第 2 位的 P2 校验），数据位 D5 由（7）进行校验。",
+   "options": [
+    "P4P1",
+    "P4P2",
+    "P4P3P1",
+    "P3P2P1"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "流水线的吞吐率是指单位时间流水线处理的任务数，如果各段流水的操作时间不同，则流水线的吞吐率是（）的倒数。",
+   "options": [
+    "最短流水段操作时间",
+    "各段流水的操作时间总和",
+    "最长流水段操作时间",
+    "流水段数乘以最长流水段操作时间"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "某软件项目的活动图如下图所示，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，边上的数字表示活动的持续天数，则完成该项目的最少时间为（9）天。活动 EH 和 IJ 的松弛时间分别为（10）天。",
+   "options": [
+    "17",
+    "19",
+    "20",
+    "22"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "某软件项目的活动图如下图所示，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，边上的数字表示活动的持续天数，则完成该项目的最少时间为（9）天。活动 EH 和 IJ 的松弛时间分别为（10）天。",
+   "options": [
+    "3 和 3",
+    "3 和 6",
+    "5 和 3",
+    "5 和 6"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "以下关于曼彻斯特编码的描述中，正确的是（）。",
+   "options": [
+    "每个比特都由一个码元组成",
+    "检测比特前沿的跳变来区分 0 和 1",
+    "用电平的高低来区分 0 和 1",
+    "不需要额外传输同步信号"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "100BASE-TX 交换机，一个端口通信的数据速率（全双工）最大可以达到（）。",
+   "options": [
+    "25Mb/s",
+    "50Mb/s",
+    "100Mb/s",
+    "200Mb/s"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "快速以太网标准 100BASE-FX 采用的传输介质是（）。",
+   "options": [
+    "同轴电缆",
+    "无屏蔽双绞线",
+    "CATV 电缆",
+    "光纤"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "按照同步光纤网传输标准（SONET），OC-1 的数据速率为（）Mb/s。",
+   "options": [
+    "51.84",
+    "155.52",
+    "466.96",
+    "622.08"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "关于单模光纤，下面的描述中错误的是（）。",
+   "options": [
+    "芯线由玻璃或塑料制成",
+    "比多模光纤芯径小",
+    "光波在芯线中以多种反射路径传播",
+    "比多模光纤的传输距离远"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "路由器通常采用（）连接以太网交换机。",
+   "options": [
+    "RJ-45 端口",
+    "Console 端口",
+    "异步串口",
+    "高速同步串口"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "在相隔 20km 的两地间通过电缆以 100Mb/s 的速率传送 1518 字节长的以太帧，从开始发送到接收完数据需要的时间约是（）（信号速率为 200m/us）。",
+   "options": [
+    "131us",
+    "221us",
+    "1310us",
+    "2210us"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "VLAN 之间的通信通过（）实现。",
+   "options": [
+    "二层交换机",
+    "网桥",
+    "路由器",
+    "中继器"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "HFC 接入网采用（）传输介质接入住宅小区。",
+   "options": [
+    "同轴电缆",
+    "光纤",
+    "5 类双绞线",
+    "无线介质"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "TCP 协议中，URG 指针的作用是（）。",
+   "options": [
+    "表明 TCP 段中有带外数据",
+    "表明数据需要紧急传送",
+    "表明带外数据在 TCP 段中的位置",
+    "表明 TCP 段的发送方式"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "RARP 协议的作用是（）。",
+   "options": [
+    "根据 MAC 查 IP",
+    "根据 IP 查 MAC",
+    "根据域名查 IP",
+    "查找域内授权域名服务器"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "E1 载波的基本帧由 32 个子信道组成，其中子信道（）用于传送控制信令。",
+   "options": [
+    "CH0 和 CH2",
+    "CH1 和 CH15",
+    "CH15 和 CH16",
+    "CH0 和 CH16"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "以太网的数据帧封装如下图所示，包含在 IP 数据报中的数据部分最长应该是（）字节。",
+   "options": [
+    "1434",
+    "1460",
+    "1480",
+    "1500"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "若主机 hostA 的 MAC 地址为 aa-aa-aa-aa-aa-aa，主机 hostB 的 MAC 地址为 bb-bb-bb-bb-bb-bb。由 hostA发出的查询 hostB 的 MAC 地址的帧格式如下图所示，则此帧中的目标 MAC 地址为（24），ARP报文中的目标 MAC地址为（25）。",
+   "options": [
+    "aa-aa-aa-aa-aa-aa",
+    "bb-bb-bb-bb-bb-bb",
+    "00-00-00-00-00-00",
+    "ff-ff-ff-ff-ff-ff"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "若主机 hostA 的 MAC 地址为 aa-aa-aa-aa-aa-aa，主机 hostB 的 MAC 地址为 bb-bb-bb-bb-bb-bb。由 hostA发出的查询 hostB 的 MAC 地址的帧格式如下图所示，则此帧中的目标 MAC 地址为（24），ARP报文中的目标 MAC地址为（25）。",
+   "options": [
+    "aa-aa-aa-aa-aa-aa",
+    "bb-bb-bb-bb-bb-bb",
+    "00-00-00-00-00-00",
+    "ff-ff-ff-ff-ff-ff"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "在 RIP 协议中，默认（）秒更新一次路由。",
+   "options": [
+    "30",
+    "60",
+    "90",
+    "100"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "以下关于 OSPF 的描述中，错误的是（）。",
+   "options": [
+    "根据链路状态法计算最佳路由",
+    "用于自治系统内的内部网关协议",
+    "采用 Dijkstra 算法进行路由计算",
+    "OSPF 网络中用区域 1 来表示主干网段"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "以下关于 RIP 与 OSPF 的说法中，错误的是（）。",
+   "options": [
+    "RIP 定时发布路由信息，而 OSPF 在网络拓扑发生变化时发布路由信息",
+    "RIP 的路由信息发送给邻居，而 OSPF 路由信息发送给整个网络路由器",
+    "RIP 采用组播方式发布路由信息，而 OSPF 以广播方式发布路由信息",
+    "RIP 和 OSPF 均为内部路由协议"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "107.112.0/30issubnetted,1subnets C212.107.112.0isdirectlyconnected,Serial2/0 R2>其中标志“R”表明这条路由是（30）。",
+   "options": [
+    "showroutingtable",
+    "showiproute",
+    "iprouting",
+    "routeprint"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "107.112.0/30issubnetted,1subnets C212.107.112.0isdirectlyconnected,Serial2/0 R2>其中标志“R”表明这条路由是（30）。",
+   "options": [
+    "重定向路由",
+    "RIP 路由",
+    "接收路由",
+    "直接连接"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在 Linux 中，使用 Apache 发布 Web 服务时默认 Web 站点的目录为（）。",
+   "options": [
+    "/etc/httpd",
+    "/var/log/httpd",
+    "/var/home",
+    "/home/httpd"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "在 Linux 中，要更改一个文件的权限设置可使用（）命令。",
+   "options": [
+    "attrib",
+    "modify",
+    "chmod",
+    "change"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "在 Linux 中，负责配置 DNS 的文件是（），它包含了主机的域名搜索顺序和 DNS 服务器的地址。",
+   "options": [
+    "/etc/hostname",
+    "/dev/host.conf",
+    "/etc/resolv.conf",
+    "/dev/name.conf"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "主域名服务器在接收到域名请求后，首先查询的是（）。",
+   "options": [
+    "本地 hosts 文件",
+    "转发域名服务器",
+    "本地缓存",
+    "授权域名服务器"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "主机 host1 对 host2 进行域名查询的过程如下图所示，下列说法中正确的是（）。",
+   "options": [
+    "本地域名服务器采用迭代算法",
+    "中介域名服务器采用迭代算法",
+    "根域名服务器采用递归算法",
+    "授权域名服务器采用何种算法不确定"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "自动专用 IP 地址（APIPA），用于当客户端无法获得动态地址时作为临时的主机地址，以下地址中属于自动专用 IP 地址的是（）。",
+   "options": [
+    "224.0.0.1",
+    "127.0.0.1",
+    "169.254.1.15",
+    "192.168.0.1"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "在 DNS 的资源记录中，A 记录（）。",
+   "options": [
+    "表示 IP 地址到主机名的映射",
+    "表示主机名到 IP 地址的映射",
+    "指定授权服务器",
+    "指定区域邮件服务器"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "DHCP 客户端通过（）方式发送 DHCPDiscovey 消息。",
+   "options": [
+    "单播",
+    "广播",
+    "组播",
+    "任意播"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "FTP 协议默认使用的数据端口是（）。",
+   "options": [
+    "20",
+    "80",
+    "25",
+    "23"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "在安全通信中，A 将所发送的信息使用（40）进行数字签名，B 收到该消息后可利用（41）验证该消息的真实性。",
+   "options": [
+    "A 的公钥",
+    "A 的私钥",
+    "B 的公钥",
+    "B 的私钥"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "在安全通信中，A 将所发送的信息使用（40）进行数字签名，B 收到该消息后可利用（41）验证该消息的真实性。",
+   "options": [
+    "A 的公钥",
+    "A 的私钥",
+    "B 的公钥",
+    "B 的私钥"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "攻击者通过发送一个目的主机已经接收过的报文来达到攻击目的，这种攻击方式属于（）攻击。",
+   "options": [
+    "重放",
+    "拒绝服务",
+    "数据截获",
+    "数据流分析"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "网络管理员调试网络，使用（）命令来持续查看网络连通性。",
+   "options": [
+    "ping 目标地址-g",
+    "ping 目标地址-t",
+    "ping 目标地址-r",
+    "ping 目标地址-a"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "DES 是一种（44）加密算法，其密钥长度为 56 位，3DES 是基于 DES 的加密方式，对明文进行 3 次 DES 操作，以提高加密强度，其密钥长度是（45）位。",
+   "options": [
+    "共享密钥",
+    "公开密钥",
+    "报文摘要",
+    "访问控制"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "DES 是一种（44）加密算法，其密钥长度为 56 位，3DES 是基于 DES 的加密方式，对明文进行 3 次 DES 操作，以提高加密强度，其密钥长度是（45）位。",
+   "options": [
+    "56",
+    "112",
+    "128",
+    "168"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "SNMP 协议实体发送请求和应答报文的默认端口号是（46），采用 UDP 提供数据报服务，原因不包括（47）。",
+   "options": [
+    "160",
+    "161",
+    "162",
+    "163"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "SNMP 协议实体发送请求和应答报文的默认端口号是（46），采用 UDP 提供数据报服务，原因不包括（47）。",
+   "options": [
+    "UDP 数据传输效率高",
+    "UDP 面向连接，没有数据丢失",
+    "UDP 无需确认,不增加主机重传负担",
+    "UDP 开销小,不增加网络负载"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "SNMP 代理收到一个 GET 请求时，如果不能提供该对象的值，代理以（）响应。",
+   "options": [
+    "该实例的上个值",
+    "该实例的下个值",
+    "Trap 报文",
+    "错误信息"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "某客户端可以 ping 通同一网段内的部分计算机，原因可能是（）。",
+   "options": [
+    "本机 TCP/IP 协议不能正常工作",
+    "本机 DNS 服务器地址设置错误",
+    "本机网络接口故障",
+    "网络中存在访问过滤"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "在 TCP 协议中，用于进行流量控制的字段为（）。",
+   "options": [
+    "端口号",
+    "序列号",
+    "应答编号",
+    "窗口"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "HDLC 协议中，若监控帧采用 SREJ 进行应答，表明采用的差错控制机制为（）。",
+   "options": [
+    "后退 N 帧 ARQ",
+    "选择性拒绝 ARQ",
+    "停等 ARQ",
+    "慢启动"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "以下地址中用于组播的是（）。",
+   "options": [
+    "10.1.205.0",
+    "192.168.0.7",
+    "202.105.107.1",
+    "224.1.210.5"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "下列 IP 地址中，不能作为源地址的是（）。",
+   "options": [
+    "0.0.0.0",
+    "127.0.0.1",
+    "190.255.255.255/24",
+    "192.168.0.1/24"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "某公司网络的地址是 192.168.192.0/20，要把该网络分成 32 个子网，则对应的子网掩码应该是（54），每个子网可分配的主机地址数是（55）。",
+   "options": [
+    "255.255.252.0",
+    "255.255.254.0",
+    "255.255.255.0",
+    "255.255.255.128"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "某公司网络的地址是 192.168.192.0/20，要把该网络分成 32 个子网，则对应的子网掩码应该是（54），每个子网可分配的主机地址数是（55）。",
+   "options": [
+    "62",
+    "126",
+    "254",
+    "510"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "217.140.0/22 汇聚成一个超网，得到的地址是（）。",
+   "options": [
+    "110.217.128.0/18",
+    "110.217.128.0/19",
+    "110.217.128.0/20",
+    "110.217.128.0/21"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "如果 IPv6 头部包含多个扩展头部，第一个扩展头部为（）。",
+   "options": [
+    "逐跳头部",
+    "路由选择头部",
+    "分段头部",
+    "认证头部"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "用于生成 VLAN 标记的协议是（）。",
+   "options": [
+    "IEEE802.1q",
+    "IEEE802.3",
+    "IEEE802.5",
+    "IEEE802.1d"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "两个站点采用二进制指数后退算法进行避让，3 次冲突之后再次冲突的概率是（）。",
+   "options": [
+    "0.5",
+    "0.25",
+    "0.125",
+    "0.0625"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "在 CSMA/CD 以太网中，数据速率为 100Mb/s，网段长 2km，信号速率为 200m/us，则此网络的最小帧长是（）比特。",
+   "options": [
+    "1000",
+    "2000",
+    "10000",
+    "200000"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "下列快速以太网物理层标准中，使用 5 类无屏蔽双绞线作为传输介质的是（）。",
+   "options": [
+    "100BASE-FX",
+    "100BASE-T4",
+    "100BASE-Tx",
+    "100BASE-T2"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "在 802.11 中采用优先级来进行不同业务的区分，优先级最低的是（）。",
+   "options": [
+    "服务访问点轮询",
+    "服务访问点轮询的应答",
+    "分布式协调功能竞争访问",
+    "分布式协调功能竞争访问帧的应答"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "以下关于网络布线子系统的说法中，错误的是（）。",
+   "options": [
+    "工作区子系统指终端到信息插座的区域",
+    "水平子系统实现计算机设备与各管理子系统间的连接",
+    "干线子系统用于连接楼层之间的设备间",
+    "建筑群子系统连接建筑物"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "在路由器执行（）命令可以查看到下面信息。",
+   "options": [
+    "displaycurrent-configuration",
+    "displayipinterfacebrief",
+    "displaystpbrief",
+    "displayrip1route"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "下图所示的网络拓扑中配置了 RIP 协议，且 RIP 协议已更新完成。下表所示为 AR2 路由器上查看到的路由信息。从查看到的路由信息可以判断（65），造成故障的原因是（66）。",
+   "options": [
+    "在 AR2 上 ping172.16.0.1 丢包",
+    "在 AR1 上 ping3.3.3.3 丢包",
+    "在 AR1 上 ping172.16.1.1 丢包",
+    "在 AR3 上 ping1.1.1.1 丢包"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "下图所示的网络拓扑中配置了 RIP 协议，且 RIP 协议已更新完成。下表所示为 AR2 路由器上查看到的路由信息。从查看到的路由信息可以判断（65），造成故障的原因是（66）。",
+   "options": [
+    "在 AR1 上环回地址 172.16.0.1 配置错误",
+    "在 AR3 上环回地址 172.16.1.1 配置错误",
+    "RIPv1 不支持无类网络",
+    "RIPv2 不支持无类网络"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "下面关于路由器的描述中，正确的是（）。",
+   "options": [
+    "路由器中串口与以太口必须是成对的",
+    "路由器中串口与以太口的 IP 地址必须在同一网段",
+    ".路由器的串口之间通常是点对点连接",
+    "路由器的以太口之间必须是点对点连接"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "PGP 的功能中不包括（）。",
+   "options": [
+    "邮件压缩",
+    "发送者身份认证",
+    "邮件加密",
+    "邮件完整性认证"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "如果 DHCP 客户端发现分配的 IP 地址已经被使用，客户端向服务器发出（）报文，拒绝该 IP 地址。",
+   "options": [
+    "DHCPRelease",
+    "DHCPDecline",
+    "DHCPNack",
+    "DHCPRenew"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "在层次化园区网络设计中，（）是汇聚层的功能。",
+   "options": [
+    "高速数据传输",
+    "出口路由",
+    "广播域的定义",
+    "MAC 地址过滤"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "With circuit switching,a（71）path is established between two stations for communication.Switching and transmission resources within the networkare（72）for the exclusive use of the circuit for the duration of the connection.The connection is（73）：Once it is established，it appears to attached devices as if there were a direct connection.Packet switching was designed to provide a more efficient facility than circuit switching for（74）data traffic.Each packet contains some portion of the user data plus control information needed for proper functioning of the network.A key distinguishing element of packet-switching networks is whether the internal operation is datagram or virtual circuit.With internal virtual circuits,a route is defined between two endpoints and all packets for that virtual circuit follow the（75）route,With internal datagrams,each packet is treated independently,and packets intended for the same destination may follow different routes.",
+   "options": [
+    "unique",
+    "dedicated",
+    "nondedicated",
+    "independent"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "With circuit switching,a（71）path is established between two stations for communication.Switching and transmission resources within the networkare（72）for the exclusive use of the circuit for the duration of the connection.The connection is（73）：Once it is established，it appears to attached devices as if there were a direct connection.Packet switching was designed to provide a more efficient facility than circuit switching for（74）data traffic.Each packet contains some portion of the user data plus control information needed for proper functioning of the network.A key distinguishing element of packet-switching networks is whether the internal operation is datagram or virtual circuit.With internal virtual circuits,a route is defined between two endpoints and all packets for that virtual circuit follow the（75）route,With internal datagrams,each packet is treated independently,and packets intended for the same destination may follow different routes.",
+   "options": [
+    "discarded",
+    "abandoned",
+    "reserved",
+    "broken"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "With circuit switching,a（71）path is established between two stations for communication.Switching and transmission resources within the networkare（72）for the exclusive use of the circuit for the duration of the connection.The connection is（73）：Once it is established，it appears to attached devices as if there were a direct connection.Packet switching was designed to provide a more efficient facility than circuit switching for（74）data traffic.Each packet contains some portion of the user data plus control information needed for proper functioning of the network.A key distinguishing element of packet-switching networks is whether the internal operation is datagram or virtual circuit.With internal virtual circuits,a route is defined between two endpoints and all packets for that virtual circuit follow the（75）route,With internal datagrams,each packet is treated independently,and packets intended for the same destination may follow different routes.",
+   "options": [
+    "indistinct",
+    "direct",
+    "indirect",
+    "transparent"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "With circuit switching,a（71）path is established between two stations for communication.Switching and transmission resources within the networkare（72）for the exclusive use of the circuit for the duration of the connection.The connection is（73）：Once it is established，it appears to attached devices as if there were a direct connection.Packet switching was designed to provide a more efficient facility than circuit switching for（74）data traffic.Each packet contains some portion of the user data plus control information needed for proper functioning of the network.A key distinguishing element of packet-switching networks is whether the internal operation is datagram or virtual circuit.With internal virtual circuits,a route is defined between two endpoints and all packets for that virtual circuit follow the（75）route,With internal datagrams,each packet is treated independently,and packets intended for the same destination may follow different routes.",
+   "options": [
+    "casual",
+    "bursty",
+    "limited",
+    "abundant"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "With circuit switching,a（71）path is established between two stations for communication.Switching and transmission resources within the networkare（72）for the exclusive use of the circuit for the duration of the connection.The connection is（73）：Once it is established，it appears to attached devices as if there were a direct connection.Packet switching was designed to provide a more efficient facility than circuit switching for（74）data traffic.Each packet contains some portion of the user data plus control information needed for proper functioning of the network.A key distinguishing element of packet-switching networks is whether the internal operation is datagram or virtual circuit.With internal virtual circuits,a route is defined between two endpoints and all packets for that virtual circuit follow the（75）route,With internal datagrams,each packet is treated independently,and packets intended for the same destination may follow different routes.",
+   "options": [
+    "same",
+    "different",
+    "single",
+    "multiple"
+   ],
+   "answer": "A",
+   "why": ""
+  }
+ ]
+}

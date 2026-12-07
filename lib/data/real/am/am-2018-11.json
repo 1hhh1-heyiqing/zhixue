@@ -1,0 +1,910 @@
+{
+ "slug": "am-2018-11",
+ "year": 2018,
+ "session": "下",
+ "title": "2018年11月 网络工程师 上午卷（综合知识）真题",
+ "source": "2018年下半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "采用 n 位补码(包含一个符号位)表示数据，可以直接表示数值( )。",
+   "options": [
+    "2n",
+    "-2n",
+    "2n-1",
+    "-2n-1"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "以下关于采用一位奇校验方法的叙述中，正确的是( )。",
+   "options": [
+    "若所有奇数位出错，则可以检测出该错误但无法纠正错误",
+    "若所有偶数位出错，则可以检测出该错误并加以纠正",
+    "若有奇数个数据位出错，则可以检测出该错误但无法纠正错误",
+    "若有偶数个数据位出错，则可以检测出该错误并加以纠正"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "下列关于流水线方式执行指令的叙述中，不正确的是( )。",
+   "options": [
+    "流水线方式可提高单条指令的执行速度",
+    "流水线方式下可同时执行多条指令",
+    "流水线方式提高了各部件的利用率",
+    "流水线方式提高了系统的吞吐率"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "在存储体系中位于主存与 CPU 之间的高速缓存(Cache)用于存放主存中部分信息的副本，主存地址与 Cache 地址之间的转换工作( )。",
+   "options": [
+    "由系统软件实现",
+    "由硬件自动完成",
+    "由应用软件实现",
+    "由用户发出指令完成"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "在指令系统的各种寻址方式中，获取操作数最快的方式是( )",
+   "options": [
+    "直接寻址",
+    "间接寻址",
+    "立即寻址",
+    "寄存器寻址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "有可能无限期拥有的知识产权是（ ）。",
+   "options": [
+    "著作权",
+    "专利权",
+    "商标权",
+    "集成电路布图设计权"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "某软件项目的活动图如下图所示，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，边上的数字表示活动的持续时间(天)，则完成该项目的最少时间为，( 1 )天。活动 FG 的松驰时间为( 2 )天。",
+   "options": [
+    "20",
+    "37",
+    "38",
+    "46"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "某软件项目的活动图如下图所示，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，边上的数字表示活动的持续时间(天)，则完成该项目的最少时间为，( 1 )天。活动 FG 的松驰时间为( 2 )天。",
+   "options": [
+    "9",
+    "10",
+    "18",
+    "26"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "某计算机系统中互斥资源 R 的可用数为 8，系统中有 3 个进程 P1、P2 和 P3 竞争 R，且每个进程都需要 i 个 R，该系统可能会发生死锁的最小 i 值为（ ）。",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "以下关于信息和数据的描述中，错误的是（ ）。",
+   "options": [
+    "通常从数据中可以提取信息",
+    "信息和数据都由数字组成",
+    "信息是抽象的、数据是具体的",
+    "客观事物中都蕴涵着信息"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "设信号的波特率为 800Baud，采用幅度一相位复合调制技术，由 4 种幅度和 8 种相位组成 16 种码元，则信道的数据速率为（ ）。",
+   "options": [
+    "1600 b/s",
+    "2400 b/s",
+    "3200 b/s",
+    "4800 b/s"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "采用双极型 AMI 编码进行数据传输，若接收的波形如下图所示，出错的是第（ ）位。",
+   "options": [
+    "2",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "以下关于 DPSK 调制技术的描述中，正确的是（ ）。",
+   "options": [
+    "采用 2 种相位，一种固定表示数据“0”，一种固定表示数据“1”",
+    "采用 2 种相位，通过前沿有无相位的改变来表示数据“0”和“1”",
+    "采用 4 种振幅，每个码元表示 2 比特",
+    "采用 4 种频率，每个码元表示 2 比特"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "下面关于 Manchester 编码的叙述中，错误的是（ ）。",
+   "options": [
+    "Manchester 编码是一种双相码",
+    "Manchester 编码是一种归零码",
+    "Manchester 编码提供了比特同步信息",
+    "Manchester 编码应用在以太网中"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "假设模拟信号的频率范围为 2~8MHz,采样频率必须大于( )时，才能使得到的样本信号不失真。",
+   "options": [
+    "4MHz",
+    "6MHz",
+    "12MHz",
+    "16MHz"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "设信道带宽为 1000Hz，信噪比为 30dB，则信道的最大数据速率约为( )b/s。",
+   "options": [
+    "10000",
+    "20000",
+    "30000",
+    "40000"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "设信道带宽为 5000Hz，采用 PCM 编码，采样周期为 125μs，每个样本量化为 256 个等级，则信道的数据速率为（ ）。",
+   "options": [
+    "0Kb/s",
+    "40Kb/s",
+    "56Kb/s",
+    "64Kb/s"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "使用 ADSL 接入 Intermet,用户端需要安装（ ）协议。",
+   "options": [
+    "PPP",
+    "SLIP",
+    "PPTP",
+    "PPPoE"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "下列关于 OSPF 协议的说法中，错误的是（ ）。",
+   "options": [
+    "OSPF 的每个区域(Area) 运行路由选择算法的一个实例",
+    "OSPF 采用 Dijkstra 算法计算最佳路由",
+    "OSPF 路由器向各个活动端口组播 Hello 分组来发现邻居路由器",
+    "OSPF 协议默认的路由更新周期为 30 秒"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "TCP 使用 3 次握手协议建立连接，以防止( 1 );当请求方发出 SYN 连接请求后，等待对方回答( 2 )以建立正确的连接; 当出现错误连接时，响应( 3 )。",
+   "options": [
+    "出现半连接",
+    "无法连接",
+    "产生错误的连接",
+    "连接失效"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "TCP 使用 3 次握手协议建立连接，以防止( 1 );当请求方发出 SYN 连接请求后，等待对方回答( 2 )以建立正确的连接; 当出现错误连接时，响应( 3 )。",
+   "options": [
+    "SYN,ACK",
+    "FIN,ACK",
+    "PSH,ACK",
+    "RST,ACK"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "TCP 使用 3 次握手协议建立连接，以防止( 1 );当请求方发出 SYN 连接请求后，等待对方回答( 2 )以建立正确的连接; 当出现错误连接时，响应( 3 )。",
+   "options": [
+    "SYN,ACK",
+    "FIN,ACK",
+    "PSH,ACK",
+    "RST,ACK"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "ARP 协议数据单元封装在( )中传送。",
+   "options": [
+    "IP 分组",
+    "以太帧",
+    "TCP 段",
+    "ICMP 报文"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "在 BGP4 协议中，路由器通过发送( 1 )报文将正常工作信息告知邻居。当出现路由信息的新增或删除时，采用( 2 )报文告知对方。",
+   "options": [
+    "hello",
+    "update",
+    "keepalive",
+    "notification"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "在 BGP4 协议中，路由器通过发送( 1 )报文将正常工作信息告知邻居。当出现路由信息的新增或删除时，采用( 2 )报文告知对方。",
+   "options": [
+    "hello",
+    "update",
+    "keepalive",
+    "notification"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "RIP 协议默认的路由更新周期是( )秒。",
+   "options": [
+    "30",
+    "60",
+    "90",
+    "100"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "以下关于 OSPF 协议的叙述中，正确的是( )。",
+   "options": [
+    "OSPF 是一种路径矢量协议",
+    "OSPF 使用链路状态公告(LSA)扩散路由信息",
+    "OSPF 网络中用区域 1 来表示主干网段",
+    "OSPF 路由器向邻居发送路由更新信息"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "Windows 下，nslookup 命令结果如图所示，ftp.softwaretest.com 的 IP 地址是( 1 )，可通过在 DNS 服务器中新建( 2 )实现。",
+   "options": [
+    "192.168.21.252",
+    "192.168.21.1",
+    "10.10.20.1",
+    "10.10.20.254"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "Windows 下，nslookup 命令结果如图所示，ftp.softwaretest.com 的 IP 地址是( 1 )，可通过在 DNS 服务器中新建( 2 )实现。",
+   "options": [
+    "邮件交换器",
+    "别名",
+    "域",
+    "主机"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "在 Linux 中，( )命令可将文件按修改时间顺序显示。",
+   "options": [
+    "ls -a",
+    "ls -b",
+    "Is -c",
+    "ls -d"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在 Linux 中，强制复制目录的命令是( )。",
+   "options": [
+    "cp -f",
+    "cp -i",
+    "cp -a",
+    "cp -l"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "可以利用( )实现 Linux 平台和 Windows 平台之间的数据共享。",
+   "options": [
+    "NetBIOS",
+    "NFS",
+    "Appletalk",
+    "Samba"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "关于 Windows 操作系统中 DHCP 服务器的租约，下列说法中错误的是( )。",
+   "options": [
+    "租约期固定是 8 天",
+    "当租约期过去 50%时，客户机将与服务器联系更新租约",
+    "当租约期过去 87.5%时，客户机与服务器联系失败，重新启动 IP 租用过程",
+    "客户机可采用 ipconfig/renew 重新申请地址"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "在配置 IIS 时，IIS 的发布目录( )。",
+   "options": [
+    "只能够配置在 c:\\inetpub\\wwwroot 上",
+    "只能够配置在本地磁盘 C 上",
+    "只能够配置在本地磁盘 D 上",
+    "既能够配置在本地磁盘上，也能配置在联网的其它计算机上"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "主机 A 的主域名服务器为 202.112.115.3，辅助域名服务器为 202.112.115.5，城名 www.aaaa.com 的授权域名服务器为 102.117.112.254。若主机 A 访问 www.aaaa.com 时，由 102.117.112.254 返回域名解析结果，则( )。",
+   "options": [
+    "若 202.112.115.3 工作正常，其必定采用了迭代算法",
+    "若 202.112.115.3 工作正常，其必定采用了递归算法",
+    "102.117.112.254 必定采用了迭代算法",
+    "102.117.112.254 必定采用了递归算法"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "关于 DHCPOffer 报文的说法中，( )是错误的。",
+   "options": [
+    "接收到该报文后，客户端即采用报文中所提供的地址",
+    "报文源 MAC 地址是 DHCP 服务器的 MAC 地址",
+    "报文目的 IP 地址是 255.255.255.255",
+    "报文默认目标端口是 68"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "在 DNS 服务器中的( )资源记录定义了区域的邮件服务器及其优先级。",
+   "options": [
+    "SOA",
+    "NS",
+    "PTR",
+    "MX"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "用于配置 DDR (Dial-on-Demand Routing)链路重新建立连接等待时间的命令是( )。",
+   "options": [
+    "dialer timer idle",
+    "dialer timer compete",
+    "dialer timer enable",
+    "dialer timer wait-carrier"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "使用( )命令释放当前主机自动获取的 IP 地址。",
+   "options": [
+    "ipconfig/all",
+    "ipconfig/reload",
+    "ipconfig/release",
+    "ipconfig/reset"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "通过代理服务器(Proxy Server) 访问 Intermet 的主要功能不包括( )。",
+   "options": [
+    "突破对某些网站的访问限制",
+    "提高访问某些网站的速度",
+    "避免来自 Internet 上病毒的入侵",
+    "隐藏本地主机的 IP 地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "以下关于三重 DES 加密的叙述中，正确的是( )。",
+   "options": [
+    "三重 DES 加密使用一个密钥进行三次加密",
+    "三重 DES 加密使用两个密钥进行三次加密",
+    "三重 DES 加密使用三个密钥进行三次加密",
+    "三重 DES 加密的密钥长度是 DES 密钥长度的 3 倍"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "IEEEE 802.11i 标准制定的无线网络加密协议( 1 )是-一个基于（ 2 )算法的加密方案。",
+   "options": [
+    "RC4",
+    "CCMP",
+    "WEP",
+    "WPA"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "IEEEE 802.11i 标准制定的无线网络加密协议( 1 )是-一个基于（ 2 )算法的加密方案。",
+   "options": [
+    "RSA",
+    "DES",
+    "TKIP",
+    "AES"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "MD5 是( 1 )算法，对任意长度的输入计算得到的结果长度为( 2 )位。",
+   "options": [
+    "路由选择",
+    "摘要",
+    "共享密钥",
+    "公开密钥"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "MD5 是( 1 )算法，对任意长度的输入计算得到的结果长度为( 2 )位。",
+   "options": [
+    "56",
+    "128",
+    "140",
+    "160"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "在 SNMP 协议中，管理站要设置被管对象属性信息，需要采用( 1 )命令进行操作;被管对象有差错报告，需要采用（ 2 )命令进行操作。",
+   "options": [
+    "get",
+    "getnext",
+    "set",
+    "trap"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "在 SNMP 协议中，管理站要设置被管对象属性信息，需要采用( 1 )命令进行操作;被管对象有差错报告，需要采用（ 2 )命令进行操作。",
+   "options": [
+    "get",
+    "getnext",
+    "set",
+    "trap"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "SNMP 协议实体发送请求和应答报文的默认端口号是( )。",
+   "options": [
+    "160",
+    "161",
+    "162",
+    "163"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "在 Windows 中运行 route print 命令后得到某主机的路由信息如下图所示。则该主机的 IP 地址为(1)，子网掩码为(2)，默认网关为(3)。",
+   "options": [
+    "102.217.115.132",
+    "102.217.115.254",
+    "127.0.0.1",
+    "224.0.0.1"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "在 Windows 中运行 route print 命令后得到某主机的路由信息如下图所示。则该主机的 IP 地址为(1)，子网掩码为(2)，默认网关为(3)。",
+   "options": [
+    "255.0.0.0",
+    "255.255.255.0",
+    "255.255.255.128",
+    "255.255.255.255"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "在 Windows 中运行 route print 命令后得到某主机的路由信息如下图所示。则该主机的 IP 地址为(1)，子网掩码为(2)，默认网关为(3)。",
+   "options": [
+    "102.217.115.132",
+    "102.217.115.254",
+    "127.0.0.1",
+    "224.0.0.1"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "下列关于私有地址个数和地址的描述中，都正确的是( )。",
+   "options": [
+    "A 类有 10 个：10.0.0.0~10.10.0.0",
+    "B 类有 16 个: 172.0.0.0~172.15.0.0",
+    "B 类有 16 个: 169.0.0.0~169.15.0.0",
+    "C 类有 256 个: 192.168.0.0~192.168.255.0"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "以下 IP 地址中，既能作为目标地址又能作为源地址，且以该地址为目的地址的报文在 Internet 上通过路由器进行转发的是( )。",
+   "options": [
+    "0.0.0.0",
+    "127.0.0.1",
+    "100.10.255.255/16",
+    "202.117.112.5/24"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "网络 192.21.136.0/24 和 192.21.143.0/24 汇聚后的地址是( )。",
+   "options": [
+    "192.21.136.0/21",
+    "192.21.136.0/20",
+    "192.21.136.0/22",
+    "192.21.128.0/21"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "把 IP 网络划分成子网的好处是( )。",
+   "options": [
+    "减小冲突域的大小",
+    "减小广播域的大小",
+    "增加可用主机的数量",
+    "减轻路由器的负担"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "某主机接口的 IP 地址为 192.16.7.131/26. 则该 IP 地址所在网络的广播地址是( ).",
+   "options": [
+    "192.16.7.255",
+    "192.16.7.129",
+    "192.16.7.191",
+    "192.16.7.252"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "IPv6 链路本地单播地址的前级为( ).",
+   "options": [
+    "001",
+    "1111 1110 10",
+    "1111 1110 11",
+    "1111 1111"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "路由器的( )接口通过光纤连接广城网。",
+   "options": [
+    "SFP 端口",
+    "同步串行口",
+    "Console 接口",
+    "AUX 端口"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "CSMA/CD 协议是( )协议。",
+   "options": [
+    "物理层",
+    "介质访问子层",
+    "逻辑链路子层",
+    "网络层"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "以太网的最大帧长为 1518 字节，每个数据帧前面有 8 个字节的前导字段，帧间隔为 9.6μs，快速以太网 100 BASE-T 发送两帧之间的最大间隔时间约为( ) μs。",
+   "options": [
+    "12.1",
+    "13.2",
+    "121",
+    "132"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "下列命令中，不能用于诊断 DNS 故障的是( )。",
+   "options": [
+    "netstat",
+    "nslookup",
+    "ping",
+    "tracert"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "在冗余磁盘阵列中，以下不具有容错技术的是( )。",
+   "options": [
+    "RAID 0",
+    "RAID 1",
+    "RAID 5",
+    "RAID 10"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "下面的描述中属于工作区子系统区城范围的是( )。",
+   "options": [
+    "实现楼层设各间之间的连接",
+    "接线间配线架到工作区信息插座",
+    "终端设备到信息括座的整个区域",
+    "接线间内各种交连设备之间的连接"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "以下关于三层交换机的叙述中，正确的是( )。",
+   "options": [
+    "三层交换机包括二层交换和三层转发，二层交换由硬件实现，三层转发采用软件实现",
+    "三层交换机仅实现三层转发功能",
+    "通常路由器用在单位内部，三层交换机放置在出口",
+    "三层交换机除了存储转发外，还可以采用直通交换技术"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "IP 数据报首部中 IHL (Internet 首部长度)字段的最小值为( )。",
+   "options": [
+    "5",
+    "20",
+    "32",
+    "128"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "查看 OSPF接口的开销、状态、类型、优先级等的命令是( 1 )；查看 OSPF 在接收报文时出错记录的命令是( 2 )。",
+   "options": [
+    "display ospf",
+    "display ospf error",
+    "display ospf interfacc",
+    "display ospf neighbor"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "查看 OSPF接口的开销、状态、类型、优先级等的命令是( 1 )；查看 OSPF 在接收报文时出错记录的命令是( 2 )。",
+   "options": [
+    "display ospf",
+    "display ospf error",
+    "display ospf interface",
+    "display ospf neighbor"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "如图所示，Switch A 通过 Switch B 和 NMS 跨网段相连并正常通信。SwitchA 与 Switch B 配置相似，从给出的 Switch A 的配置文件可知该配置实现的是( 1 )，验证配置结果的命令是( 2 )。",
+   "options": [
+    "实现毫秒级链路故障感知并刷新路由表",
+    "能够感知链路故降并进行链路切换",
+    "将感知到的链路故障通知 NMS",
+    "自动关闭故障链路接口并刷新路由表"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "如图所示，Switch A 通过 Switch B 和 NMS 跨网段相连并正常通信。SwitchA 与 Switch B 配置相似，从给出的 Switch A 的配置文件可知该配置实现的是( 1 )，验证配置结果的命令是( 2 )。",
+   "options": [
+    "display nqa results",
+    "display bfd session all",
+    "display efm session all",
+    "display current-configuration|include nqa"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "如下图所示，使用基本 ACL 限制 FTP 访间权限，从给出的 Switch 的配置文件判断可以实现的策略是( )。①PC1 在任何时间都可以访问 FTP②PC2 在 2018 年的周一不能访问 FTP③PC2 在 2018 年的周六下午 3 点可以访问 FTP④PC3 在任何时间不能访问 FTP",
+   "options": [
+    "①②③④",
+    "①②④",
+    "②③",
+    "①③④"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "The TTL field was originally designed to hold a time stamp, which was decremented by each visited router. The datagram was ( 1 ) when the value became zero. However, for this scheme, all the machines must have synchronized clocks and must know how long it takes for a datagram to go from one machine to another. Today, this field is used mostly to control the ( 2 ) number of hops (routers) visited by the datagram. When a source host sends the datagram, it ( 3 ) a number in this field. Each router that processes the datagram decrements this number by 1. If this value, after being decremented, is zero, the router discards the datagram.This field is needed because routing tables in the Internet can become corrupted.A datagram may travel between two or more routers for a long time without ever getting delivered to the",
+   "options": [
+    "received",
+    "discarded",
+    "rejected",
+    "tansferred"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "The TTL field was originally designed to hold a time stamp, which was decremented by each visited router. The datagram was ( 1 ) when the value became zero. However, for this scheme, all the machines must have synchronized clocks and must know how long it takes for a datagram to go from one machine to another. Today, this field is used mostly to control the ( 2 ) number of hops (routers) visited by the datagram. When a source host sends the datagram, it ( 3 ) a number in this field. Each router that processes the datagram decrements this number by 1. If this value, after being decremented, is zero, the router discards the datagram.This field is needed because routing tables in the Internet can become corrupted.A datagram may travel between two or more routers for a long time without ever getting delivered to the",
+   "options": [
+    "maximum",
+    "minimum",
+    "exact",
+    "certain"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "The TTL field was originally designed to hold a time stamp, which was decremented by each visited router. The datagram was ( 1 ) when the value became zero. However, for this scheme, all the machines must have synchronized clocks and must know how long it takes for a datagram to go from one machine to another. Today, this field is used mostly to control the ( 2 ) number of hops (routers) visited by the datagram. When a source host sends the datagram, it ( 3 ) a number in this field. Each router that processes the datagram decrements this number by 1. If this value, after being decremented, is zero, the router discards the datagram.This field is needed because routing tables in the Internet can become corrupted.A datagram may travel between two or more routers for a long time without ever getting delivered to the",
+   "options": [
+    "controls",
+    "transmits",
+    "stores",
+    "receives"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "The TTL field was originally designed to hold a time stamp, which was decremented by each visited router. The datagram was ( 1 ) when the value became zero. However, for this scheme, all the machines must have synchronized clocks and must know how long it takes for a datagram to go from one machine to another. Today, this field is used mostly to control the ( 2 ) number of hops (routers) visited by the datagram. When a source host sends the datagram, it ( 3 ) a number in this field. Each router that processes the datagram decrements this number by 1. If this value, after being decremented, is zero, the router discards the datagram.This field is needed because routing tables in the Internet can become corrupted.A datagram may travel between two or more routers for a long time without ever getting delivered to the",
+   "options": [
+    "switch",
+    "router",
+    "source host",
+    "destination host"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "The TTL field was originally designed to hold a time stamp, which was decremented by each visited router. The datagram was ( 1 ) when the value became zero. However, for this scheme, all the machines must have synchronized clocks and must know how long it takes for a datagram to go from one machine to another. Today, this field is used mostly to control the ( 2 ) number of hops (routers) visited by the datagram. When a source host sends the datagram, it ( 3 ) a number in this field. Each router that processes the datagram decrements this number by 1. If this value, after being decremented, is zero, the router discards the datagram.This field is needed because routing tables in the Internet can become corrupted.A datagram may travel between two or more routers for a long time without ever getting delivered to the",
+   "options": [
+    "lifetime",
+    "moving time",
+    "receiving time",
+    "transmitting time"
+   ],
+   "answer": "A",
+   "why": ""
+  }
+ ]
+}

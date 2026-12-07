@@ -1,0 +1,19 @@
+{
+  "name": "zhixue",
+  "productName": "智学题库学习系统 V1.0",
+  "version": "1.0.0",
+  "private": true,
+  "description": "面向学生的智能题库学习系统：知识点题库、自动组卷、在线答题判分、错题本与掌握度复习计划",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node lib/seed.js",
+    "check": "node test/run.js && node test/access.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

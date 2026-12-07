@@ -1,0 +1,910 @@
+{
+ "slug": "am-2023-05",
+ "year": 2023,
+ "session": "上",
+ "title": "2023年05月 网络工程师 上午卷（综合知识）真题",
+ "source": "2023年5月网络工程师上午真题（综合知识）真题+解析.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "固态硬盘的存储介质是（1）。",
+   "options": [
+    "光盘",
+    "闪存",
+    "软盘",
+    "磁盘\n【"
+   ],
+   "answer": "B",
+   "why": "考前重点强调的。"
+  },
+  {
+   "n": 2,
+   "stem": "虚拟存储技术把（2）有机地结合起来使用，从而得到一个更大容量的“内存”。",
+   "options": [
+    "内存与外存",
+    "Cache与内存",
+    "寄存器与Cache",
+    "Cache与外存\n【"
+   ],
+   "answer": "A",
+   "why": "以前考过的原题，我们存储专题直播也专门拿出来讲了的。"
+  },
+  {
+   "n": 3,
+   "stem": "下列接口协议中，不属于硬盘接口协议的是（3）。",
+   "options": [
+    "IDE",
+    "SATA",
+    "SPI",
+    "SCSI\n【"
+   ],
+   "answer": "C",
+   "why": "SPI接口一般指串行外设接口。串行外设接口（Serial Peripheral Interface）是一种同步外设接口，它可以使单片机与各种外围设备以串行方式进行通信以交换信息。"
+  },
+  {
+   "n": 4,
+   "stem": "进程所请求的资源得到满足，可以使进程的状态从（4）。",
+   "options": [
+    "运行态变为就绪态",
+    "运行态变为等待态",
+    "就绪态变为运行态",
+    "等待态变为就绪态\n【"
+   ],
+   "answer": "D",
+   "why": "了解操作系统几种状态转换。"
+  },
+  {
+   "n": 5,
+   "stem": "下列操作系统中，不属于国产操作系统的是（5） 。",
+   "options": [
+    "CentOS",
+    "Deepin",
+    "NeoKylin",
+    "HarmonyOS\n【"
+   ],
+   "answer": "A",
+   "why": "这是考前讲过的内容吧。"
+  },
+  {
+   "n": 6,
+   "stem": "采用多道程序设计可以有效地提高CPU、内存和I/O设备的（6）。",
+   "options": [
+    "灵活性",
+    "可靠性",
+    "兼容性",
+    "利用率\n【"
+   ],
+   "answer": "D",
+   "why": "多道程序设计是在计算机内存中同时存放几道相互独立的程序，使它们在管理程序控制之下，相互穿插地运行。两个或两个以上程序在计算机系统中同处于开始到结束之间的状态。这就称为多道程序设计。多道程序技术运行的特征：多道、宏观上并行、微观上串行。引入多道程序设计技术的根本目的是为了提高CPU的利用率，充分发挥计算机系统部件的并行性，现代计算机系统都采用了多道程序设计技术。"
+  },
+  {
+   "n": 7,
+   "stem": "在网络工程的生命周期中，对用户需求进行了解和分析是在（7）阶段。",
+   "options": [
+    "需求分析",
+    "设计",
+    "实施",
+    "运维\n【"
+   ],
+   "answer": "A",
+   "why": "送分题，顾名思义即可。"
+  },
+  {
+   "n": 8,
+   "stem": "下列工具软件中，不是网络运维常用工具的是（8）。",
+   "options": [
+    "SecureCRT",
+    "WireShark",
+    "Putty",
+    "Eclipse\n【"
+   ],
+   "answer": "D",
+   "why": "A和C是终端连接软件，B是抓包软件，Eclipse是开发环境（IDE），可以用于JavA、Python开发。"
+  },
+  {
+   "n": 9,
+   "stem": "下列描述中，不符合《中华人民共和国网络安全法》的是（9）。",
+   "options": [
+    "网络产品应当符合相关国家标准的强制性要求",
+    "网络运营者可根据业务需要自行决定网络日志的留存时间",
+    "网络运营者应当制定网给安全事件应急预案",
+    "网络运营者收集个人信息应避循正当、必要的原则\n【"
+   ],
+   "answer": "B",
+   "why": "《中华人民共和国网络安全法》规定网络日志留存时间不少于6个月。"
+  },
+  {
+   "n": 10,
+   "stem": "受到破坏后会对国家安全造成特别严重损害的信息系统应按照等级保护第（10）级的要求进行安全规划。",
+   "options": [
+    "二",
+    "三",
+    "四",
+    "五\n【"
+   ],
+   "answer": "D",
+   "why": "考前讲过一道类似的题。等保2.0中定级要素与安全保护等级的关系如下：受侵害的客体对客体的侵害程度一般损害 严重损害 特别严重损害公民、法人和其他组织的合法权益 第一级 第二级 第二级社会秩序、公共利益 第二级 第三级 第四级国家安全 第三级 第四级 第五级"
+  },
+  {
+   "n": 11,
+   "stem": "下列不属于双绞线测试参数的是（11）。",
+   "options": [
+    "近端串扰",
+    "衰减",
+    "丢包率",
+    "等效远端串扰\n【"
+   ],
+   "answer": "C",
+   "why": "丢包率属于网络性能测试。• 双绞线测试指标有：连接图、线路长度、近端串扰、环路电阻、特性阻抗、回波损耗、时延、衰减。• 光纤测试指标有：波长、回波损耗、时延、衰减。其中回波损耗和衰减既是双绞线测试指标，也是光纤测试指标。• 性能测试的参数包括：吞吐量、时延、帧丢失率、背靠背数据帧处理能力、地址缓冲容量、地址学习速率和协议的一致性等。"
+  },
+  {
+   "n": 12,
+   "stem": "下列不属于光纤跳线的接头类型的是（12）。",
+   "options": [
+    "FC",
+    "LC",
+    "SC",
+    "SFP\n【"
+   ],
+   "answer": "D",
+   "why": "SFP是光模块接口类型，表示千兆，SPF+表示万兆接口模块。"
+  },
+  {
+   "n": 13,
+   "stem": "Modem的主要作用是（13）。",
+   "options": [
+    "数模转换",
+    "路由转发",
+    "认证",
+    "地址转换\n【"
+   ],
+   "answer": "A",
+   "why": "猫主要实现模数转换。"
+  },
+  {
+   "n": 14,
+   "stem": "百兆以太网采用的数据编码方法是（）。",
+   "options": [
+    "曼彻斯特",
+    "64B/66B",
+    "8B/10B",
+    "4B/5B\n【"
+   ],
+   "answer": "D",
+   "why": "掌握几种编码的应用场景。编码类型 编码效率 应用场景曼彻斯特 50% 以太网差分曼彻斯特 50% 令牌环4B/5B 80%百兆以太网（100Base-TX先4B/5B编码，再MLT-3）8B/10B 80% 千兆以太网64B/66B 97% 万兆以太网"
+  },
+  {
+   "n": 15,
+   "stem": "若采用QAM调制的无噪声理想信道带宽为2MHz最大数据传输速率为28Mbps，则该信道采用的调制方式是（15）。",
+   "options": [
+    "QAM-128",
+    "QAM-64",
+    "QAM-32",
+    "QAM-16\n【"
+   ],
+   "answer": "A",
+   "why": "根据尼奎斯特定理R=Blog2N，B=2W=2*2M=4M，则28M=4Mlog2N，N=128。"
+  },
+  {
+   "n": 16,
+   "stem": "在我国商用密码算法体系中（16）属于摘要算法。",
+   "options": [
+    "SM2",
+    "SM3",
+    "SM4",
+    "SM9\n【"
+   ],
+   "answer": "B",
+   "why": "冲刺卷原题。"
+  },
+  {
+   "n": 17,
+   "stem": "使用Traceroute命令时，由中间路由器返回的ICMP超时报文中Type和Code分别是（17）。",
+   "options": [
+    "Type=3，Code=0",
+    "Type=8，Code=0",
+    "Type=11，Code=0",
+    "Type=12，Code=0\n【"
+   ],
+   "answer": "C",
+   "why": "tracertroute是Linux下的路径跟踪程序，中间都是TTL超时报文（Type=11，Code=0），最后一个是最后一个是端口不可达。而tracert是Windows下的跟踪程序，所有节点返回都是TTL超时报文。"
+  },
+  {
+   "n": 18,
+   "stem": "在EPON（Ethernet Passive Optical Network.以太网无源光网络）中.如果用户端的家庭网关或者交换机是运营商提供并统一进行VLAN管理，那么在UNI端口上VLAN操作模式优先配置为",
+   "options": [
+    "标记模式",
+    "透传模式",
+    "Trunk模式",
+    "Translation模式\n【"
+   ],
+   "answer": "B",
+   "why": "考过的原题。"
+  },
+  {
+   "n": 19,
+   "stem": "在IEEE标准体系中，WiFi6对应的标准是（19）。",
+   "options": [
+    "802.11ac",
+    "802.11n",
+    "802.11b",
+    "802.11ax\n【"
+   ],
+   "answer": "D",
+   "why": "考场冲刺直播重点强调的。"
+  },
+  {
+   "n": 20,
+   "stem": "在TCP建立连接的三次握手时,假设客户端发送的SYN段中的序号字段为a,则服务端回复的SYN+ACK段中的确认号为（20）。",
+   "options": [
+    "a",
+    "a+l",
+    "a+20",
+    "随机值\n【"
+   ],
+   "answer": "B",
+   "why": "ack=a+1，表示确认a已经收到，希望对方发送编号为a+1的报文。"
+  },
+  {
+   "n": 21,
+   "stem": "在OSI参考模型中，负责对应用层消息进行压缩，加密功能的层次为（21）。",
+   "options": [
+    "传输层",
+    "会话层",
+    "表示层",
+    "应用层\n【"
+   ],
+   "answer": "C",
+   "why": "掌握OSI各层功能。"
+  },
+  {
+   "n": 22,
+   "stem": "在TCP拥塞控制机制中，快速重传的目的是让主机在计时器超时前能够快速恢复，其触发条件是（22）。",
+   "options": [
+    "计时器超时",
+    "拥塞窗口超过阙值",
+    "收到该报文的ACK",
+    "收到3个冗余ACK\n【"
+   ],
+   "answer": "D",
+   "why": "快速重传的工作方式是当收到三个相同的ACK报文时，会在定时器过期之前，重传丢失的报文段。"
+  },
+  {
+   "n": 23,
+   "stem": "在RIP协议中，默认的最大度量值是（23）跳，除了设置最大度度量值外，还可以采用",
+   "options": [
+    "15",
+    "16",
+    "32",
+    "64"
+   ],
+   "answer": "A",
+   "why": "掌握路由基础，RIP最大跳数是15,16跳意味着不可达。RIP防环机制："
+  },
+  {
+   "n": 24,
+   "stem": "在RIP协议中，默认的最大度量值是（23）跳，除了设置最大度度量值外，还可以采用",
+   "options": [
+    "水平分割和垂直翻转",
+    "水平分割和路由毒化",
+    "垂直翻转和路由毒化",
+    "垂直翻转和毒化逆转\n【"
+   ],
+   "answer": "B",
+   "why": "掌握路由基础，RIP最大跳数是15,16跳意味着不可达。RIP防环机制："
+  },
+  {
+   "n": 25,
+   "stem": "运行OSPF协议的路由器每（25）秒向各个接口发送一次Hello报文，该报文的作用不包括",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "answer": "A",
+   "why": "广播网络hello是10s，NBMA网络hello是30s，默认都是广播型网络（如以太网）。同步数据库采用LSA报文。"
+  },
+  {
+   "n": 26,
+   "stem": "运行OSPF协议的路由器每（25）秒向各个接口发送一次Hello报文，该报文的作用不包括",
+   "options": [
+    "发现并建立邻居关系",
+    "选举DR/BDR",
+    "建立双向通讯关系",
+    "同步数据库\n【"
+   ],
+   "answer": "D",
+   "why": "广播网络hello是10s，NBMA网络hello是30s，默认都是广播型网络（如以太网）。同步数据库采用LSA报文。"
+  },
+  {
+   "n": 27,
+   "stem": "下列用于AS之间的路由协议是（27）。",
+   "options": [
+    "RIP",
+    "OSPF",
+    "BGP",
+    "IS-IS\n【"
+   ],
+   "answer": "C",
+   "why": "典型送分题，AS之间的协议是EGP，最典型的是BGP。"
+  },
+  {
+   "n": 28,
+   "stem": "以下关于Telnet的叙述中，不正确的是（28）。",
+   "options": [
+    "Telnet支持命令模式和会话模式",
+    "Telnet采用明文传输",
+    "Telnet默认端口是23",
+    "Telnet采用UDP协议\n【"
+   ],
+   "answer": "D",
+   "why": "Telnet采用TCP协议。"
+  },
+  {
+   "n": 29,
+   "stem": "以下关于DHCP服务的说法中，正确的是（29）。",
+   "options": [
+    "DHCP服务器可以远程操作客户端，开启或关闭服务",
+    "在同一子网中有且仅能有一台DHCP服务器",
+    "在DHCP服务域内，可以确保工作站使用固定的IP地址",
+    "DHCP客户端需配置正确的服务器地址才能使用DHCP服务\n【"
+   ],
+   "answer": "C",
+   "why": "客户端开启或关闭DHCP服务，可以手动配置，也可以网管软件远程操作。一台子网中可能有多台DHCP（1台主域名服务器，N台辅助域名服务器，通过DNS通知保存信息一致 ）。 DHCP客户端不需要知道DHCP服务器地址，通过DHCP Discover广播发现DHCP服务器。"
+  },
+  {
+   "n": 30,
+   "stem": "WWW的控制协议是（30）。",
+   "options": [
+    "FTP",
+    "HTTP",
+    "SSL",
+    "DNS\n【"
+   ],
+   "answer": "B",
+   "why": "掌握基础。"
+  },
+  {
+   "n": 31,
+   "stem": "下面由于收取电子邮件的协议是（31）。",
+   "options": [
+    "SMTP",
+    "SNMP",
+    "ICMP",
+    "POP3\n【"
+   ],
+   "answer": "D",
+   "why": "邮件三剑客：SMTP发，POP3收，IMAP同步。"
+  },
+  {
+   "n": 32,
+   "stem": "IPv6组播地址的前缀是（32）。",
+   "options": [
+    "FF",
+    "FE",
+    "FD",
+    "FC\n【"
+   ],
+   "answer": "A",
+   "why": "IPv6组播地址前8为是11111111，即FF。"
+  },
+  {
+   "n": 33,
+   "stem": "要查DNS域内的权威域名服务器信息，可查看（33）资源记录。",
+   "options": [
+    "SOA",
+    "NS",
+    "PTR",
+    "A\n【"
+   ],
+   "answer": "B",
+   "why": "NS对应的都是权威域名服务器，可能有多台。SOA名叫起始授权机构记录,SOA记录说明了在众多NS记录里那一台才是主要的服务器。NS记录说明了有多台服务器在进行解析,但哪一个才是主服务器呢,NS并没有说明,这个就要看SOA记录。"
+  },
+  {
+   "n": 34,
+   "stem": "在Linux操作系统中通常使用（34）作为Web服务器，其默认的Web站点的目录为",
+   "options": [
+    "IIS",
+    "Apache",
+    "NFS",
+    "MySQL"
+   ],
+   "answer": "B",
+   "why": "掌握Linux基础，记忆即可。"
+  },
+  {
+   "n": 35,
+   "stem": "在Linux操作系统中通常使用（34）作为Web服务器，其默认的Web站点的目录为",
+   "options": [
+    "/etc/httpd",
+    "/var/log/httpd",
+    "/etc/home",
+    "/home/httpd\n【"
+   ],
+   "answer": "D",
+   "why": "掌握Linux基础，记忆即可。"
+  },
+  {
+   "n": 36,
+   "stem": "为了方便运维人员远程维护Windows Server2008R2服务器，需要在服务器上启用（36）服务。",
+   "options": [
+    "DHCP",
+    "FTP",
+    "DNS",
+    "远程桌面\n【"
+   ],
+   "answer": "D",
+   "why": "Windows下远程管理是远程桌面服务RDP，基于TCP 3389端口。Linux下原理管理是SSH（命令行），基于TCP 22端口，或VNC（图形化），基于TCP 5900端口。"
+  },
+  {
+   "n": 37,
+   "stem": "FTP服务可以开启匿名登录功能，其用户名是（37），若要上传文件，应使用（38）命令。",
+   "options": [
+    "root",
+    "user",
+    "guest",
+    "anonymous"
+   ],
+   "answer": "D",
+   "why": "了解FTP的基本操作。"
+  },
+  {
+   "n": 38,
+   "stem": "FTP服务可以开启匿名登录功能，其用户名是（37），若要上传文件，应使用（38）命令。",
+   "options": [
+    "copy",
+    "paste",
+    "put",
+    "get\n【"
+   ],
+   "answer": "C",
+   "why": "了解FTP的基本操作。"
+  },
+  {
+   "n": 39,
+   "stem": "邮件客户端使用（39）协议同步服务器和客户端之间的邮件列表。",
+   "options": [
+    "POP3",
+    "SMTP",
+    "IMAP",
+    "SSL\n【"
+   ],
+   "answer": "C",
+   "why": "邮件三剑客：SMTP发，POP3收，IMAP同步。"
+  },
+  {
+   "n": 40,
+   "stem": "在Windows平台上，命令：arp -d的作用是（40）。",
+   "options": [
+    "开启ARP学习功能",
+    "添加条ARP记录",
+    "显示当前ARP记录",
+    "删除所有ARP记录\n【"
+   ],
+   "answer": "D",
+   "why": "arp -a是查看arp缓存表，arp -d是删除，arp -s是静态绑定。"
+  },
+  {
+   "n": 41,
+   "stem": "0.123.2，为禁止外部用户对财务服务器的访问，管理员应在边界防火墙上配（41）策略，该条策略配置的源地址应为（42）。",
+   "options": [
+    "地址转换",
+    "访问控制",
+    "入侵防御",
+    "VPN"
+   ],
+   "answer": "B",
+   "why": "访问控制策略，源是any，即0.0.0.0 255.255.255.255，其中源地址是"
+  },
+  {
+   "n": 42,
+   "stem": "0.123.2，为禁止外部用户对财务服务器的访问，管理员应在边界防火墙上配（41）策略，该条策略配置的源地址应为（42）。",
+   "options": [
+    "0.0.0.0",
+    "10.0.122.1",
+    "10.0.123.2",
+    "10.0.123.2\n【"
+   ],
+   "answer": "A",
+   "why": "访问控制策略，源是any，即0.0.0.0 255.255.255.255，其中源地址是"
+  },
+  {
+   "n": 43,
+   "stem": "PKI体系中，由SSL/TLS实现HTTPS应用，浏览器和服务器之间用于加密http消息的方式是（43），如果服务器的证书被撤销，那么所产生的后果是（44）。如果此时浏览器继续与该服务器通信，所存在的安全隐患为（45）。",
+   "options": [
+    "对方公钥+公钥加密",
+    "本方公钥+公钥加密",
+    "会话密钥+公钥加密",
+    "会话密钥+对称加密"
+   ],
+   "answer": "D",
+   "why": "加密http消息肯定是对称加密，这个对称密钥（即会话密钥）是通过公钥算法完成交换的（这个通信工程师考过案例分析，回头给大家详细分析）。证书被撤销，客户端无法信任服务器，会弹出不安全的提示，加密消息可能被第三方解密。"
+  },
+  {
+   "n": 44,
+   "stem": "PKI体系中，由SSL/TLS实现HTTPS应用，浏览器和服务器之间用于加密http消息的方式是（43），如果服务器的证书被撤销，那么所产生的后果是（44）。如果此时浏览器继续与该服务器通信，所存在的安全隐患为（45）。",
+   "options": [
+    "服务器不能执行加解密",
+    "服务器不能执行签名",
+    "客户端无法再信任服务器",
+    "客户端无法发送加密消息给服务器"
+   ],
+   "answer": "C",
+   "why": "加密http消息肯定是对称加密，这个对称密钥（即会话密钥）是通过公钥算法完成交换的（这个通信工程师考过案例分析，回头给大家详细分析）。证书被撤销，客户端无法信任服务器，会弹出不安全的提示，加密消息可能被第三方解密。"
+  },
+  {
+   "n": 45,
+   "stem": "PKI体系中，由SSL/TLS实现HTTPS应用，浏览器和服务器之间用于加密http消息的方式是（43），如果服务器的证书被撤销，那么所产生的后果是（44）。如果此时浏览器继续与该服务器通信，所存在的安全隐患为（45）。",
+   "options": [
+    "浏览器发送的消息可能会丢失",
+    "加密消息可能会被第三方解密",
+    "加密的消息可能会被篡改",
+    "客户端身份可能会遭到泄露\n【"
+   ],
+   "answer": "B",
+   "why": "加密http消息肯定是对称加密，这个对称密钥（即会话密钥）是通过公钥算法完成交换的（这个通信工程师考过案例分析，回头给大家详细分析）。证书被撤销，客户端无法信任服务器，会弹出不安全的提示，加密消息可能被第三方解密。"
+  },
+  {
+   "n": 46,
+   "stem": "在SNMP各项功能中属于网络控制功能的是（46）。",
+   "options": [
+    "性能管理",
+    "计费管理",
+    "配置管理",
+    "故障管理\n【"
+   ],
+   "answer": "C",
+   "why": "控制是可以下发指令的，应该很好理解。"
+  },
+  {
+   "n": 47,
+   "stem": "以下关于ICMP的叙述中，错误的是（47）。",
+   "options": [
+    "ICMP封装在IP数据报的数据部分",
+    "ICMP消息的传输是可靠的",
+    "ICMP是IP协议必需的一个部分",
+    "ICMP可用来进行差错控制\n【"
+   ],
+   "answer": "B",
+   "why": "ICMP直接封装在IP中，没有TCP封装，不可靠。"
+  },
+  {
+   "n": 48,
+   "stem": "某主机无法上网，查看本地连接后，发现只有发送包没有接收包，故障原因可能是",
+   "options": [
+    "网线没有插好",
+    "DNS配置错误",
+    "IP地址配置错误",
+    "TCP/IP协议故障\n【"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "SNMP的传输层协议是（49）。",
+   "options": [
+    "UDP",
+    "TCP",
+    "IP",
+    "ICMP\n【"
+   ],
+   "answer": "A",
+   "why": "送分题。"
+  },
+  {
+   "n": 50,
+   "stem": "SNMP的消息类型不包含（50）。",
+   "options": [
+    "Get-Request",
+    "Get-Next-Request",
+    "Get-Response",
+    "Get-Next-Response\n【"
+   ],
+   "answer": "D",
+   "why": "牢记SNMP的5个报文。"
+  },
+  {
+   "n": 51,
+   "stem": "下列IP地址中不能够被路由器转发的是（51）。",
+   "options": [
+    "192.169.102.78",
+    "101.10.10.251",
+    "127.16.23.1",
+    "172.33.22.16\n【"
+   ],
+   "answer": "C",
+   "why": "广播和环回地址不能被路由器转发。"
+  },
+  {
+   "n": 52,
+   "stem": "IPv4地址192.168.10.201/26的子网掩码是（52），其网络号地是（53）。",
+   "options": [
+    "255.255.255.0",
+    "255.255.255.128",
+    "255.255.192.0",
+    "255.255.255.192"
+   ],
+   "answer": "D",
+   "why": "/26的子网掩码是255.255.255.192,地址块是2 32-26=2=64，那么子网都是64的倍数，201落到192.168.10.192子网。"
+  },
+  {
+   "n": 53,
+   "stem": "IPv4地址192.168.10.201/26的子网掩码是（52），其网络号地是（53）。",
+   "options": [
+    "192168.10.0",
+    "192.168.10.64",
+    "192.168.10.192",
+    "192.168.10.128\n【"
+   ],
+   "answer": "C",
+   "why": "/26的子网掩码是255.255.255.192,地址块是2 32-26=2=64，那么子网都是64的倍数，201落到192.168.10.192子网。"
+  },
+  {
+   "n": 54,
+   "stem": "路由器收到一个目标地址为201.46.17.4的数据包，应将该数据包发往（54）子网网。",
+   "options": [
+    "201.46.0.0/21",
+    "201.46.16.0/20",
+    "201.46.8.0/22",
+    "201.46.20.0/22\n【"
+   ],
+   "answer": "B",
+   "why": "本质是求ABCD的子网范围，看哪个范围内包含201.46.17.4这个地址。"
+  },
+  {
+   "n": 55,
+   "stem": "将连续的2个C类地址聚合后，子网掩码最长是（55）位。",
+   "options": [
+    "24",
+    "23",
+    "22",
+    "21\n【"
+   ],
+   "answer": "B",
+   "why": "可以随便抽2个/24的地址，合并试一下就知道了。"
+  },
+  {
+   "n": 56,
+   "stem": "以下关于命令user-interface vty O的说法中，正确的是（56）。",
+   "options": [
+    "配置用户等级为配置级",
+    "不允许连接虚拟终端",
+    "进入到交换机的远程登录用户界面",
+    "连接交换机不需要输入密码\n【"
+   ],
+   "answer": "C",
+   "why": "vty接口是用户远程登录的虚拟接口。"
+  },
+  {
+   "n": 57,
+   "stem": "在交换机上执行某命令显示结果如下，该命令的作用是（57）。Main board:Check startup software......ok Check configuration file....ok Check PAF...................ok Check Patch........ ........ok PAF is fitted with startup software Info: Slave board is not existing",
+   "options": [
+    "检查资源文件是否正确",
+    "对资源文件进行CRC校验",
+    "激活设备存储器中的License文件",
+    "系统回滚到上一个正常启动的版本状态\n【"
+   ],
+   "answer": "A",
+   "why": "启动软件正常、配置文件正常、风扇正常、补丁正常。命令使用指南：一般配置完下次启动的资源文件后，用此命令检查一下配置的资源文件是否完整、格式和版本是否正确。# 检查资源文件是否正确。<HUAWEI> check startup Main board:Check startup software.......ok Check configuration file.....ok Check PAF....................ok Check Patch..................ok PAF is fitted with startup software Info: Slave board is not existing.# 对资源文件进行CRC校验。<HUAWEI> check startup crc Warning: This operation will take several minutes! Continue?[Y/N]:y Check startup software CRC....................................................ok Info: Slave board is not existing.display module-information"
+  },
+  {
+   "n": 58,
+   "stem": "1.1.1/32            Static    60      0         D        0.0.0.0          NULL0",
+   "options": [
+    "Proto",
+    "Pre",
+    "Cost",
+    "Flags\n【"
+   ],
+   "answer": "D",
+   "why": "标记是Flags。"
+  },
+  {
+   "n": 59,
+   "stem": "以下关于VLAN标识的叙述中，错误的是（59）。",
+   "options": [
+    "VLAN ID用12bit表示",
+    "VLAN ID的扩展范围是1025-4096",
+    "VLAN ID标准范围内可用于Ethernet的VLAN ID为1-1005",
+    "VLAN Name用32个字符表示，可以是字母和数字。\n【"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "IEEE802.1q规定VLAN的Tag字段中，用来定义帧的优先级的是（）。",
+   "options": [
+    "PRI",
+    "CFI",
+    "TPID",
+    "VID\n【"
+   ],
+   "answer": "A",
+   "why": "考过的原题，也重点强调过，VLAN字段要求掌握的是PRI和VID。"
+  },
+  {
+   "n": 61,
+   "stem": "（ 61）命令可通过VLAN对二层流量隔离，实现对网络资源控制。",
+   "options": [
+    "management-vlan",
+    "voice-vlan",
+    "mux-vlan",
+    "aggrtgate-vlan\n【"
+   ],
+   "answer": "C",
+   "why": "MUX VLAN能够提供VLAN内的二层流量隔离机制。MUX VLAN的类型如下所示：• 主VLAN：加入主VLAN的接口可以和MUX VLAN内的所有接口进行通信。• 从VLAN：（1）隔离型从VLAN：同一VLAN内接口之间不能互相通信，可以与主VLAN接口通信，不同从VLAN之间不能互相通信。（2）互通型从VLAN：同一VLAN内接口之间可以互相通信，可以与主VLAN接口通信，不同从VLAN之间不能互相通信。"
+  },
+  {
+   "n": 62,
+   "stem": "在交换机SWA上执行如下命令后，输出如下：[SWA] display stp------[CIST Global Info][Mode MSTP] ------CIST Bridge: 32768.000f-e23e-f9bO Bridge Times: Hello 2s MaxAge 20s FwDly 15s MaxHop 20从输出结果可以判断（62）。",
+   "options": [
+    "SWA的桥ID是32768",
+    "SWA是根桥",
+    "SWA工作在RSTP模式",
+    "SWA工作在MSTP模式\n【"
+   ],
+   "answer": "D",
+   "why": "根桥的优先级是32768，本地不一定是根桥。"
+  },
+  {
+   "n": 63,
+   "stem": "在5G技术中，用于提升接入用户数的技术是（63）。",
+   "options": [
+    "MIMO",
+    "NGV",
+    "SOMA",
+    "SDN\n【"
+   ],
+   "answer": "A",
+   "why": "MIMO可以提升带宽和接入用户数量，SOMA（半正交频分多址）是4.5G的接入技术，SDN是软件定义网络，实现控制层面和数据层面分离。"
+  },
+  {
+   "n": 64,
+   "stem": "在100Base-T以太网中，若争用时间片为25.6us，某站点在发送帧时已经连续3次冲突，则基于二进制指数回退算法，该站点需等待的最短和最长时间分别是（64）。",
+   "options": [
+    "Ous和179.2us",
+    "Ous和819.2ns",
+    "25.6ns和179.2ns",
+    "25.6ns和819.2ns\n【"
+   ],
+   "answer": "A",
+   "why": "冲突三次之后的，退避窗口为Random[0,7]*25.6us。"
+  },
+  {
+   "n": 65,
+   "stem": "以下关于2.4G和5G无线网络区别的说法中，错误的是（65）。",
+   "options": [
+    "2.4G相邻信道间有干扰，5G相邻信道几乎无干扰",
+    "5G比2.4G的传输速度快",
+    "穿过障碍物传播时5G比2.4G衰减小",
+    "5G比2.4G的工作频段范围大\n【"
+   ],
+   "answer": "C",
+   "why": "5G衰减大，覆盖范围小。"
+  },
+  {
+   "n": 66,
+   "stem": "某公司有20间办公室，均分布在办公大楼的同一楼层，计划在办公区域组建无线网络，为移动工作终端提供无线网络接入，要求连接一次网络后，均可以在各办公室无缝漫游，下列组网方案最合理的是（66）。",
+   "options": [
+    "各办公室部署互联网接入无线路由器供终端接入",
+    "各办公室部署瘦AP供终端接入，并通过交换机连接到互联网接入路山器",
+    "各办公室部署胖AP供终端接入，并通过交换机连接到互联网接入路由器",
+    "各办公室均部署瘦AP供终端接入，并通过交换机连接到AC和互联网接入路由器\n【"
+   ],
+   "answer": "D",
+   "why": "基础题目，企业无线都是瘦AP+AC模式。"
+  },
+  {
+   "n": 67,
+   "stem": "FC-SAN存储常通过光纤与服务器的（67）连接。",
+   "options": [
+    "光口网卡",
+    "USB接口",
+    "光纤通道卡",
+    "RAID控制器\n【"
+   ],
+   "answer": "C",
+   "why": "不要误选A，以太网也有光口网卡。光纤通道卡即HBA卡，一般用于FC连接。"
+  },
+  {
+   "n": 68,
+   "stem": "以下关于结构化布线系统的说法中，错误的是（68）。",
+   "options": [
+    "工作区子系统是网络管理人员的值班场所，需要配备不间断电源",
+    "干线子系统实现各楼层配线间和建筑物设备间的互联",
+    "设备间子系统有建筑物进户线、交换设备等设施组成",
+    "建筑群子系统实现各建筑物设备间的互联\n【"
+   ],
+   "answer": "A",
+   "why": "UPS放到机房里面。"
+  },
+  {
+   "n": 69,
+   "stem": "以下关于三层模型核心层设计的说法中，错误的是（69）。",
+   "options": [
+    "核心层是整个网络的高速骨干，应有冗余设计",
+    "核心层应有包过滤和策略路由设计，提升网络安全防护",
+    "核心层连接的设备不应过多",
+    "需要访何互联网时，核心层应包括一条或多条连接到外部网络的连接\n【"
+   ],
+   "answer": "B",
+   "why": "三层网络模型中核心层只负责高速转发，别的基本什么都不做。"
+  },
+  {
+   "n": 70,
+   "stem": "计算机等级保护第三级对信息系统用户身份鉴别的要求是：在第二级要求基础上，（70）。",
+   "options": [
+    "应设置登录密码复杂度要求并定期更换",
+    "应具有登录失败处理功能",
+    "应采取措施，防止鉴别信息在传输过程中被窃听",
+    "应采取双因子登录认证，且其中一种鉴别技术应至少使用密码技术\n【"
+   ],
+   "answer": "D",
+   "why": "有点难度，稍微记忆一下。"
+  },
+  {
+   "n": 71,
+   "stem": "An Intrusion (71) System (IDS) is a system that monitors network traffic for suspicious activity and alert when such activity is discovered While (72) detection and reporting are the primary functions of an IDS. Some IDSs are also capable of taking actions when (73) activity or anomalous traffic is detected, including (74) traffic sent from suspicious internet Protocol（IP）addresses,any malicious venture or violation is normally reported either to an administrator or collected centrally using a (75) information and event managements (IEM)system. A SIEM system integrates outputs from multiple sources and uses alarm filtering techniques to differentiate malicious activity from false alarms.",
+   "options": [
+    "Detection",
+    "Defending",
+    "Definition",
+    "Description"
+   ],
+   "answer": "A",
+   "why": "入侵（71）系统（IDS）是一个监控网络流量以发现可疑活动并在发现这种活动时发出警报的系统，（72）检测和报告是IDS的主要功能。当检测到（73）活动或异常流量时，有些IDS还可以采取行动，包括（74）从可疑的互联网协议（IP）发送的流量，任何恶意行为或违规行为通常会报告给管理员或使用（75）信息事件管理（SIEM）系统集中收集。SIEM系统集成了多个源的输出，并使用警报过滤技术来区分恶意活动和误报。（71）A.检测        B.防御        C.定义        D.描述（72）A.连接        B.异常        C.行为        D.错误（73）A.正常的      B.高频的      C.恶意的      D.已知的（74）A.接收        B.阻塞        C.响应        D.存储（75）A.状态        B.服务        C.安全        D.部分"
+  },
+  {
+   "n": 72,
+   "stem": "An Intrusion (71) System (IDS) is a system that monitors network traffic for suspicious activity and alert when such activity is discovered While (72) detection and reporting are the primary functions of an IDS. Some IDSs are also capable of taking actions when (73) activity or anomalous traffic is detected, including (74) traffic sent from suspicious internet Protocol（IP）addresses,any malicious venture or violation is normally reported either to an administrator or collected centrally using a (75) information and event managements (IEM)system. A SIEM system integrates outputs from multiple sources and uses alarm filtering techniques to differentiate malicious activity from false alarms.",
+   "options": [
+    "connection",
+    "anomaly",
+    "action",
+    "error"
+   ],
+   "answer": "B",
+   "why": "入侵（71）系统（IDS）是一个监控网络流量以发现可疑活动并在发现这种活动时发出警报的系统，（72）检测和报告是IDS的主要功能。当检测到（73）活动或异常流量时，有些IDS还可以采取行动，包括（74）从可疑的互联网协议（IP）发送的流量，任何恶意行为或违规行为通常会报告给管理员或使用（75）信息事件管理（SIEM）系统集中收集。SIEM系统集成了多个源的输出，并使用警报过滤技术来区分恶意活动和误报。（71）A.检测        B.防御        C.定义        D.描述（72）A.连接        B.异常        C.行为        D.错误（73）A.正常的      B.高频的      C.恶意的      D.已知的（74）A.接收        B.阻塞        C.响应        D.存储（75）A.状态        B.服务        C.安全        D.部分"
+  },
+  {
+   "n": 73,
+   "stem": "An Intrusion (71) System (IDS) is a system that monitors network traffic for suspicious activity and alert when such activity is discovered While (72) detection and reporting are the primary functions of an IDS. Some IDSs are also capable of taking actions when (73) activity or anomalous traffic is detected, including (74) traffic sent from suspicious internet Protocol（IP）addresses,any malicious venture or violation is normally reported either to an administrator or collected centrally using a (75) information and event managements (IEM)system. A SIEM system integrates outputs from multiple sources and uses alarm filtering techniques to differentiate malicious activity from false alarms.",
+   "options": [
+    "normal",
+    "frequent",
+    "malicious",
+    "known"
+   ],
+   "answer": "C",
+   "why": "入侵（71）系统（IDS）是一个监控网络流量以发现可疑活动并在发现这种活动时发出警报的系统，（72）检测和报告是IDS的主要功能。当检测到（73）活动或异常流量时，有些IDS还可以采取行动，包括（74）从可疑的互联网协议（IP）发送的流量，任何恶意行为或违规行为通常会报告给管理员或使用（75）信息事件管理（SIEM）系统集中收集。SIEM系统集成了多个源的输出，并使用警报过滤技术来区分恶意活动和误报。（71）A.检测        B.防御        C.定义        D.描述（72）A.连接        B.异常        C.行为        D.错误（73）A.正常的      B.高频的      C.恶意的      D.已知的（74）A.接收        B.阻塞        C.响应        D.存储（75）A.状态        B.服务        C.安全        D.部分"
+  },
+  {
+   "n": 74,
+   "stem": "An Intrusion (71) System (IDS) is a system that monitors network traffic for suspicious activity and alert when such activity is discovered While (72) detection and reporting are the primary functions of an IDS. Some IDSs are also capable of taking actions when (73) activity or anomalous traffic is detected, including (74) traffic sent from suspicious internet Protocol（IP）addresses,any malicious venture or violation is normally reported either to an administrator or collected centrally using a (75) information and event managements (IEM)system. A SIEM system integrates outputs from multiple sources and uses alarm filtering techniques to differentiate malicious activity from false alarms.",
+   "options": [
+    "receiving",
+    "blocking",
+    "replying",
+    "storing"
+   ],
+   "answer": "B",
+   "why": "入侵（71）系统（IDS）是一个监控网络流量以发现可疑活动并在发现这种活动时发出警报的系统，（72）检测和报告是IDS的主要功能。当检测到（73）活动或异常流量时，有些IDS还可以采取行动，包括（74）从可疑的互联网协议（IP）发送的流量，任何恶意行为或违规行为通常会报告给管理员或使用（75）信息事件管理（SIEM）系统集中收集。SIEM系统集成了多个源的输出，并使用警报过滤技术来区分恶意活动和误报。（71）A.检测        B.防御        C.定义        D.描述（72）A.连接        B.异常        C.行为        D.错误（73）A.正常的      B.高频的      C.恶意的      D.已知的（74）A.接收        B.阻塞        C.响应        D.存储（75）A.状态        B.服务        C.安全        D.部分"
+  },
+  {
+   "n": 75,
+   "stem": "An Intrusion (71) System (IDS) is a system that monitors network traffic for suspicious activity and alert when such activity is discovered While (72) detection and reporting are the primary functions of an IDS. Some IDSs are also capable of taking actions when (73) activity or anomalous traffic is detected, including (74) traffic sent from suspicious internet Protocol（IP）addresses,any malicious venture or violation is normally reported either to an administrator or collected centrally using a (75) information and event managements (IEM)system. A SIEM system integrates outputs from multiple sources and uses alarm filtering techniques to differentiate malicious activity from false alarms.",
+   "options": [
+    "status",
+    "service",
+    "security",
+    "section\n【"
+   ],
+   "answer": "C",
+   "why": "入侵（71）系统（IDS）是一个监控网络流量以发现可疑活动并在发现这种活动时发出警报的系统，（72）检测和报告是IDS的主要功能。当检测到（73）活动或异常流量时，有些IDS还可以采取行动，包括（74）从可疑的互联网协议（IP）发送的流量，任何恶意行为或违规行为通常会报告给管理员或使用（75）信息事件管理（SIEM）系统集中收集。SIEM系统集成了多个源的输出，并使用警报过滤技术来区分恶意活动和误报。（71）A.检测        B.防御        C.定义        D.描述（72）A.连接        B.异常        C.行为        D.错误（73）A.正常的      B.高频的      C.恶意的      D.已知的（74）A.接收        B.阻塞        C.响应        D.存储（75）A.状态        B.服务        C.安全        D.部分"
+  }
+ ]
+}

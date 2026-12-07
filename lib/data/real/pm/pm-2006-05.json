@@ -1,0 +1,60 @@
+{
+ "slug": "pm-2006-05",
+ "year": 2006,
+ "session": "上",
+ "title": "网络工程师（中级）2006 年上半年下午卷 · 真题 5 大题 75 分",
+ "source": "2006年上半年网络工程师下午真题（案例分析）.pdf",
+ "count": 5,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "阅读以下说明，回答问题 1 至问题 5，将解答填入答题纸对应的解答栏内。\n【说明】\n某小区采用 hfc 接入 internet 的解决方案进行网络设计，网络结构如图 1-1 所示。\n【问题 1】（3 分）\n网络设计流程通常由以下五阶段组成：\na．确定网络物理结构\nb．确定网络逻辑结构\nc．对现有网络的体系结构进行分析\nd．安装和维护\ne.需求分析\n根据网络开发设计的过程，给出上述五个阶段的先后排序：___（1）___。\n【问题 2】（5 分）\n为图 1-1 中（2）～（6）处选择对应的设备名称，填入答题纸对应的解答栏内。\n备选设备：cmts、以太网交换机、光收发器、光电转换节点、cable modem\n【问题 3】（2 分）\n在答题纸对应的解答栏内填写图 1-1 中（7）、（8）处对应的传输介质。\n【问题 4】（3 分）\ncable modem 接收从 cmts 发送来的___（9）___调制信号，经解调后重建以太帧。在相反方向上，接收到的以\n太帧被封装在时隙中，经___（10）___调制后，通过 hfc 网络的上行信道传送给 cmts。\n（9）\na．qam\nb．qpsk\nc．gmsk\nd．dmt\n（10）\na．qam\nb．qpsk\nc．gmsk\nd．dmt\n【问题 5】（2 分）\n有线电视 hfc 网络的上、下行信道是非对称的，容易产生噪声、影响传输质量的是上行信道还是下行信道？",
+   "figure": "/assets/figs/pm/pm-2006-05-c1.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "阅读以下说明，回答问题 1 至问题 8，将解答填入答题纸对应的解答栏内。\n【说明】\nlinux 系统开机引导时首先启动内核，由内核检查和初始化硬件设备，载入设备的驱动程序模块，安装 root 文\n件系统，然后内核将启动一个名为 init 的进程。在 init 运行完成并启动其它必要的后续进程后，系统开始运\n行，引导过程结束。init 进程启动时需要读取 inittab 配置文件，该文件确定 init 在系统启动和关机时的工\n作特性。典型的 inittab 文件内容见以下清单：\n#\n# inittab this file describes how the init process should set up\n# the system in a certain run-level.\n#\n# default runlevel. the runlevels used by rids are:\n# 0 - halt （do not set initdefault to this）\n# 1 - single user mode\n# 2 - multiuser， without nfs （the same as 3， ifyou do not have networking）\n# 3 - full multiuser mode\n# 4 - unused\n# 5 -x11\n# 6 - reboot （do not set initdefault to this）\n#\nid:5:initdefault:\n# system initialization.\nsi::sysinit:/et~/rc.d/rc.sysinit\n10:0:wait:/etc/rc.d/rc 0\n11:1 :wait:/etc/rc.d/rc 1\n12:2:wait:/etc/rc.d/rc 2\n13:3 :wait’/ete/rc.d/re 3\n14:4:wait:/etc/rc.d/rc 4\n15:5:wait:/etc/rc.d/rc 5\n16:6:wait:/et~/rc.d/rc 6\n# trap ctrl-alt-delete\nca::ctrlaltdel:/sbin/shutdown -t3 -r now\n# when our ups tells us power has failed， assume we have a few minutes\n# of power left. schedule a shutdown for 2 minutes from now.\n# this does， of course， assume you have powerd installed and your\n# ups connected and working correctly.\npf::poweffail:/sbin/shutdown -f-h +2 \"power failure system shutting down\"\n# if power was restored before the shutdown kicked in， cancel it.\npr: 12345:powerokwait:/sbin/shutdown-c \"power restored; shutdown cancelled\"\n# run gettys in standard mnlevels\n1:2345:respawn:/sbin/mingetty tty 1\n2:2345:respawn:/sbin/mingetty tty2\n3:2345 :respawn:/sbin/mingetty tty3\n4:2345:respawn:/sbin/mingetty try4\n5:2345:respawn:/sbin/mingetty try5\n6:2345:respawn:/sbin/mingetty try6\n# run xdm in runlevel 5\nx:5 :respawn:/etc/x11/prefdm -nodaemon\n【问题 1】（2 分）\n启动 init 进程前，不需要经过___（1）___步骤。\na．lilo 加载内核 b．检测内存 c．加载文件系统 d．启动网络支持\n【问题 2】（2 分）\ninittab 文件存放在___（2）___目录中。\na．/etc b．/boot c．/sbin d．/root\n【问题 3】（2 分）\nlinux 系统运行级别 3 工作在___（3）___状态。\na．单用户字符模式\nb．多用户字符模式\nc．单用户图形模式\nd．多用户图形模式\n【问题 4】（2 分）\n根据说明中 inittab 文件的内容，系统引导成功后，工作在___（4）___状态。\na．单用户字符模式\nb．多用户字符模式\nc．单用户图形模式\nd．多用户图形模式\n【问题 5】（2 分）\n在系统控制台，___（5）___用 ctrl+alt+delete 组合键来重新引导服务器。\na．允许 b．不允许\n【问题 6】（2 分）\n假设 root 用户执行“init0”命令，系统将会___（6）___。\na．暂停 b．关机 c．重新启动 d．初始化\n【问题 7】（2 分）\nroot 用户执行“psauxlgrepinit”’命令，得到 init 的 pid 是___（7）___。\na．0 b．1 c．2 d．3\n【问题 8】（1 分）\n根据上述 inittab 文件的内容，系统在引导过程结束前，至少还要执行___（8）___进程。\na．rc．sysinit\nb．rc．sysinit 和 rc 5\nc．rc．sysinit， rc0， rcl， rc2， rc3， re4， rc5 和 qlrc6\nd．rc0， rcl， rc2， rc3， rc4， rc5 和 glrc6",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "阅读以下说明，回答问题 1 至问题 6，将解答填入答题纸对应的解答栏内。\n【说明】\n某单位局域网通过 isp 提供的宽带线路与。internet 相连，isp 分配的公网 ip 地址为 202.117.12.32/29，局\n域网中一部分计算机通过代理服务器访问 internet，而另一部分计算机不经过代理服务器直接访问 intemet。\n其网络连接方式及相关的网络参数如图 3-1 所示。\n【问题 1】（6 分）\n根据图 3-1 所给出的网络连接方式及相关的网络参数，区域（a）与区域（b）中计算机的网络参数配置（如图\n3-2 所示）为：\n区域（a）计算机“ip 地址”（范围）：___（1）___；\n区域（a）计算机“子网掩码”：___（2）___；\n区域（a）计算机“默认网关”：___（3）___；\n区域（b）计算机“1p 地址”（范围）：___（4）___；\n区域（b）计算机“子网掩码”：___（5）___；\n区域（b）计算机“默认网关”；___（6）___。\n【问题 2】（2 分）\n图 3-1 中代理服务器还可以用何种网络连接设备实现?\n【问题 3】（2 分）\n在接入 intemet 时，区域（a）与区域（b）相比，哪个区域的计算机安全性更好?\n【问题 4】（2 分）\nip 地址为 192.168.0.36 的计算机发送到 internet 上的 ip 数据包的源 ip 地址为___（7）___；ip 地址为\n202.117.12.36 的计算机发送到 internet 上的 ip 数据包的源 ip 地址为___（8）___。\n【问题 5】（2 分）\n如果该单位有一台需对外发布公共信息的 web 服务器，应将其接入图 3-1 的哪个区域?\n【问题 6】（1 分）\n如果电信部门分配的公网 ip 地址为 202.117.12.32/30，则图 3-1 的网络连接应做何改动?",
+   "figure": "/assets/figs/pm/pm-2006-05-c3.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "阅读下列说明，回答问题 1 至问题 6，将解答填入答题纸对应的解答栏内。\n【说明】某公司的业务员甲与客户乙通过 internet 交换商业电子邮件。为保障邮件内容的安全，采用安\n全电子邮件技术对邮件内容进行加密和数字签名。安全电子邮件技术的实现原理如图 4-1 所示。\n【问题 1】\n为图 4-1 中（1）～（4）处选择合适的答案。（1）～（4）的备选答案如下：\na．des 算法\nb．md5 算法\nc．会话密钥\nd．数字证书\ne. 甲的公钥\nf. 甲的私钥\ng. 乙的公钥\nh. 乙的私钥\n【问题 2】\n以下关于报文摘要的说法中正确的有___（5）___、___（6）___。\n（5）和（6）的备选答案如下：\na．不同的邮件很可能生成相同的摘要\nb．由邮件计算出其摘要的时间非常短\nc．由邮件计算出其摘要的时间非常长\nd．摘要的长度比输入邮件的长度长\ne. 不同输入邮件计算出的摘要长度相同\nf. 仅根据摘要很容易还原出原邮件\n【问题 3】\n甲使用 outlook express 撰写发送给乙的邮件，他应该使用___（7）___的数字证书来添加数字签名，而使用 ___\n（8）___的数字证书来对邮件加密。 （7）和（8）的备选答案如下：\na．甲\nb．乙\nc．第三方\nd．ca 认证中心\n【问题 4】\n为了在 outlook express 中使用安全电子邮件技术必须安装和配置数字证书。甲在图 4-2 所示的对话框中如何\n配置，方能在他发送的所有电子邮件中均添加数字？\n【问题 5】\n乙收到了地址为甲的含数字签名的邮件，他可以通过验证数字签名来确认的信息有___（9）___、___（10）___。\n（9）和（10）的备选答案如下：\na．邮件在传送过程中是否加密\nb．邮件中是否含病毒\nc．邮件是否被篡改\nd．邮件的发送者是否是甲\n【问题 6】\n当乙需要将接收到的邮件中附带的数字证书自动保存到本地时，他应在图 4-3 所示的对话框中如何配置？",
+   "figure": "/assets/figs/pm/pm-2006-05-c4.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "name": "案例五",
+   "stem": "阅读下面的说明，回答问题 1 至问题 4。将解答填入答题纸对应的解答栏内。\n【说明】\n图 5-1 是某公司利用 internet 建立的 vpn。\n【问题 1】（4 分）\n使用 vpn 技术，是为了保证内部数据通过 internet 安全传输，vpn 技术主要采用哪些技术来保证数据安全?\n【问题 2】（3 分）\n分部 1 采用 ddn 通过一台路由器接入 internet。阅读下面的路由配置信息，将（1）～（3）处标识的语句进行\n解释。\nrouter>en （进入特权模式）\nrouter# config terminal （进入全局配置模式）\nrouter(config）#enable secret cisco （设置特权口令）\nrouter(config）#line vty 04\nrouter(config-line）#password goodbad ___（1）___\nrouter(config-line）#exit\nrouter(config）# interface eth 0/0 （进入以太网接口配置模式）\nrouter(config-if)# ip address 202.117.1.1 255.255.255.0 （设置 ip 地址和掩码）\nrouter(config-if)#no shutdown （启用以太网接口）\nrouter(config-if)#exit\nrouter(config）#interface serialo/o （进入串口配置模式）\nrouter(config-if)#ip address 211.175.132.10 255.255.255.252 （设置 ip 地址和掩码）\nrouter(config-if)# bandwidth 256 （指定带宽为 256k）\nrouter(config-if)# encapsulation ppp ___（2）___\nrouter(config-if)# no cdpenable ___（3）___\nrouter(config-if)# no shutdown （启用 serial 接口）\nrouter(config-if)# exit\nrouter(config）#\n【问题 3】（4 分）\n分部 1 的路由器配置为 ethernet0/0 端口接内部网络，serialo/o 端口接外部网络。下列配置指定内外网端口，\n完成下列配置，将答案填写在答题纸相应的位置。\nrouter(config-if)# inter eth0/0\nrouter(config-if)# ___（4）___\nrouter(config-if)# inter serial0/0\nrouter(config-if)# ___（5）___\nrouter(config-if)# exit\nrouter(config-if)#\n【问题 4】（4 分）\n以下是指定 vpn 在建立连接时协商 ike 使用的策略，阅读下面的配置信息，解释（6）、（7）处的命令，将答\n案填写在答题纸相应的位置。\nrouter(config-if)# crypto isakmp policy 10 （定义策略为 10）\nrouter(config-isakmp)# hash md5___（6）___\nrouter(config-imp)# authentication pre-share___（7）___\nrouter(config-isakmp)# exit\nrouter(config）#crypto isakmp keycisc0 123 address 0.0.0.00.0.0.0 （配置预共享密钥为 cisco123，对\n等端为所有 ip）",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  }
+ ]
+}

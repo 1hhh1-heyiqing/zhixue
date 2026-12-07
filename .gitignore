@@ -1,0 +1,13 @@
+node_modules/
+var/
+.env
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地临时产物
+*.tmp
+*.bak
+__pycache__/

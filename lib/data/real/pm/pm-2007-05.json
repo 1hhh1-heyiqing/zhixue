@@ -1,0 +1,60 @@
+{
+ "slug": "pm-2007-05",
+ "year": 2007,
+ "session": "上",
+ "title": "网络工程师（中级）2007 年上半年下午卷 · 真题 5 大题 75 分",
+ "source": "2007年上半年网络工程师下午真题（案例分析）.pdf",
+ "count": 5,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "【说明】\n某学校欲构建校园网，根据实际情况，计划在校园总部采用有线网络和无线网络相结合的接入方式，校园分部\n通过 internet 采用 vpn 技术与校园总部互联，该校园网的网络拓扑结构如图 1-1 所示。\n【问题 1】（7 分）\n从网络拓扑图中可以看出该校园网采用了分层设计结构，回答以下问题：\n1、交换机按照所处的层次和完成的功能分为三种类型：核心交换机、汇聚交换机和接入交换机。下表是学校\n采购的三种交换机，请根据交换机的技术指标确定交换机的类型。在答题纸对应的解答栏内填写表 1-1 中（1）、\n（2）、（3）处对应的交换机类型（3 分）\n2、该校园网根据需求使用 acl 实现各个单位之间的访问控制，在能够实现预定功能的前提下，应将 acl 交给\n（4）交换机实现，原因是（5）。（4 分）\n（4）a．核心层\nb．汇聚层\nc．接入层\n（5）a．核心层提供高速数据转发\nb．汇聚层提供访问控制功能\nc．接入层连接用户设备\n【问题 2】（4 分）\n该校园网的部分区域采用了无线网络，请根据无线网络的技术原理回答以下问题：\n1、校园网在部署无线网络时，采用了符合 802.11g 标准的无线网络设备，该校园网无线网络部分的最大数据\n速率为（6）。（6）a．54mb/s\nb．108 mb/s\nc．11 mb/s\nd．33 mb/s\n2、在学校学术报告厅内部署了多个无线 ap，为了防止信号覆盖形成的干扰，应调整无线 ap 的（7）。\n（7）a．ssid\nb．频道\nc．工作模式\nd．发射功率\n【问题 3】（2 分）\n如果校园本部和校园分部之间需要实现教学资源互访、办公自动化、财务系统互联等多种业务，该校园网应该\n选择（8）vpn 模式。\n（8）a．ipsec\nb．ssl\n【问题 4】（2 分）\n该校园网本部利用 windows 2000 建立 vpn 服务器，接受远程 vpn 访问，默认情况下，（9）接入到 vpn 服务器\n上。\n（9）a．拒绝任何用户\nb．允许任何用户\nc．除了 guest 用户，允许任何用户\nd．除了管理用户，拒绝任何用户\n2、 阅读以下 linux 系统中关于 ip 地址和主机名转换的说明，回答问题 1 至问题 3。",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": true,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "【说明】\n计算机用户通常使用主机名来访问网络中的节点，而采用 tcp/ip 协议的网络是以 ip 地址来标记网络节点的，\n因此需要一种将主机名转换为 ip 地址的机制。在 linux 系统中，可以使用多种技术来实现主机名和 ip 地址的\n转换。\n【问题 1】（6 分）\n请选择恰当的内容填写在（1）、（2）、（3）空白处。\n一般用 host 表、网络信息服务系统（nis）和域名服务（dns）等多种技术来实现主机和 ip 地址之间的转换。\nhost 表是简单的文本文件，而 dns 是应用最广泛的主机名和 ip 地址的转换机制，它使用（1）来处理网络中成\n千上万个主机和 ip 地址的转换。在 linux 中，dns 是由 bind 软件来实现的。bind 是一个（2）系统，其中的\nresolver 程序负责产生域名信息的查询，一个称为（3）的守护进程，负责回答查询，这个过程称为域名解析。\n（1）a．集中式数据库\nb．分布式数据库\n（2）a．c/s\nb．b/s\n（3）a．named\nb．bind\nc．nameserver\n【问题 2】（3 分）\n下图是采用 dns 将主机名解析成一个 ip 地址过程的流程图。请选择恰当的内容填写在（4）、（5）、（6）空\n白处。\na．产生一个指定下一域名服务器的响应，送给 dns 客户\nb．把名字请求转送给下一域名服务器，进行递归求解，结果返回给 dns 客户\nc．将查询报文发往某域名服务器\nd．利用 host 表查询\ne．查询失败\n【问题 3】（6 分）\n请在（7）、（8）、（9）处填写恰当的内容。\n在 linux 系统中设置域名解析服务器，已知该域名服务器上文件 named．conf 的部分内容如下：\noptions {\ndirectory ‘/var/named’;\n};\nzone ‘.’ {\ntype hint;\nfile ‘named．ca’;\n};\nzone ‘localhost’ {\nfile ‘localhost.zone’;\nallow-update {none;};\n};\nzone ‘0.0.127.in-addr.arpa’ {\ntype master;\nfile ‘named．local’;\n};\nzone ‘test.com’ {\ntype （7） ;\nfile ‘test.com’;\n};\nzone ‘40.35.222.in-addr.arpa’ {\ntype master;\nfile ’40.35.222’;\n};\ninclude “/etc/rndc．key”;\n该服务器是域 test.com 的主服务器，该域对应的网络地址是（8），正向域名转换数据文件存放在（9）目录\n中。\n3、 阅读以下说明，回答问题 1 至问题 5，将解答填入答题纸对应的解答栏内。",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": true,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "【说明】\n某网络拓扑结构如图 3-1 所示，dhcp 服务器分配的地址范围如图 3-2 所示。\n【问题 1】（3 分）\ndhcp 允许服务器向客户端动态分配 ip 地址和配置信息。客户端可以从 dhcp 服务器获得（1）。\n（1）a．dhcp 服务器的地址\nb．web 服务器的地址\nc．dns 服务器的地址\n【问题 2】（4 分）\n图 3-3 是 dhcp 服务器安装中的添加排除窗口。\n参照图 3-1 和 3-2，为图 3-3 中配置相关信息。\n起始 ip 地址：（2）；\n结束 ip 地址：（3）；\n【问题 3】（2 分）\n在 dhcp 服务器安装完成后，dhcp 控制台如图 3-4 所示。\n配置 dhcp 服务器时需要进行备份，以备网络出现故障时能够及时恢复。在图 3-4 中，备份 dhcp 服务器配置信\n息正确的方法是（4）。\n（4）a．右键单击“ruankao”服务器名，选择“备份”。\nb．右键单击“作用域”，选择“备份”。\nc．右键单击“作用域选项”，选择“备份”。\nd．右键单击“服务器选项”，选择“备份”。\n【问题 4】（2 分）\n通常采用 ip 地址与 mac 地址绑定的策略为某些设备保留固定的 ip 地址。右键点击图 3-4 中的（5）选项可进\n行 ip 地址与 mac 地址的绑定设置。\n（5）a．地址池\nb．地址预约\nc．保留\nd．作用域选项\n【问题 5】（4 分）\n邮件服务器的网络配置信息如图 3-5 所示。请在图 3-6 中为邮件服务器绑定 ip 地址和 mac 地址。\nip 地址：（6）；\nmac 地址：（7）。\n4、 阅读下列有关网络防火墙的说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": true,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "【说明】\n为了保障内部网络的安全，某公司在 internet 的连接处安装了 pix 防火墙，其网络结构如图 4-1 所示。\n【问题 1】（4 分）\n完成下列命令行，对网络接口进行地址初始化配置：\nfirewall(config)# ip address inside （1） （2）\nfirewall(config)# ip address outside （3） （4）\n【问题 2】（3 分）\n阅读以下防火墙配置命令，为每条命令选择正确的解释。\nfirewall(config)# global(outside) 1 61.144.51.46 （5）\nfirewall(config)# nat(inside) 1 0.0.0.0 0.0.0.0 （6）\nfirewall(config)# static(inside， outside) 61.144.51.43 192.168.0.8 （7）\n（5）\na 当内网的主机访问外网时，将地址统一映射为 61.144.51.46\nb．当外网的主机访问内网时，将地址统一映射为 61.144.51.46\nc．设定防火墙的全局地址为 61.144.51.46\nd．设定交换机的全局地址为 61.144.51.46\n（6）\na．启用 nat，设定内网的 0.0.0.0 主机可访问外网 0.0.0.0 主机\nb．启用 nat，设定内网的所有主机均可访问外网\nc．对访问外网的内网主机不作地址转换\nd．对访问外网的内网主机进行任意的地址转换\n（7）\na．地址为 61.144.51.43 的外网主机访问内网时，地址静态转换为 192.168.0.8\nb．地址为 61.144.51.43 的内网主机访问外网时，地址静态转换为 192.168.0.8\nc．地址为 192.168.0.8 的外网主机访问外网时，地址静态转换为 61.144.51.43\nd．地址为 192.168.0.8 的内网主机访问外网时，地址静态转换为 61.144.51.43\n【问题 3】（4 分）\n管道命令的作用是允许数据流从较低安全级别的接口流向较高安全级别的接口。解释或完成以下配置命令。\nfirewall(config)# conduit permit tcp 61.144.51.43 eq www any （8）\nfirewall(config)# （9） 允许 icmp 消息任意方向通过防火墙\n【问题 4】（4 分）\n以下命令针对网络服务的端口配置，解释以下配置命令：\nfirewall(config)# fixup protocol http 8080 （10）\nfirewall(config)# no fixup protocol ftp 21 （11）\n5、 阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": true,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "name": "案例五",
+   "stem": "【说明】\n图 5-1 是 vlan 配置的结构示意图。\n【问题 1】（5 分）\n请阅读下列 switcha 的配置信息，并在（1）~（5）处解释该语句的作用。\nswitch> enable （进入特权模式）\nswitch# config terminal （进入配置模式）\nswitch(config)# hostname switcha （1）\nswitcha(config)# end\nswitcha#\nswitcha# vlan database （2）\nswitcha(vlan)# vtp server （3）\nswitcha(vlan)# vtp domain vtpserver （4）\nswitcha(vlan)# vtp pruning （5）\nswitcha(vlan)# exit （退出 vlan 配置模式）\n【问题 2】（4 分）\n下面是交换机完成 trunk 的部分配置，请根据题目要求，完成下列配置。\nswitcha(config)# interface f0/3 （进入端口 3 配置模式）\nswitcha(config-if)# switchport （6） （设置当前端口为 trunk 模式）\nswitcha(config-if)# switchport trunk allowed （7） （设置允许所有 vlan 通过）\nswitcha(config-if)# exit\nswitcha(config)# exit\nswitcha#\n【问题 3】（4 分）\n下面是交换机完成端口配置的过程，请根据题目要求，完成下列配置。\nswitcha(config)# interface f0/7 （进入端口 7 配置模式）\nswitcha(config-if)# （8） （设置端口为静态 vlan 访问模式）\nswitcha(config-if)# （9） （把端口 7 分配给 vlan10）\nswitcha(config-if)# exit\nswitcha(config)# exit\n【问题 4】（2 分）\n下面是基于端口权值的负载均衡配置过程\nswitcha(config)# interface f0/2 （进入端口 2 配置模式）\nswitcha(config-if)# spanning-tree vlan 10 port-priority 10 （将 vlan10 的端口权值设为 10）\nswitcha(config-if)# exit\nswitcha(config)# interface f0/3 （进入端口 3 配置模式）\nswitcha(config-if)# spanning-tree vlan 20 port-priority 10 （将 vlan20 的端口权值设为 10）\nswitcha(config-if)# end\nswitcha# copy running-config startup-config （保存配置文件）\n1、不同 trunk 上不同 vlan 的权值不同，在默认情况下，其权值为（10）。\n2、按照上述配置，vlan20 的数据通过 switcha 的（11）口发送和接收数据。",
+   "figure": "/assets/figs/pm/pm-2007-05-c5.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  }
+ ]
+}

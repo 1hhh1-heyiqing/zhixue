@@ -1,0 +1,50 @@
+{
+ "slug": "pm-2018-05",
+ "year": 2018,
+ "session": "上",
+ "title": "网络工程师（中级）2018 年上半年下午卷 · 真题 4 大题 75 分",
+ "source": "2018年上半年网络工程师下午真题（案例分析）.pdf",
+ "count": 4,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "阅读以下说明，回答问题 1 至问题 3，将解答填入答题纸对应的解答栏内。\n【说明】\n某单位网络拓扑结构如图 1-1 所示。\n问题：1.1（10 分）\n1.结合网络拓扑图 1-1，将 SwitchA 业务数据规划表中的内容补充完整。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n2.根据表 1-1 中的 ACL 策略，业务部门不能访问（5）网段。\n问题：1.2（4 分）\n根据表 1-1 及图 1-1 可知，在图 1-1 中为了保护内部网络，实现包过滤功能，位置 A 应部署（6）设备，其工作在\n（7）模式.\n问题：1.3（6 分）\n根据图 1-1 所示，公司采用两条链路接入 Internet，其中，ISP2 是（8）链路。路由器 AR2200 的部分配置如下：\ndetect-group1\ndetect-list1ipaddress142.1.1.1\ntimerloop5\niproute-static0.0.0.00.0.0.0Dialer0preference100\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\niproute-static0.0.0.00.0.0.0142.1.1.1preference60detect-group1\n由以上配置可知，用户默认通过（9）访问 Internet，该配置片段实现的网络功能是（10）。\n（8）备选答案：\nA.以太网\nB.PPPOE\n（9）备选答案：\nA.ISP1\nB.ISP2",
+   "figure": "/assets/figs/pm/pm-2018-05-c1.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n1.结合网络拓扑图 1-1，将 SwitchA业务数据规划表中的内容补充完整。\n2.根据表 1-1中的 ACL策略，业务部门不能访问（5）网段。\n\n问题2：\n根据表 1-1 及图 1-1 可知，在图 1-1 中为了保护内部网络，实现包过滤功能，位置 A\n应部署（6）设备，其工作在（7）模式.\n\n问题3：\n（8）备选答案：\n（9）备选答案：\n\n问题1：\n（1）GE2/0/3\n（2）0.0.0.0/0.0.0.0\n（3）10.103.1.2\n（4）GE2/0/3\n（5）管理机\n\n问题2：\n（6）防火墙\n（7）透明模式\n\n问题3：\n（8）B\n（9）A\n（10）网络冗余备份",
+   "why": "问题3：\n根据图 1-1所示，公司采用两条链路接入 Internet，其中，ISP 2 是（8）链路。路由\n器 AR2200 的部分配置如下：\ndetect-group 1\ndetect-list 1 ip address 142.1.1.1\ntimer loop 5\nip route-static 0.0.0.0 0.0.0.0 Dialer 0 preference 100\nip route-static 0.0.0.0 0.0.0.0 142.1.1.1 preference 60 detect-group 1\n由以上配置可知，用户默认通过（9）访问 Internet，该配置片段实现的网络功能是（10）。\nA.以太网 B.PPPOE\nA.ISP1 B.ISP2\n【答案】"
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n某企业网络拓扑如图 2-1 所示，无线接入区域安装若干无线 AP（无线访问接入点）供内部员工移动设备连接访问互\n联网，所有 AP 均由 AC（无线控制器）统一管控。请结合下图，回答相关问题。\n问题：2.1（6 分）\n部分无线用户反映 WLAN 无法连接，网络管理员登录 AC 查看日志，日志显示 AP-03 掉线无法管理，造成该故障可能\n的原因包括：（1）、（2）、（3）。\n（1）~（3）备选答案（每空限选一项，不得重复）：\nA.AP 与 AC 的连接断开\nB.AP 断电\nC.AP 未认证\nD.由于自动升级造成 AC、AP 版本不匹配\nE.AC 与核心交换机连接断开\nF.该 AP 无线接入用户数达到上限\n问题：2.2（4 分）\n网管在日常巡检中发现，数据备份速度特别慢，经排查发现：\n交换机和服务器均为千兆接口，接口设置为自协商状态\n连接服务器的交换机接口当前速率为 100M，服务器接口当前速率为 1000M 造成故障的原因包括：（4）、（5）；处\n理措施包括：（6）、（7）。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n（4）~（5）备选答案（每空限选一项，不得重复）：\nA.物理链路中断\nB.网络适配器故障\nC.备份软件配置影响速率\nD.网线故障\n（6）~（7）备选答案（每空限选一项，不得重复）：\nA.检查传输介质\nB.检查备份软件的配置\nC.重启交换机\nD.更换网络适配器\n问题：2.3（6 分）\n常见的无线网络安全隐患有 IP 地址欺骗、数据泄露、（8）、（9）、网络通信被窃听等；为保护核心业务数据区\n域的安全，网络管理员在设备①处部署（10）实现核心业务区域边界防护；在设备②处部署（11）实现无线用户的\n上网行为管控；在设备③处部署（12）分析检测网络中的入侵行为；为加强用户安全认证，配置基于（13）的 RASIUS\n认证。\n（8）~（9）备选答案（每空限选一项，选项不能重复）：\nA.端口扫描\nB.非授权用户接入\nC.非法入侵\nD.sql 注入攻击\n（13）备选答案：\nA.IEEE802.11\nB.IEEE802.1x\n问题：2.4（4 分）\n1.常见存储连接方式包括直连式存储（DAS）、网络接入存储（NAS）、存储区域网络（SAN）等。图 2-1 中，文件\n共享存储的连接方式为（14），备份存储的连接方式为（15）。\n2.存储系统的 RAID 故障恢复机制为数据的可靠保障，请简要说明 RAID2.0 较传统 RAID 在重构方面有哪些改进。",
+   "figure": "/assets/figs/pm/pm-2018-05-c2.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n（1）~ （3）备选答案（每空限选一项，不得重复）：\n\n问题2：\n（4）~（5）备选答案（每空限选一项，不得重复）：\n（6）~（7）备选答案（每空限选一项，不得重复）：\n\n问题3：\n（8）~（9）备选答案（每空限选一项，选项不能重复）：\n（13）备选答案：\n\n问题4：\n1.常见存储连接方式包括直连式存储（DAS）、网络接入存储（NAS）、存储区域网络（SAN）\n等。图 2-1中，文件共享存储的连接方式为（14），备份存储的连接方式为（15）。\n2.存储系统的 RAID 故障恢复机制为数据的可靠保障，请简要说明 RAID2.0较传统 RAID\n在重构方面有哪些改进。\n【答案】\n\n问题1：\n（1）A\n（2）B\n（3）D\n\n问题2：\n（4）B\n（5）D\n（6）A\n（7）D\n\n问题3：\n（8）B\n（9）C\n（10）防火墙\n（11）用户上网行为管理器\n（12）IDS\n（13）B\n\n问题4：\n（14）NAS\n（15）SAN\n（16）RAID2.0能够显著减少重构时间，避免数据重构时对一块硬盘的高强度读写，降低硬",
+   "why": "问题1：\n部分无线用户反映 WLAN 无法连接，网络管理员登录 AC查看日志，日志显示 AP-03 掉线\n无法管理，造成该故障可能的原因包括：（1）、（2）、（3）。\nA.AP与 AC的连接断开\nB.AP断电\nC.AP未认证\nD.由于自动升级造成 AC、AP 版本不匹配\nE.AC与核心交换机连接断开\nF.该 AP无线接入用户数达到上限\n\n问题2：\n网管在日常巡检中发现，数据备份速度特别慢，经排查发现：\n● 交换机和服务器均为千兆接口，接口设置为自协商状态\n● 连接服务器的交换机接口当前速率为 100M，服务器接口当前速率为 1000M\n造成故障的原因包括：（4）、（5）；处理措施包括：（6）、（7）。\nA.物理链路中断 B.网络适配器故障\nC.备份软件配置影响速率 D.网线故障\nA.检查传输介质 B.检查备份软件的配置\nC.重启交换机 D.更换网络适配器\n\n问题3：\n常见的无线网络安全隐患有 IP地址欺骗、数据泄露、（8）、（9）、网络通信被窃听等；\n为保护核心业务数据区域的安全，网络管理员在设备①处部署（10）实现核心业务区域边界\n防护；在设备②处部署（11）实现无线用户的上网行为管控；在设备③处部署（12）分析检\n测网络中的入侵行为；为加强用户安全认证，配置基于（13）的 RASIUS认证。\nA.端口扫描 B.非授权用户接入 C.非法入侵 D.sql注入攻击\nA.IEEE 802.11 B.IEEE 802.1x\n\n问题4：\n盘故障率。"
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "阅读以下说明，回答问题 1 至问题 6，将解答填入答题纸对应的解答栏内。\n【说明】\n某单位网络拓扑结构如图 3-1 所示，其中 Web 服务器和 DNS 服务器均采用 WindowsServer2008R2 操作系统，客户端\n采用 Windows 操作系统，公司 Web 网站的域名为 www.xyz.com。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n问题：3.1（6 分）\n在 DNS 服务器上为 Webserver 配置域名解析时，如图 3-2 所示的“区域名称”是（1）；\n如图 3-3 所示的新建主机的“名称”是（2），“IP 地址”是（3）。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n问题：3.2（4 分）\n域名查询有正向查询和反向查询两种，其中正向查询的作用是（4）。在配置 DNS 时默认情况下开启反向查询，若\n不希望对 www.xyz.com 进行反向查询，可在图 3-3 所示的图中做何操作?（5）。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n问题：3.3（2 分）\n在 Intranet 中，当客户端向 DNS 服务器发出解析请求后，没有得到解析结果，则（6）进行解析。\n（6）备选答案：\nA.查找本地 hosts 文件\nB.查找授权域名服务器\nC.查找根域名服务器\nD.使用 NETBIOS 名字解析\n问题：3.4（2 分）\n要测试 DNS 服务器是否正常工作，在客户端可以采用的命令是（7）或（8）。\n（7）~（8）备选答案：\nA.ipconfig\nB.nslookup\nC.ping\nD.netstat\n问题：3.5（4 分）\n在 Windows 命令行窗口中使用（9）命令可显示当前 DNS 缓存，使用（10）命令刷新 DNS 解析器缓存。\n问题：3.6（2 分）\n随着公司业务发展，Web 访问量逐渐增大，访问 Web 服务器延时较大，为改善用户访问体验，可采用（11）。\nA.增加网络带宽\nB.在 Web 服务器上添加虚拟主机\nC.在路由器上设置访问策略\nD.添加一台 Web 服务器",
+   "figure": "/assets/figs/pm/pm-2018-05-c3.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n在 DNS服务器上为 Webserver配置域名解析时，如图 3-2 所示的“区域名称”是（1）；\n如图 3-3所示的新建主机的“名称”是（2），“IP地址”是（3）。\n\n问题2：\n域名查询有正向查询和反向查询两种，其中正向查询的作用是（4）。\n在配置 DNS时默认情况下开启反向查询，若不希望对 www.xyz.com进行反向查询，可在\n图 3-3所示的图中做何操作?（5）。\n\n问题3：\n（6）备选答案：\n\n问题4：\n（7）~（8）备选答案：\n\n问题5：\n在 Windows命令行窗口中使用（9）命令可显示当前 DNS缓存，使用（10）命令刷新 DNS\n解析器缓存。\n\n问题6：\n随着公司业务发展，Web访问量逐渐增大，访问 Web服务器延时较大，为改善用户访问\n体验，可采用（11）。\nA.增加网络带宽 B.在 Web服务器上添加虚拟主机\nC.在路由器上设置访问策略 D.添加一台 Web服务器\n【答案】\n\n问题1：\n（1）xyz.com\n（2）www\n（3）10.10.100.3\n\n问题2：\n（4）把域名转变为 IP\n（5）去掉勾选\n\n问题3：\n（6）D\n\n问题4：\n（7）B\n（8）C\n\n问题5：\n（9）ipconfig -displaydns\n（10）ipconfig -flushdns\n\n问题6：\n（11）A",
+   "why": "问题3：\n在 Intranet中，当客户端向 DNS 服务器发出解析请求后，没有得到解析结果，则（6）\n进行解析。\nA.查找本地 hosts 文件 B.查找授权域名服务器\nC.查找根域名服务器 D.使用 NETBIOS名字解析\n\n问题4：\n要测试 DNS服务器是否正常工作，在客户端可以采用的命令是（7）或（8）。\nA.ipconfig B.nslookup C.ping D.netstat"
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "阅读以下说明，回答问题 1 至问题 3，将解答填入答题纸对应的解答栏内。\n【说明】\n某企业的网络结构如图 4-1 所示。Router 作为企业出口网关。该企业有两个部门 A 和 B，为部门 A 和 B 分配的网段\n地址是：10.10.1.0/25 和 10.10.1.128/25。\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n问题：4.1（2 分）\n在公司地址规划中，计划使用网段中第一个可用 IP 地址作为该网段的网关地址，部门 A 的网关地址是（1），部门\nB 的网关地址是（2）。\n问题：4.2（10 分）\n公司在路由器上配置 DHCP 服务，为两个部门动态分配 IP 地址，其中部门 A 的地址租用期限为 30 天，部门 B 的地\n址租用期限为 2 天，公司域名 abc.com，DNS 服务器地址为 10.10.1.2。请根据描述，将以下配置代码补充完整。\n部门 A 的 DHCP 配置：\n......\n（3）\n[Router]（4）GigabitEthernet0/0/1\n[Router-interfaceGigabitEthernet0/0/1]ipaddress10.10.1.1\n255.255.255.128\n[Router-interfaceGigabitEthernet0/0/1]dhcpselect（5）//接口工作在\n全局地址池模式\n[Router-interfaceGigabitEthernet0/0/1]（6）\n[Router]ippoolpool1\n[Router-ip-pool-pool1]network10.10.1.0mask（7）\n[Router-ip-pool-pool1]excluded-ip-address（8）\n[Router-ip-pool-pool1]（9）10.10.1.2//设置 DNS\n[Router-ip-pool-pool1]（10）10.10.1.1//设置默认网关\n[Router-ip-pool-pool1]（11）day30hour0minute0\n[Router-ip-pool-pool1]（12）abc.com\n[Router-ip-pool-pool1]quit\n......\n信管网(www.cnitpm.com)：网络工程师报名、考试、培训、真题发布、证书领取网站\n部门 B 的 DHCP 配置略\n问题：4.3（3 分）\n企业内地址规划为私网地址，且需要访问 Internet 公网，因此，需要通过配置 NAT 实现私网地址到公网地址的转\n换，公网地址范围为 200.100.1.3~200.100.1.6。连接 Router 出接口 GE0/0/3 的对端 IP 地址为 200.100.1.1/24，\n请根据描述，将下面的配置代码补充完整。\n......\n[Router]nataddress-group0200.100.1.3200.100.1.6\n[Router]aclnumber2000\n[Router-acl-basic-2000]rule5（13）source10.10.1.00.0.0.255\n[Router-GigabitEthernet0/0/0]interfaceGigabitEthernet0/0/3\n[Router-GigabitEthernet0/0/1]nat（14）2000address-group0no-pat\n[Router-GigabitEthernet0/0/1]quit\n[Router]iproute-static0.0.0.00.0.0.0（15）",
+   "figure": "/assets/figs/pm/pm-2018-05-c4.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "问题1：\n在公司地址规划中，计划使用网段中第一个可用 IP 地址作为该网段的网关地址，部门\nA的网关地址是（1），部门 B的网关地址是（2）。\n\n问题2：\n公司在路由器上配置 DHCP服务，为两个部门动态分配 IP 地址，其中部门 A 的地址租用\n期限为 30 天，部门 B 的地址租用期限为 2 天，公司域名为 abc.com，DNS 服务器地址为\n10.10.1.2。请根据描述，将以下配置代码补充完整。\n部门 A的 DHCP 配置：\n......\n<Route>（3）\n[Router]（4）GigabitEthernet 0/0/1\n[Router-interface GigabitEthernet 0/0/1] ip address 10.10.1.1 255.255.255.128\n[Router-interface GigabitEthernet 0/0/1] dhcp select （5）//接口工作在全局地\n址池模式\n[Router-interface GigabitEthernet 0/0/1] （6）\n[Router] ip pool pool1\n[Router-ip-pool-pool1] network 10.10.1.0 mask （7）\n[Router-ip-pool-pool1] excluded-ip-address （8）\n[Router-ip-pool-pool1] （9）10.10.1.2 //设置 DNS\n[Router-ip-pool-pool1] （10）10.10.1.1 //设置默认网关\n[Router-ip-pool-pool1] （11）day 30 hour 0 minute 0\n[Router-ip-pool-pool1] （12）abc.com\n[Router-ip-pool-pool1] quit\n......\n部门 B的 DHCP 配置略\n\n问题3：\n企业内地址规划为私网地址，且需要访问 Internet公网，因此，需要通过配置 NAT实\n现私网地址到公网地址的转换，公网地址范围为 200.100.1.3~200.100.1.6。连接 Router\n出接口 GE0/0/3的对端 IP地址为 200.100.1.1/24，请根据描述，将下面的配置代码补充完\n整。\n......\n[Router] nat address-group 0 200.100.1.3 200.100.1.6\n[Router] acl number 2000\n[Router-acl-basic-2000]rule 5 （13） source 10.10.1.0 0.0.0.255\n[Router-GigabitEthernet0/0/0]interface GigabitEthernet0/0/3\n[Router-GigabitEthernet0/0/1 ]nat （14）2000 address-group 0 no-pat\n[Router-GigabitEthernet0/0/1 ]quit\n[Router]ip route-static 0.0.0.0 0.0.0.0 （15）\n【答案】\n\n问题1：\n（1）10.10.1.1\n（2）10.10.1.129\n\n问题2：\n（3）system-view\n（4）interface\n（5）global\n（6）quit\n（7）255.255.255.128\n（8）10.10.1.2\n（9）dns-list\n（10）gateway-list。\n（11）lease\n（12）domain-name\n\n问题3：\n（13）permit\n（14）outbound\n（15）200.100.1.1",
+   "why": ""
+  }
+ ]
+}

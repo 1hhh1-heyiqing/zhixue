@@ -1,0 +1,60 @@
+{
+ "slug": "pm-2005-11",
+ "year": 2005,
+ "session": "下",
+ "title": "网络工程师（中级）2005 年下半年下午卷 · 真题 5 大题 75 分",
+ "source": "2005年下半年网络工程师下午真题（案例分析）.pdf",
+ "count": 5,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "【说明】\n某校园网结构如图 1－1 所示，采用无线网络控制器来自动探测、监控、管理无线 ap。\n无线校园网解决方案中采用 web＋dhcp 方式解决用户接入问题，当用户连上无线接入点，由无线网络控制器为用户\n自动的分配 ip 地址，基于 web 的认证成功后即可访问 internet。认证过程采用 ssl 与 radius 相结合的方式，以防\n止非法用户的盗用。\n【问题 1】（4 分）\n从表 1－1 中选择合适的设备，将图 1－1 中（1）－（4）处空缺设备名称填写在答题纸相应位置（每个设备）限选\n一次）。\n【问题 2】（3 分）\nssl 是一个协议独立的加密方案，在网络信息包的应用层和传输层之间提供了安全的通道。ssl 主要包括 ssl 记录\n协议、ssl 握手协议、ssl 告警协议、ssl修改密文协议等，协议栈见图 1－2。请根据 ssl 协议栈结构，将（5）－\n（7）处空缺的协议名称填写在答题纸的相应位置。\n【问题 3】（3 分）\n在 ssl 和 radius 相结合的认证方式中，ssl 和 radius 各起什么作用？\n【问题 4】（3 分）\n如果要对整个校园的无线连接方式进行计费，计费软件应基于 ip 计费还是基于用户帐号计费？简要解释原因。\n【问题 5】（2 分）\n某用户的操作系统为 windowsxp，采用无线上网方式。可以通过运行 （8） 命令进行手工释放 ip 地址。（从一下\n设备中进行选择）\na．ipconfig /release\nb．netstar-r\nc．ipconfig/ all\nd．netstar-a\n2、 认真阅读以下说明信息，回答问题 1－5。将答案填入答题纸对应的解答栏内。\n【说明】\n在一个基于 tcp/ip 协议的网络中，每台主机都有一个 ip 地址，根据获得 ip 地址方式的不同，可以分为静态 ip 和\n动态 ip。例如：用宽带入网，会有一个固定的 ip 地址，每次连入 internet，你的 ip 都一样；而用拨号上网，每\n次连入 internet 时都从 isp 那里获得一个 ip 地址且每次获得的可能不同，这是因为 dhcp 服务器的存在。在 linux\n中建立 dhcp 服务器的配置文件是”dhcpd.conf”，每次启动 dhcp 服务器都要读取该文件。下面是一个 dhcp.conf\n文件的实例：\n1 default-lease-time 1200;\n2 max-lease-time 9200;\n3 option subnet-mask 255.255.255.0;\n4 option broadcast-address 192.168.1.255;\n5 option router 192.168.1.254;\n6 option domain-name-serves 192.168.1.1， 192.168.1.2\n7 option domain-name “abc.com”\n8 subnet 192.168.1.0 netmask 255.255.255.0\n9 {\n10 range 192.168.1.20 192 .168.1.200;",
+   "figure": "/assets/figs/pm/pm-2005-11-c1.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "11 }\n12 host fixed{\n13 option host-name “ fixed.abc.com”;\n14 hardware ethernet 00:a0:78:8e:9e:aa;\n15 fixed-address 192.168.1.22;\n16 }\n【问题 1】（3 分）\n该 dhcp 服务器可分配的 ip 地址有多少个？\n【问题 2】（3 分）\n该 dhcp 服务器指定的默认网关、域名以及指定的 dns 服务器分别是什么？\n【问题 3】（3 分）\n该配置文件的 12－15 行实现什么配置功能？\n【问题 4】（3 分）\n在 windows 操作系统中，dhcp 客户端“internet协议（tcp/ip）属性”配置界面如图 2－1 所示。在此界面中，客\n户端应如何配置？\n【问题 5】（3 分）\nwindows 操作系统下通过什么命令可以知道本地主机当前获得的 ip 地址？\n3、 阅读以下说明，回答问题 1 到问题 5。将答案填入答题纸对应的解答栏内。",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": true,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "【说明】\n某企业采用 windows2000 操作系统部署企业虚拟专用网（vpn），将企业的两个异地网络通过公共 internet 安全的\n互联起来。微软 windows2000 操作系统当中对 ipsec 具备完善的支持，下图给出了基于 windows2000 系统部署 ipsec\nvpn 的网络结构图。\n【问题 1】（2 分）\nipsec 是 iete 以 rfc 形式公布的一组安全协议集，它包括 ah 与 esp 两个安全机制，其中（1）不支持保密服务。\n【问题 2】（4 分）\nipsec 的密钥管理包括密钥的确定和分发。ipsec 支持（2）和（3）两种密钥管理方式。试比较这两种方式的有缺\n点。\n【问题 3】（4 分）\n如果按照图中所示的网络结构配置 ipsecvpn，安全机制选择的是 esp，那么 ipsec 工作在隧道模式。一般情况下，\n在图中所示的四个网络接口中，将 （4）和（5）配置为公网 ip，将（6）和（7）配置为内网 ip。\n【问题 4】（3 分）\n在 internet 上捕获并分析两个内部网络经由 internet 通信的 ip 包，在下列三个选项中选择正确选项填写到图 3\n－2 中相应空缺处。\n（a） esp 头 （b）封装后的 ip 包头 （c）封装前的 ip 头\n【问题 5】（2 分）\nipsevpn 与 l2tpvpn 分别工作在 osi/rm 的哪个协议层？\n4、 请认证阅读下列关于计算机网络防火墙的说明信息，回答问题 1－5。将答案填入答题纸对应的解答栏内。",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": true,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "【说明】\n某单位的内部局域网通过防火墙与外部网络的连接方式及相关的网络参数如图 4－1 所示。\n【问题 1】（4 分）\n完成下列命令行，对网络接口进行地址初始化的配置：\nfirewall (config )#ip address inside (1) (2)\nfirewall (config )#ip address outside (3) (4)\n【问题 2】（4 分）\n与路由器一样，防火墙的网络地址转换功能可以实现内部网络共享出口 ip 地址。根据网络连接示意图 4－1 提供的\n网络参数，完成下列命令行的配置内容，以实现整个内部网络段的多个用户共享一个 ip 地址。\nfirewall(config)# global(outside) (5) netmask (6)\nfirewall(config)＃nat(outside) （7） (8)\n【问题 3】（2 分）\n如果允许内部任意 ip 地址都可以转换出去，则：\nfirewall (config )# nat （outside） （9） (10)\n【问题 4】（2 分）\n访问控制表是防火墙实现安全管理的重要手段。完成下列访问控制列表（access－control－list）的配置内容，\n使内部所有主机不能访问外部 ip 地址段为 202.117.12.0/24 的 web 服务器。\nfirewall(config)#access-list 100 deny tcp (11) 202.197.12.0 255.255.255.0 eq (12)\n【问题 5】（3 分）\n如果使外部所有主机不能访问内部ip地址为192.168.0.10的ftp服务器，仿照上一个访问控制列表的命令行格式，\n给出访问控制表的命令行。\n5、 阅读以下说明，回答问题 1～5，将答案填入答题纸对应的解答栏内。",
+   "figure": "",
+   "figure_kind": "",
+   "needs_figure": true,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "name": "案例五",
+   "stem": "【说明】\n利用 vlan 技术可以把物理上连接的网络从逻辑上划分为多个不同的虚拟子网，可以对各个子网实施不同的管\n理策略。图 5－1 标识两个交换机相连，把 6 台计算机配置成两个 vlan。\n【问题 1】（2 分）\n双绞线可以制作成直连线和交叉线两种形式，在图 5－1 中，两个交换机的 uplink 口相连，使用的双绞线制作成什\n么形式？连接交换机和计算机的双绞线制作成什么形式？\n【问题 2】（7 分）\n阅读一下的配置信息，将（1）～（4）处空缺的内容填写在答题纸相应位置。\nsw1>enable (进入特权模式)\nsw1#valn database (设置 vlan 配置子模式)\nsw1(valn )#vtp server (设置本交换机为 server 模式)\nsw1(valn) #vtp domain (1) (设置域名)\nsw1(valn) # （2） （启动修剪功能）\nsw1(valn) # exit （退出 vlan 配置模式）\nsw1＃show （3） （查看 vtp 设置信息）\nvtp version : 2\nconfiguration revision : 0\nmaximum vlans supported locally :64\nnumber of existing vlans :1\nvtp operating mode :server\nvtp domain name :server1\nvtp pruning mode :enable\nvtp v2 mode :disabled\nvtp traps generation :disabled\nmd5 digest :0x82 0x6b 0xfb 0x94 0x41 0xef 0x92 0x30\nconfiguration last modified by 0.0.0.0 at 7-1-05 00:07:51\nsw2 #valn database\nsw2(valn) #vtp domain null\nsw2(vlan) # (4)\nsetting device to vtp client mode\nsw2 (vlan) # exit\n【问题 3】（2 分）\n阅读一下的配置信息，解释（5）处的命令，将答案填写在答题纸上相应的位置。\nswitch#\nswitch#config\nswitch(config) # interface f0/1 (进入接口 1 配置模式)\nswitch(config-if) #switchport mode trunk （5）\nswitch(config-if)#switchport trunk allowed vlan all （设置允许从该接口交换数据的 vlan）\nswitch(config-if) # exit\nswitch(config) # exit\nswitch#\n【问题 4】（2 分）\n阅读一下的配置信息，解释（6）处的命令，将答案填写在答题纸上相应的位置。\nswitch＃vlan d\nswitch(vlan) #vlan 2 (创建一个 vlan2)\nvlan 2 added\nname:vlan0002 (系统自动命名)\nswitch(vlan)#valn 3 name vlan3 （6）\nvlan3 added:\nname:valn3\nswitch(vlan) #exit\n【问题 5】（2 分）\n阅读一下的配置信息，解释（7）处的命令，将答案填写在答题纸上相应的位置。\nswitch # config t\nswitch (config) #interface f0/5 进入端口 5 配置模式\nswitch (config－if)＃switchport mode access （7）\nswitch (config－if)＃switchport access vlan2 (把端口 5 分配给相应的 vlan2)\nswitch (config－if)＃exit\nswitch (config－if)＃interface f0/6\nswitch (config－if)＃switchport mode access\nswitch (config－if)＃swithport access vlan3\nswitch (config－if)＃exit\nswitch (config)＃ exit\nswitch＃",
+   "figure": "/assets/figs/pm/pm-2005-11-c5.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  }
+ ]
+}

@@ -1,0 +1,910 @@
+{
+ "slug": "am-2014-05",
+ "year": 2014,
+ "session": "上",
+ "title": "2014年05月 网络工程师 上午卷（综合知识）真题",
+ "source": "2014年上半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "在 cpu 中，常用来为 alu 执行算术逻辑运算提供数据并暂存运算结果的寄存器是（ ） 。",
+   "options": [
+    "程序计数器",
+    "累加寄存器",
+    "程序状态寄存器",
+    "地址寄存器"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "某机器字长为 n，最高位是符号位，其定点整数的最大值为（ ）。",
+   "options": [
+    "2\nn\n-1",
+    "2\nn-1\n-1",
+    "2\nn",
+    "2\nn-1"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "通常可以将计算机系统中执行每一条指令的过程分为取指令、分析和执行指令 3 步。若取指令时间为 4△t，分析时间为 2△t，执行时间为 3△t。按顺序方式从头到尾执行完 600 条指令所需时产为（1）△t。如果按照执行第 i条、分析第 i+1 条、读取第 i+2 条重叠的流水线方式执行指令，则从头到尾执行完 600 条指令所需时间为（2）△t。",
+   "options": [
+    "2400",
+    "3000",
+    "3600",
+    "5400"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "通常可以将计算机系统中执行每一条指令的过程分为取指令、分析和执行指令 3 步。若取指令时间为 4△t，分析时间为 2△t，执行时间为 3△t。按顺序方式从头到尾执行完 600 条指令所需时产为（1）△t。如果按照执行第 i条、分析第 i+1 条、读取第 i+2 条重叠的流水线方式执行指令，则从头到尾执行完 600 条指令所需时间为（2）△t。",
+   "options": [
+    "2400",
+    "2405",
+    "3000",
+    "3009"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "若用 256k*8bit 的存储器芯片，构成地址 40000000h 到 400fffffh 且按字节编址的内存区域，则需（ ）片芯片。",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "32"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "以下关于进度管理工具 gantt 图的叙述中，不正确的是（ ）",
+   "options": [
+    "能清晰的表达每个任务的开始时间、结束时间和持续时间",
+    "能清晰的表达任务之间的并行关系",
+    "不能清晰的确定任务之间的依赖关系",
+    "能清晰的确定影响进度的关键任务"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "若某文件系统的目录结构如下图所示，假设用户要访问文件 fault.swf，且当前工作目录为 swshare，则该文件的全文件名为（1），相对路径和绝对路径分别为（2）。",
+   "options": [
+    "fault.swf",
+    "flash\\fault.swf",
+    "swshare\\flash\\fault.swf",
+    "\\swshare\\flash\\fault.swf"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "若某文件系统的目录结构如下图所示，假设用户要访问文件 fault.swf，且当前工作目录为 swshare，则该文件的全文件名为（1），相对路径和绝对路径分别为（2）。",
+   "options": [
+    "swshare\\flash\\和\\flash\\",
+    "flash\\和\\swshare\\flash\\",
+    "\\swshare\\flash\\和 flash\\",
+    "\\flash\\和\\swshare\\flash\\"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "在引用调用方式下进行函数调用，是将（ ）。",
+   "options": [
+    "实参的值传递给形参",
+    "实参的地址传递给形参",
+    "形参的值传递给实参",
+    "形参的地址传递给实参"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "王某买了一件美术作品原件，则他享有该美术作品的（ ）。",
+   "options": [
+    "著作权",
+    "所有权",
+    "展览权",
+    "所有权和展览权"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "路由器连接帧中继网络的接口是（1），连接双绞线以太网的接口是（2）。",
+   "options": [
+    "aui 接口",
+    "rj-45 接口",
+    "console 接口",
+    "serial 接口"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "路由器连接帧中继网络的接口是（1），连接双绞线以太网的接口是（2）。",
+   "options": [
+    "aui 接口",
+    "rj-45 接口",
+    "console 接口",
+    "serial 接口"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "在地面上相距 2000 公里的两地之间通过电缆传输 4000 比特长的数据包，数据速率为 64kb/s，从开始发送到接收完成需要的时间为（ ）。",
+   "options": [
+    "48ms",
+    "640ms",
+    "32.5ms",
+    "72.5ms"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "海明码是一种纠错编码，一对有效码字之间的海明距离是（1），如果信息为 6 位，要求纠正 1 位错，按照海明编码规则，需要增加的校验位是（2）位。",
+   "options": [
+    "两个码字的比特数之和",
+    "两个码字的比特数之差",
+    "两个码字之间相同的比特数",
+    "两个码字之间不同的比特数"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "海明码是一种纠错编码，一对有效码字之间的海明距离是（1），如果信息为 6 位，要求纠正 1 位错，按照海明编码规则，需要增加的校验位是（2）位。",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "ipv4 的 d 类地址是组播地址，用作组播标识符，其中 224.0.0.1 代表（1），224.0.0.5 代表（2）",
+   "options": [
+    "dhcp 服务器",
+    "ripv2 路由器",
+    "本地子网中的所有主机",
+    "ospf 路由器"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "ipv4 的 d 类地址是组播地址，用作组播标识符，其中 224.0.0.1 代表（1），224.0.0.5 代表（2）",
+   "options": [
+    "dhcp 服务器",
+    "ripv2 路由器",
+    "本地子网中的所有主机",
+    "ospf 路由器"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "按照 ietf 定义的区分服务（diffserv）技术规范，边界路由器要根据 ip 协议头中的（ ）字段为每一个 ip 分组打上一个称为 ds 码点的标记，这个标记代表了改分组的 qos 需求。",
+   "options": [
+    "目标地址",
+    "源地址",
+    "服务类型",
+    "段偏置值"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "icmp 协议属于因特网中的（1）协议，icmp 协议数据单元封装在（2）中。",
+   "options": [
+    "数据链路层",
+    "网络层",
+    "传输层",
+    "会话层"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "icmp 协议属于因特网中的（1）协议，icmp 协议数据单元封装在（2）中。",
+   "options": [
+    "以太帧",
+    "tcp 段",
+    "udp 数据报",
+    "ip 数据报"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "tcp/ip 网络中最早使用的动态路由协议是（1）协议，这种协议基于（2）算法来计算路由。",
+   "options": [
+    "rip",
+    "ospf",
+    "ppp",
+    "is-is"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "tcp/ip 网络中最早使用的动态路由协议是（1）协议，这种协议基于（2）算法来计算路由。",
+   "options": [
+    "路由信息",
+    "链路状态",
+    "距离矢量",
+    "最短通路"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "动态划分 vlan 的方法中不包括（ ）。",
+   "options": [
+    "网络层协议",
+    "网络层地址",
+    "交换机端口",
+    "mac 地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "在局域网中划分 vlan，不同 vlan 之间必须通过（1）连接才能互相通信，属于各个 vlan 的数据帧必须同时打上不同的（2）",
+   "options": [
+    "中继端口",
+    "动态端口",
+    "接入端口",
+    "静态端口"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "在局域网中划分 vlan，不同 vlan 之间必须通过（1）连接才能互相通信，属于各个 vlan 的数据帧必须同时打上不同的（2）",
+   "options": [
+    "vlan 优先级",
+    "vlan 标记",
+    "用户标识",
+    "用户密钥"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "城域以太网在各个用户以太网之间建立多点第二层连接，ieee802.1ad 定义运营商网桥协议提供的基本技术是在以太网帧中插入（1）字段，这种技术被称为（2）技术。",
+   "options": [
+    "运营商 vlan 标记",
+    "运营商虚电路标识",
+    "用户 vlan 标记",
+    "用户帧类型标记"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "城域以太网在各个用户以太网之间建立多点第二层连接，ieee802.1ad 定义运营商网桥协议提供的基本技术是在以太网帧中插入（1）字段，这种技术被称为（2）技术。",
+   "options": [
+    "q-in-q",
+    "ip-in-ip",
+    "nat-in-nat",
+    "mac-in-mac"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "网络配置如下图所示，在路由器 router 中配置网络 1 访问 dns 服务器的命令是（1），网络 1 访问 internet的默认路由命令是（2）。",
+   "options": [
+    "iproute202.168.1.2255.255.255.0202.168.1.2",
+    "iproute202.168.1.2255.255.255.255202.168.1.2",
+    "iproute0.0.0.00.0.0.0202.168.1.253",
+    "iproute255.255.255.2550.0.0.0202.168.1.254"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "网络配置如下图所示，在路由器 router 中配置网络 1 访问 dns 服务器的命令是（1），网络 1 访问 internet的默认路由命令是（2）。",
+   "options": [
+    "iproute202.168.1.2255.255.255.0202.168.1.2",
+    "iproute202.168.1.2255.255.255.255202.168.1.2",
+    "iproute0.0.0.00.0.0.0202.168.1.253",
+    "iproute255.255.255.2550.0.0.0202.168.1.254"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "与 http1.0 相比，http1.1 的优点不包括（ ）。",
+   "options": [
+    "减少了 rtts 数量",
+    "支持持久连接",
+    "减少了 tcp 慢启动次数",
+    "提高了安全性"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在运行 linux 系统的服务器中，使用 bind 配置域名服务器，主配置文件存放在（ ）。",
+   "options": [
+    "name.conf",
+    "named.conf",
+    "dns.conf",
+    "dnsd.conf"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "在 linux 系统中，root 用户执行 shutdown–rnow 命令，系统将会（ ）。",
+   "options": [
+    "重新启动",
+    "进入单用户模式",
+    "休眠",
+    "关机"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "结构化综合布线系统中的干线子系统是指（ ）。",
+   "options": [
+    "管理楼层内各种设备的子系统",
+    "连接各个建筑物的子系统",
+    "工作区信息插座之间的线缆子系统",
+    "实现楼层设备间连接的子系统"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "假设网络的生产管理系统采用 b/s 工作方式，经常上网的用户数为 100 个，每个用户每分钟平均产生 11 个事务，平均事务量大小为 0.06mb，则这个系统需要的传输速率为（ ）。",
+   "options": [
+    "5.28mb/s",
+    "8.8mb/s",
+    "66mb/s",
+    "528mb/s"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "在 windows 命令行窗口中进入 nslookup 交互工作方式，然后键入 settype=mx,这样的设置可以（ ）。",
+   "options": [
+    "切换到指定的域名服务器",
+    "查询邮件服务器的地址",
+    "由地址查找对应的域名",
+    "查询域名对应的各种资源"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "ftp 提供了丰富的命令，用来更改本地计算机工作目录的命令是（ ）。",
+   "options": [
+    "get",
+    "list",
+    "lcd",
+    "!list"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "在进行域名解析过程中，由（ ）获取的解析结果耗时最短。",
+   "options": [
+    "主域名服务器",
+    "辅域名服务器",
+    "本地缓存",
+    "转发域名服务器"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "dns 通知是一种推进机制，其作用是使得（ ）。",
+   "options": [
+    "辅助域名服务器及时更新信息",
+    "授权域名服务器向管区内发送公告",
+    "本地域名服务器发送域名解析申请",
+    "递归查询迅速返回结果"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "在 dns 资源记录中，（ ）记录类型的功能是把 ip 地址解析为主机名。",
+   "options": [
+    "a",
+    "ns",
+    "cname",
+    "ptr"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "以下关于 dhcp 的描述中，正确的是（ ）。",
+   "options": [
+    "dhcp 客户机不可能跨越网段获取 ip 地址",
+    "dhcp 客户机只能收到一个 dhcpoffer",
+    "dhcp 服务器可以把一个 ip 地址同时租借给两个网络的不同主机",
+    "dhcp 服务器中可自行设定租约期"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "高级加密标准 aes 支持的 3 中密钥长度中不包括（ ）。",
+   "options": [
+    "56",
+    "128",
+    "192",
+    "256"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "在报文摘要算法 md5 中，首先要进行明文分组与填充，其中分组时明文报文摘要按照（ ）位分组。",
+   "options": [
+    "128",
+    "256",
+    "512",
+    "1024"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "以下关于 ipsec 协议的描述中，正确的是（ ）。",
+   "options": [
+    "ipsec 认证头(ah)不提供数据加密服务",
+    "ipsec 封装安全负荷（esp）用于数据完整性认证和数据源认证",
+    "ipsec 的传输模式对原来的 ip 数据报进行了封装和加密，再加上了新的 ip 头",
+    "ipsec 通过应用层的 web 服务器建立安全连接"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "防火墙的工作层次是决定防火墙效率及安全的主要因素，下面叙述中正确的是（ ）。",
+   "options": [
+    "防火墙工作层次越低，工作效率越高，安全性越高",
+    "防火墙工作层次越低，工作效率越低，安全性越低",
+    "防火墙工作层次越高，工作效率越高，安全性越低",
+    "防火墙工作层次越高，工作效率越低，安全性越高"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "在入侵检测系统中，事件分析器接收事件信息并对其进行分析，判断是否为入侵行为或异常现象，其常用的三种分析方法中不包括（ ）。",
+   "options": [
+    "匹配模式",
+    "密文分析",
+    "数据完整性分析",
+    "统计分析"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "在 windowsserver2003 环境中有本地用户和域用户两种用户，其中本地用户信息存储在（ ）。",
+   "options": [
+    "本地计算机的 sam 数据库",
+    "本地计算机的活动目录",
+    "域控制器的活动目录",
+    "域控制器的 sam 数据库中"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "管理站用 setrequest 在 rmon 表中产生一个新行，如果新行的索引值与表中其他行的索引值不冲突，则代理产生一个新行，其状态对象值为（ ）。",
+   "options": [
+    "createrequest",
+    "undercreate",
+    "valid",
+    "invalid"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "snmpc 支持各种设备访问方式，在 snmpc 支持的设备访问方式中，只是用于对 tcp 服务轮询的方式是（ ）。",
+   "options": [
+    "无访问模式",
+    "icmp（ping）",
+    "snmpv1 和 v2c",
+    "snmpv3"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "下列数据类型中，snmpv2 支持而 snmpv1 不支持的是（ ）。",
+   "options": [
+    "octetstring",
+    "objectdescriptor",
+    "unsigned32",
+    "gauge32"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "某实验室使用无线路由器提供内部上网，无线路由器采用固定 ip 地址连接至校园网，实验室用户使用一段时间后，不定期出现不能访问互联网的现象，经测试无线路由器工作正常，同时有线接入的用户可以访问互联网，分析以上情况，导致这一故障产生的最可能的原因是（ ）。",
+   "options": [
+    "无线路由器配置错误",
+    "无线路由器硬件故障",
+    "内部或者外部网络攻击",
+    "校园网接入故障"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "校园网连接运营商的 ip 地址为 202.117.113.3/30，本地网关的地址为 192.168.1.254/24，如果本地计算机采用动态地址分配，在下图中应如何配置？（ ）。",
+   "options": [
+    "选取“自动获得 ip 地址”",
+    "配置本地计算机的 ip 地址为 192.168.1.x",
+    "配置本地计算机的 ip 地址为 202.115.113.x",
+    "在网络 169.254.x.x 中选取一个不冲突的 ip 地址"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "下面的选项中，不属于网络 202.113.100.0/21 的地址是（ ）。",
+   "options": [
+    "2020.113.102.0",
+    "202.113.99.0",
+    "202.113.97.0",
+    "202.113.95.0"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "ip 地址块 112.56.80.192/26 包含了（1）个主机地址，不属于这个网络的地址是（2）。",
+   "options": [
+    "15",
+    "32",
+    "62",
+    "64"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "ip 地址块 112.56.80.192/26 包含了（1）个主机地址，不属于这个网络的地址是（2）。",
+   "options": [
+    "112.56.80.202",
+    "112.56.80.191",
+    "112.56.80.253",
+    "112.56.80.195"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "下面的地址中属于单播地址的是（ ）。",
+   "options": [
+    "125.221.191.255/18",
+    "192.168.24.123/30",
+    "200.114.207.94/27",
+    "224.0.0.23/16"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "ipv6 地址的格式前缀用于表达地址类型或子网地址，例如 60 位地址 12ab00000000cd3 有多种合法的表示形式，下面的选项中，不合法的是（ ）。",
+   "options": [
+    "12ab:0000:0000:cd30:0000:0000:0000:0000/60",
+    "12ab::cd30:0:0:0:0/60",
+    "12ab:0:0:cd3/60",
+    "12ab:0:0:cd30::/60"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "ipv6 新增加了一种任意播地址，这种地址（ ）。",
+   "options": [
+    "可以用作源地址，也可以用作目标地址",
+    "只可以作为源地址，不能作为目标地址",
+    "代表一组接口的标识符",
+    "可以用作路由器或主机的地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "所谓移动 ip 是指（1）；实现移动 ip 的关键技术是（2）。",
+   "options": [
+    "通过地址翻译技术改变主机的 ip 地址",
+    "一个主机的 ip 地址可以转移给另一个主机",
+    "移动主机通过在无线通信网中漫游来保持网络连接",
+    "移动主机在离开家乡网络的远程站点可以联网工作"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "所谓移动 ip 是指（1）；实现移动 ip 的关键技术是（2）。",
+   "options": [
+    "移动主机具有一个可以接入任何网络的通用 ip 地址",
+    "移动主机具有一个家乡网络地址并获取一个外地转交地址",
+    "移动主机通过控制全网的管理中心申请网络接入服务",
+    "移动主机总是通过家乡网络地址来获取接入服务"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "中国自主研发的 3g 通信标准是（ ）。",
+   "options": [
+    "cdma2000",
+    "td-scdma",
+    "wcdma",
+    "wimax"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "ieee802.11 规定了多种 wlan 通信标准，其中（ ）与其他标准采用的频段不同，因而不能兼容。",
+   "options": [
+    "ieee802.11a",
+    "ieee802.11b",
+    "ieee802.11g",
+    "ieee802.11n"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "ieee802.11 定义的 adhoc 网络是由无线移动结点组成的对等网，这种网络的特点是（1），在这种网络中使用的 dsdv（destination-sequenceddistancevector）路由协议是一种（2）。",
+   "options": [
+    "每个结点既是主机，又是交换机",
+    "每个结点既是主机，又是路由器",
+    "每个结点都必须通过中心结点才能互相通信",
+    "每个结点都发送 ip 广播包来与其他结点通信"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "ieee802.11 定义的 adhoc 网络是由无线移动结点组成的对等网，这种网络的特点是（1），在这种网络中使用的 dsdv（destination-sequenceddistancevector）路由协议是一种（2）。",
+   "options": [
+    "洪泛式路由协议",
+    "随机式路由协议",
+    "链路状态路由协议",
+    "距离矢量路由协议"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "ospf 协议将其管理的网络划分为不同类型的若干区域（area），其中标准区域特点是（1）；存根区域（stub）的特点是（2）。",
+   "options": [
+    "不接受本地 as 之外的路由信息，也不接受其他区域的路由汇总信息",
+    "不接受本地 as 之外的路由信息，对本地 as 之外的目标采用默认路由",
+    "可以接收任何链路更新信息和路由汇总信息",
+    "可以学习其他 as 的路由信息，对本地 as 中的其他区域采用默认路由"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "ospf 协议将其管理的网络划分为不同类型的若干区域（area），其中标准区域特点是（1）；存根区域（stub）的特点是（2）。",
+   "options": [
+    "不接受本地 as 之外的路由信息，也不接受其他区域的路由汇总信息",
+    "不接受本地 as 之外的路由信息，对本地 as 之外的目标采用默认路由",
+    "可以接收任何链路更新信息和路由汇总信息",
+    "可以学习其他 as 的路由信息，对本地 as 中的其他区域使用默认路由"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "nat 技术解决了 ipv4地址短缺的问题，假设内网的地址数是 m，而外网地址数 n，若 m>n，则这种技术叫做（1），若 m>n，且 n=1，则这种技术这叫做（2）。",
+   "options": [
+    "动态地址翻译",
+    "静态地址翻译",
+    "地址伪装",
+    "地址变换"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "nat 技术解决了 ipv4地址短缺的问题，假设内网的地址数是 m，而外网地址数 n，若 m>n，则这种技术叫做（1），若 m>n，且 n=1，则这种技术这叫做（2）。",
+   "options": [
+    "动态地址翻译",
+    "静态地址翻译",
+    "地址伪装",
+    "地址变换"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "cidr 技术解决了路由缩放问题，例如 2048 个 c 类网络组成一个地址块，网络号从 192.24.0.0~192.31.255.0这样的超网号应为（1），其地址掩码应为（2）。",
+   "options": [
+    "192.24.0.0",
+    "192.31.255.0",
+    "192.31.0.0",
+    "192.24.255.0"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "cidr 技术解决了路由缩放问题，例如 2048 个 c 类网络组成一个地址块，网络号从 192.24.0.0~192.31.255.0这样的超网号应为（1），其地址掩码应为（2）。",
+   "options": [
+    "255.255.248.0",
+    "255.255.255.0",
+    "255.255.0.0",
+    "255.248.0.0"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "网络系统设计过程中，物理网络设计阶段的任务是（ ）。",
+   "options": [
+    "依据逻辑网络设计的要求，确定设备的具体物理分布和运行环境",
+    "分析现有网络和新网络的各类资源分布，掌握网络所处的状态",
+    "根据需求规范和通信规范，实施资源分配和安全规划",
+    "理解网络应该具有的功能和性能，最终设计出符合用户需求的网络"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "the traditional way of allocating a single channel among multiple competing users is to chop up its (1) by using one of the multiplexing schemes such as fdm (frequency division multiplexing). if there are n users, the bandwidth is divided into n equal-sized portions, with each user being assigned one portion. since each user has a private frequency (2), there is no interference among users.when there is only a small and constant number of users, each of which has a steady stream or a heavy load of (3), this division is a simple and efficient allocation mechanism. a wireless example is fm radio stations. each station gets a portion of the fm band and uses it most of the time to broadcast its signal.however, when the number of senders is large and varying or the traffic is (4), fdm presents some problems. if the spectrum is cut up into n regions while fewer than n users are currently interested in communicating, a large piece of valuable spectrum will be wasted. if more than n users want to communicate, some of them will be denied (5) for lack of bandwidth.„„",
+   "options": [
+    "capability",
+    "capacity",
+    "ability",
+    "power"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "the traditional way of allocating a single channel among multiple competing users is to chop up its (1) by using one of the multiplexing schemes such as fdm (frequency division multiplexing). if there are n users, the bandwidth is divided into n equal-sized portions, with each user being assigned one portion. since each user has a private frequency (2), there is no interference among users.when there is only a small and constant number of users, each of which has a steady stream or a heavy load of (3), this division is a simple and efficient allocation mechanism. a wireless example is fm radio stations. each station gets a portion of the fm band and uses it most of the time to broadcast its signal.however, when the number of senders is large and varying or the traffic is (4), fdm presents some problems. if the spectrum is cut up into n regions while fewer than n users are currently interested in communicating, a large piece of valuable spectrum will be wasted. if more than n users want to communicate, some of them will be denied (5) for lack of bandwidth.„„",
+   "options": [
+    "band",
+    "range",
+    "domain",
+    "assignment"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "the traditional way of allocating a single channel among multiple competing users is to chop up its (1) by using one of the multiplexing schemes such as fdm (frequency division multiplexing). if there are n users, the bandwidth is divided into n equal-sized portions, with each user being assigned one portion. since each user has a private frequency (2), there is no interference among users.when there is only a small and constant number of users, each of which has a steady stream or a heavy load of (3), this division is a simple and efficient allocation mechanism. a wireless example is fm radio stations. each station gets a portion of the fm band and uses it most of the time to broadcast its signal.however, when the number of senders is large and varying or the traffic is (4), fdm presents some problems. if the spectrum is cut up into n regions while fewer than n users are currently interested in communicating, a large piece of valuable spectrum will be wasted. if more than n users want to communicate, some of them will be denied (5) for lack of bandwidth.„„",
+   "options": [
+    "traffic",
+    "date",
+    "bursty",
+    "flow"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "the traditional way of allocating a single channel among multiple competing users is to chop up its (1) by using one of the multiplexing schemes such as fdm (frequency division multiplexing). if there are n users, the bandwidth is divided into n equal-sized portions, with each user being assigned one portion. since each user has a private frequency (2), there is no interference among users.when there is only a small and constant number of users, each of which has a steady stream or a heavy load of (3), this division is a simple and efficient allocation mechanism. a wireless example is fm radio stations. each station gets a portion of the fm band and uses it most of the time to broadcast its signal.however, when the number of senders is large and varying or the traffic is (4), fdm presents some problems. if the spectrum is cut up into n regions while fewer than n users are currently interested in communicating, a large piece of valuable spectrum will be wasted. if more than n users want to communicate, some of them will be denied (5) for lack of bandwidth.„„",
+   "options": [
+    "continuous",
+    "steady",
+    "bursty",
+    "flow"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "the traditional way of allocating a single channel among multiple competing users is to chop up its (1) by using one of the multiplexing schemes such as fdm (frequency division multiplexing). if there are n users, the bandwidth is divided into n equal-sized portions, with each user being assigned one portion. since each user has a private frequency (2), there is no interference among users.when there is only a small and constant number of users, each of which has a steady stream or a heavy load of (3), this division is a simple and efficient allocation mechanism. a wireless example is fm radio stations. each station gets a portion of the fm band and uses it most of the time to broadcast its signal.however, when the number of senders is large and varying or the traffic is (4), fdm presents some problems. if the spectrum is cut up into n regions while fewer than n users are currently interested in communicating, a large piece of valuable spectrum will be wasted. if more than n users want to communicate, some of them will be denied (5) for lack of bandwidth.„„",
+   "options": [
+    "allowance",
+    "connection",
+    "percussion",
+    "percussion"
+   ],
+   "answer": "D",
+   "why": ""
+  }
+ ]
+}

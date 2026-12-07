@@ -1,0 +1,910 @@
+{
+ "slug": "am-2012-11",
+ "year": 2012,
+ "session": "下",
+ "title": "2012年11月 网络工程师 上午卷（综合知识）真题",
+ "source": "2012年下半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "在 cpu 中，（ ）不仅要保证指令的正确执行，还要能够处理异常事件。",
+   "options": [
+    "运算器",
+    "控制器",
+    "寄存器组",
+    "内部总线"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "计算机中主存储器主要由存储体、控制线路、地址寄存器、数据寄存器和（ ）组成。",
+   "options": [
+    "地址译码电路",
+    "地址和数据总线",
+    "微操作形成部件",
+    "指令译码器"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "以下关于数的定点表示和浮点表示的叙述中，不正确的是（ ）。",
+   "options": [
+    "定点表示法表示的数(称为定点数)常分为定点整数和定点小数两种",
+    "定点表示法中，小数点需要占用一个存储位",
+    "浮点表示法用阶码和尾数来表示数，称为浮点数",
+    "在总位数相同的局兄下，浮点表示法可以表示更大的数"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "x、y 为逻辑变量，与逻辑表达式 x+xy 等价的是（ ）。(ps.本题的下划线都是上划线)",
+   "options": [
+    "x+y",
+    "x+y",
+    "x+y",
+    "x+y"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "在软件设计阶段，划分模块的原则是，一个模块的（ ）。",
+   "options": [
+    "作用范围应该在其控制范围之内",
+    "控制范围应该在作用范围之内",
+    "作用范围与控制范围互不包含",
+    "作用范围与控制节围不受任何限制"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "下图是一个软件项目的活动图，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，则里程碑（1）在关键路径上，活动 fg 的松弛时间为（2）。",
+   "options": [
+    "b",
+    "c",
+    "d",
+    "i"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "下图是一个软件项目的活动图，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，则里程碑（1）在关键路径上，活动 fg 的松弛时间为（2）。",
+   "options": [
+    "19",
+    "20",
+    "21",
+    "24"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "设文件索引节点中有 8 个地址项，每个地址项大小为 4 字节，其中 5 个地址项为直接地址索引，2 个地址项是一级间接地址索引，1 个地址项是二级间接地址索引，磁盘索引块和磁盘数据块女小均为 1kb 字节。若要访问文件的逻辑块号分别为 5 和 518，则系统应分别采用（ ）。",
+   "options": [
+    "直接地址索引和二级间接地址索引",
+    "直接地址素引和二级间接地址索引",
+    "一级间接地址素引和二级间接地址索引",
+    "一级间接地址索引和一级间接地址索引"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "某企业有生产部和销售部，生产部负责生产产品并送入仓库，销售部从仓库取出产品销售。假设仓库可存放 n 件产品。用 pv 操作实现他们之间的同步过程如下图所示。图中信号量 s1 和 s2 为同步信号量，初值分别为 n 和 0；s 是一个互斥信号量，初值为（ ）。",
+   "options": [
+    "0",
+    "1",
+    "n",
+    "-1"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "软件公司的软件产品注册商标为 m，为确保公司在市场竞争中占据优势，对员工进行了保密约束。此情形下该公司不享有（ ）。",
+   "options": [
+    "商业秘密权",
+    "著作权",
+    "专利权",
+    "商标权"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "下面的地址中，属于全局广播地址的是（1）。在下面的网络中，ip 全局广播分组不能通过的通路是（2）。",
+   "options": [
+    "172.17.255.255",
+    "0.255.255.255",
+    "255.255.255.255",
+    "10.255.255.255"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "下面的地址中，属于全局广播地址的是（1）。在下面的网络中，ip 全局广播分组不能通过的通路是（2）。",
+   "options": [
+    "a 与 b 之间的通路",
+    "a 和 c 之间的通路",
+    "b 和 d 之间的通路",
+    "b 和 e 之间的通路"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "下面用于表示帧中继虚电路标识符的是（ ）。",
+   "options": [
+    "cir",
+    "lmi",
+    "dlci",
+    "vpi"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "下面关于 rs-232-c 标准的描述中，正确的是（ ）。",
+   "options": [
+    "可以实现长距离远程通信",
+    "可以使用 9 针或 25 针 d 型连接器",
+    "必须采用 24 根线韵电缆进行连接",
+    "诵常用于连接并行打印机"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "设信道带宽为 4000hz，采用 pcm 编码，采样周期为 125us，每个样本量化为 128 个等级，则信道的数据速率为（ ）。",
+   "options": [
+    "10kb/s",
+    "16kb/s",
+    "56kb/s",
+    "64kb/s"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "在异步通信中，每个字符包含 1 位起始位、7 位数据位、1 位奇偶位和 1 位终止位，每秒钟传送 200 个字符，采用 dpsk 调制，则码元速率为（1），有效数据速率为（2）。",
+   "options": [
+    "200 波特",
+    "500 波特",
+    "1000 波特",
+    "2000 波特"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "在异步通信中，每个字符包含 1 位起始位、7 位数据位、1 位奇偶位和 1 位终止位，每秒钟传送 200 个字符，采用 dpsk 调制，则码元速率为（1），有效数据速率为（2）。",
+   "options": [
+    "200b/s",
+    "1000b/s",
+    "1400b/s",
+    "2000b/s"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "以下关于 icmp 协议的说法中，正确的是（ ）。",
+   "options": [
+    "由 mac 地址求对应的 ip 地址",
+    "在公网 ip 地址与私网 ip 地址之间进行传换",
+    "向源主机发送传输错误警告",
+    "向主机分配动态 ip 地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "以下关于 rarp 协议的说法中，正确的是（ ）。",
+   "options": [
+    "rarp 协议根据主机 ip 地址查询对应的 mac 地址",
+    "rarp 协议用于对 ip 协议进行差错控制",
+    "rarp 协议根据 mac 地址求主机对应的 ip 地址",
+    "rarp 协议根据交换的路由信息动态改变路由表"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "所谓“代理 arp”是指由（ ）假装目标主机回答源主机的 arp 请求。",
+   "options": [
+    "离源主机最近的交换机",
+    "离源主机最近的路由器",
+    "离目标主机最近的交换机",
+    "离目标牛机最近的路由器"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "在距离矢量路由协议中，每一个路由器接收的路由信息来源于（ ）。",
+   "options": [
+    "网络中的每一个路由器",
+    "它的邻居路由器",
+    "主机中存储的一个路由总表",
+    "距离不超过两个跳步的其他路由器"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "在 bgp4 协议中，（1）报文建立两个路由器之间的邻居关系，（2）报文给出了新的路由信息。",
+   "options": [
+    "打开（open）",
+    "更新（update）",
+    "保持活动（keepalive）",
+    "通告（notification）"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "在 bgp4 协议中，（1）报文建立两个路由器之间的邻居关系，（2）报文给出了新的路由信息。",
+   "options": [
+    "打开（open）",
+    "更新（update）",
+    "保持活动（keepalive）",
+    "通告（notification）"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "在 ospf 协议中，链路状态算法用于（ ）。",
+   "options": [
+    "生成链路状态数据库",
+    "计算路由表",
+    "产生链路状态公告",
+    "计算发送路由信息的组播树"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "以下关于两种路由协议的叙述中，错误的是（ ）。",
+   "options": [
+    "链路状态协议在网络拓扑发生变化时发布路由信息",
+    "距离矢量协议是周期地发布路由信息",
+    "链路状态协议的所有路由器都发布路由信息",
+    "距离矢量协议是广播路由信息"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "下面 d 类地址中，可用于本地子网作为组播地址分配的是（1），一个组播组包含 4 个成员，当组播服务发送信息时需要发出（2）个分组。",
+   "options": [
+    "224.0.0.1",
+    "224.0.1.1",
+    "234.0.0.1",
+    "239.0.1.1"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "下面 d 类地址中，可用于本地子网作为组播地址分配的是（1），一个组播组包含 4 个成员，当组播服务发送信息时需要发出（2）个分组。",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "117.112.0/30 is subnetted, 1 subnets c 202.117.112.0 is directly connected, serial 2/0则 pc1 可能的 ip 地址为（2），路由器 r1 的 s0 口的 ip 地址为（3），路由器 r1 和 r2 之间采用的路由协议为",
+   "options": [
+    "netstat – r",
+    "show ip route",
+    "ip routing",
+    "route print"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "117.112.0/30 is subnetted, 1 subnets c 202.117.112.0 is directly connected, serial 2/0则 pc1 可能的 ip 地址为（2），路由器 r1 的 s0 口的 ip 地址为（3），路由器 r1 和 r2 之间采用的路由协议为",
+   "options": [
+    "192.168.0.1",
+    "192.168.1.1",
+    "202.117.112.1",
+    "202.117.112.2"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "117.112.0/30 is subnetted, 1 subnets c 202.117.112.0 is directly connected, serial 2/0则 pc1 可能的 ip 地址为（2），路由器 r1 的 s0 口的 ip 地址为（3），路由器 r1 和 r2 之间采用的路由协议为",
+   "options": [
+    "192.168.0.1",
+    "192.168.1.1",
+    "202.117.112.1",
+    "202.117.112.2"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "117.112.0/30 is subnetted, 1 subnets c 202.117.112.0 is directly connected, serial 2/0则 pc1 可能的 ip 地址为（2），路由器 r1 的 s0 口的 ip 地址为（3），路由器 r1 和 r2 之间采用的路由协议为",
+   "options": [
+    "ospf",
+    "rip",
+    "bgp",
+    "igrp"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "dns 服务器中提供了多种资源记录，其中（ ）定义了区域的授权服务器。",
+   "options": [
+    "soa",
+    "ns",
+    "ptr",
+    "mx"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "某主机本地连接属性如下图，下列说法中错误的是（ ）。",
+   "options": [
+    "ip 地址是采用 dhcp 服务自动分配的",
+    "dhcp 服务器的网卡物理地址为 00-1d-7d-39-62-3e",
+    "dns 服务器地址可手动设置",
+    "主机使用该地址的最大租约朗为 7 天"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "linux 系统中，dhcp 服务的主配制文件是（1），保存客户端租约信息的文件是（2）。",
+   "options": [
+    "dhcpd.leases",
+    "dhcpd.conf",
+    "xinetd.conf",
+    "lease.conf"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "linux 系统中，dhcp 服务的主配制文件是（1），保存客户端租约信息的文件是（2）。",
+   "options": [
+    "dhcpd.leases",
+    "dhcpd.conf",
+    "xinetd.conf",
+    "lease.conf"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "在 windows server 2003 操作系统中，www 服务包含在（ ）组件下。",
+   "options": [
+    "dns",
+    "dhcp",
+    "ftp",
+    "iis"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "dns 正向搜索区的功能是将域名解析为 ip 地址，windows xp 系统中用于测试该功能的命令是（ ）。",
+   "options": [
+    "nslookup",
+    "arp",
+    "netstat",
+    "query"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "在 windows 环境下，dhcp 客户端可以使用（ ）命令重新获得 ip 地址，这时客户机向 dhcp 服务器发送一个 dhcpdiscover 数据包来请求重新租用 ip 地址。",
+   "options": [
+    "ipconfig/renew",
+    "ipconfig/reload",
+    "ipconfig/release",
+    "ipconfig/reset"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "匿名 ftp 访问通常使用（ ）作为用户名。",
+   "options": [
+    "guest",
+    "ip 地址",
+    "administrator",
+    "anonymous"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "下列不属于电子邮件协议的是（ ）。",
+   "options": [
+    "pop3",
+    "smtp",
+    "snmp",
+    "imap4"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "下列安全协议中，与 tls 功能相似的协议是（ ）。",
+   "options": [
+    "pgp",
+    "ssl",
+    "https",
+    "ipsec"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "用户 b 收到用户 a 带数字签名的消息 m，为了验证 m 的真实性，首先需要从 ca 获取用户 a 的数字证书，并利用（1）验证该证书的真伪，然后利用（2）验证 m 的真实性。",
+   "options": [
+    "ca 的公钥",
+    "b 的私钥",
+    "a 的公钥",
+    "b 的公钥"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "用户 b 收到用户 a 带数字签名的消息 m，为了验证 m 的真实性，首先需要从 ca 获取用户 a 的数字证书，并利用（1）验证该证书的真伪，然后利用（2）验证 m 的真实性。",
+   "options": [
+    "ca 的公钥",
+    "b 的私钥",
+    "a 的公钥",
+    "b 的公钥"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "3des 是一种（ ）算法。",
+   "options": [
+    "共享密钥",
+    "公开密钥",
+    "报文摘要",
+    "访问控制"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "ipsec 中安全关联（security associations）三元组是（ ）。",
+   "options": [
+    "<安全参数索引 spi，目标 ip 地址，安全协议>",
+    "<安全参数索引 spi，源 ip 地址，数字证书>",
+    "<安全参数索引 spi，目标 ip 地址，数字证书>",
+    "<安全参数索引 spi，源 ip 地址，安全协议>"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "在 snmp 协议中，当代理收到一个 gei 请求时，如果有一个值不可或不能提供，则返回（ ）。",
+   "options": [
+    "该实例的下个值",
+    "该实例的上个值",
+    "空值",
+    "错误信息"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "snmp 网络管理中，一个代理可以由（ ）管理站管理。",
+   "options": [
+    "0 个",
+    "1 个",
+    "2 个",
+    "多个"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "在 windows 命令行下执行（ ）命令出现下图的效果。",
+   "options": [
+    "pathping –n microsoft",
+    "tracert –d microsoft",
+    "nslookup microsoft",
+    "arp –a"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "在 windows 系统中监听发送给 nt 主机的陷入报文的程序是（ ）。",
+   "options": [
+    "snmp.exe",
+    "mspaint.com",
+    "notepad.exe",
+    "snmptrap.exe"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "windows server 2003 中配置 snmp 服务时，必须以（ ）身份登灵才能完成 snmp 服务的配置功能。",
+   "options": [
+    "guest",
+    "普通用户",
+    "administrators 组成员",
+    "users 组成员"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "有一种 nat 技术叫做“地址伪装”（masquerading），下面关于地址伪装的描述中正确的是（ ）。",
+   "options": [
+    "把多个内部地址翻译成一个外部地址和多个端口号",
+    "把多个外部地址翻译成一个内部地址和一个端口号",
+    "把一个内部地址翻译成多个外部地址和多个端口号",
+    "把一个外部地址翻译成多个内部地址和一个端口号"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "有一种特殊的口地址叫做白动专用 ip 地址（apipa），这种地址的用途是（1），以下地址中属于自动专用 ip 地址的是（2）。",
+   "options": [
+    "指定给特殊的专用服务器",
+    "作为默认网关的访问地址",
+    "dhcp 服务器的专用地址",
+    "无法获得动态地址时作为临时的主机地址"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "有一种特殊的口地址叫做白动专用 ip 地址（apipa），这种地址的用途是（1），以下地址中属于自动专用 ip 地址的是（2）。",
+   "options": [
+    "224.0.0.1",
+    "127.0.0.1",
+    "169.254.1.15",
+    "192.168.0.1"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "把网络 10.1.0.0/16 进一步划分为子网 10.1.0.0/18，则原网络被划分为（ ）个子网。",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "ip 地址 202.117.17.255/22 是（ ）地址。",
+   "options": [
+    "网络地址",
+    "全局广播地址",
+    "主机地址",
+    "定向广播地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "对下面 4 条路由：202.115.129.0/24、202.115.130.0/24、202.115.132.0/24 和 202.115.133.0/24 进行路由汇聚，能覆盖这 4 条路由的地址是（ ）。",
+   "options": [
+    "202.115.128.0/21",
+    "202.115.128.0/22",
+    "202.115.130.0/22",
+    "202.115.132.0/23"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "可以用于表示地址块 220.17.0.0 ~ 220.17.7.0 的网络地址是（1），这个地址块中可以分配（2）个主机地址。",
+   "options": [
+    "220.17.0.0/20",
+    "220.17.0.0/21",
+    "220.17.0.0/16",
+    "220.17.0.0/24"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "可以用于表示地址块 220.17.0.0 ~ 220.17.7.0 的网络地址是（1），这个地址块中可以分配（2）个主机地址。",
+   "options": [
+    "2032",
+    "2048",
+    "2000",
+    "2056"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "下面关于 ipv6 的描述中，最准确的是（ ）。",
+   "options": [
+    "ipv6 可以允许全局 ip 地址重复使用",
+    "ipv6 解决了全局 ip 地址不足的问题",
+    "ipv6 的出现使得卫星联网得以实现",
+    "ipv6 的设计目标之一是支持光纤通信"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "下面（ ）字段的信息出现在 tcp 头部而不出现在 udp 头部。",
+   "options": [
+    "目标端口号",
+    "顺序号",
+    "源端口号",
+    "校验和"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "当一个 tcp 连接处于（ ）状态时等待应用程序关闭端口。",
+   "options": [
+    "closed",
+    "established",
+    "close-wait",
+    "last-ack"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "一个运行 csma/cd 协议的以太网，数据速率为 1gb/s，网段长 1km，信号速率为 200，000km/sec，则最小帧长是（ ）比特。",
+   "options": [
+    "1000",
+    "2000",
+    "10000",
+    "200000"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "以太网帧结构中“填充”字段的作用是（ ）。",
+   "options": [
+    "承载任选的路由信息",
+    "用于捎带应答",
+    "发送紧急数据",
+    "保持最小帧长"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "关于无线网络中使用的扩频技术，下面描述中错误的是（ ）。",
+   "options": [
+    "用不同的频率传播信号扩大了通信的范围",
+    "扩频通信减少了干扰并有利于通信保密",
+    "每一个信号比特可以用 n 个码片比特来传输",
+    "信号散布到更宽的频带上降低了信道阻塞的概率"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "物联网中使用的无线传感网络技术是（ ）。",
+   "options": [
+    "802.15.1 蓝牙个域网",
+    "802.11n 无线局域网",
+    "802.15.3 zigbee 微微网",
+    "802.16m 无线城域网"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "正在发展的第四代无线通信技术推出了多个标准，下面的选项中不属于 4g 标准的是（ ）。",
+   "options": [
+    "lte",
+    "wimaxii",
+    "wcdma",
+    "umb"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "下面是家庭用户安装 adsl 宽带网络时的拓朴结构图，图中左下角的 x 是（1）设备，为了建立虚拟拨号线路，在用户终端上安装（2）协议。",
+   "options": [
+    "dslam",
+    "hub",
+    "adsl modem",
+    "ip router"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "下面是家庭用户安装 adsl 宽带网络时的拓朴结构图，图中左下角的 x 是（1）设备，为了建立虚拟拨号线路，在用户终端上安装（2）协议。",
+   "options": [
+    "arp",
+    "http",
+    "pptp",
+    "pppoe"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "网络系统设计过程中，物理网络设计阶段的任务是（ ）。",
+   "options": [
+    "依据逻辑网络设计的要求，确定设备的具体物理分布和运行环境",
+    "分析现有网络和新网络的各类资源分布，掌握网络的状杰",
+    "根据需求规范和通信规范，实施资源分配和安全规划",
+    "理解网络应该具有的功能和性能，最终设计出符合用户需求的网络"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "下列关于网络核心层的描述中，正确的是（ ）。",
+   "options": [
+    "为了保障安全性，应该对分组进行尽可能多的处理",
+    "将数据分组从一个区域高速地转发到另一个区域",
+    "由多台二、三层交换机组成",
+    "提供多条路径来缓解通信瓶颈"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "let us now see how randomization is done when a collision occurs . after a (1), time is divided into discrete slots whose length is equal to the worst-case round-trip propagation time on ether.to accommodate the longest path allowed by ethernet, the slot time has been set to 512 bit times,or 51.2us.after the first collision, each station waits either 0 or 1 (2) times before trying again. if two stations collide and each one picks the same random number, they will collide again. after the second collision, each one picks either 0,1,2 or 3 at random and waits that number of slot times. if a third collision occurs (the probability of this happening is 0.25), then the next time the number of slots to wait is chosen at (3) from the interval 0 to 23-1.in general, after i collisions, a random number between 0 and 2i -1 is chosen, and that number of slots is skipped. however, after ten collisions have been reached, the randomization (4) is frozen at a maximum of 1023 slots. after 16 collisions, the controller throws in the towel and reports failure back to the computer. further recoveries up to (5) layers.",
+   "options": [
+    "datagram",
+    "collision",
+    "connection",
+    "service"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "let us now see how randomization is done when a collision occurs . after a (1), time is divided into discrete slots whose length is equal to the worst-case round-trip propagation time on ether.to accommodate the longest path allowed by ethernet, the slot time has been set to 512 bit times,or 51.2us.after the first collision, each station waits either 0 or 1 (2) times before trying again. if two stations collide and each one picks the same random number, they will collide again. after the second collision, each one picks either 0,1,2 or 3 at random and waits that number of slot times. if a third collision occurs (the probability of this happening is 0.25), then the next time the number of slots to wait is chosen at (3) from the interval 0 to 23-1.in general, after i collisions, a random number between 0 and 2i -1 is chosen, and that number of slots is skipped. however, after ten collisions have been reached, the randomization (4) is frozen at a maximum of 1023 slots. after 16 collisions, the controller throws in the towel and reports failure back to the computer. further recoveries up to (5) layers.",
+   "options": [
+    "slot",
+    "switch",
+    "process",
+    "fire"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "let us now see how randomization is done when a collision occurs . after a (1), time is divided into discrete slots whose length is equal to the worst-case round-trip propagation time on ether.to accommodate the longest path allowed by ethernet, the slot time has been set to 512 bit times,or 51.2us.after the first collision, each station waits either 0 or 1 (2) times before trying again. if two stations collide and each one picks the same random number, they will collide again. after the second collision, each one picks either 0,1,2 or 3 at random and waits that number of slot times. if a third collision occurs (the probability of this happening is 0.25), then the next time the number of slots to wait is chosen at (3) from the interval 0 to 23-1.in general, after i collisions, a random number between 0 and 2i -1 is chosen, and that number of slots is skipped. however, after ten collisions have been reached, the randomization (4) is frozen at a maximum of 1023 slots. after 16 collisions, the controller throws in the towel and reports failure back to the computer. further recoveries up to (5) layers.",
+   "options": [
+    "rest",
+    "random",
+    "once",
+    "odds"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "let us now see how randomization is done when a collision occurs . after a (1), time is divided into discrete slots whose length is equal to the worst-case round-trip propagation time on ether.to accommodate the longest path allowed by ethernet, the slot time has been set to 512 bit times,or 51.2us.after the first collision, each station waits either 0 or 1 (2) times before trying again. if two stations collide and each one picks the same random number, they will collide again. after the second collision, each one picks either 0,1,2 or 3 at random and waits that number of slot times. if a third collision occurs (the probability of this happening is 0.25), then the next time the number of slots to wait is chosen at (3) from the interval 0 to 23-1.in general, after i collisions, a random number between 0 and 2i -1 is chosen, and that number of slots is skipped. however, after ten collisions have been reached, the randomization (4) is frozen at a maximum of 1023 slots. after 16 collisions, the controller throws in the towel and reports failure back to the computer. further recoveries up to (5) layers.",
+   "options": [
+    "unicast",
+    "multicast",
+    "broadcast",
+    "interval"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "let us now see how randomization is done when a collision occurs . after a (1), time is divided into discrete slots whose length is equal to the worst-case round-trip propagation time on ether.to accommodate the longest path allowed by ethernet, the slot time has been set to 512 bit times,or 51.2us.after the first collision, each station waits either 0 or 1 (2) times before trying again. if two stations collide and each one picks the same random number, they will collide again. after the second collision, each one picks either 0,1,2 or 3 at random and waits that number of slot times. if a third collision occurs (the probability of this happening is 0.25), then the next time the number of slots to wait is chosen at (3) from the interval 0 to 23-1.in general, after i collisions, a random number between 0 and 2i -1 is chosen, and that number of slots is skipped. however, after ten collisions have been reached, the randomization (4) is frozen at a maximum of 1023 slots. after 16 collisions, the controller throws in the towel and reports failure back to the computer. further recoveries up to (5) layers.",
+   "options": [
+    "local",
+    "next",
+    "higher",
+    "lower"
+   ],
+   "answer": "C",
+   "why": ""
+  }
+ ]
+}

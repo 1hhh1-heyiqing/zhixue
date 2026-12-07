@@ -1,1 +1,121 @@
-# zhixue
+# 智学题库学习系统 V1.0
+
+一个零构建的服务端直出刷题系统：题库维护 → 组卷 → 作答判分 → 错题归档 → 记忆曲线复习，全流程闭环。
+面向软考中级「网络工程师」，内置历年真题上午卷 16 份（1200 题）与下午卷 27 份（118 个案例）。
+
+![学习台](docs/screenshot-dashboard.png)
+
+![登录页](docs/screenshot-login.png)
+
+## 它解决什么问题
+
+刷题软件大多只做「刷」：做完给个分数，然后就没有然后了。这个系统把「做过什么、错了什么、什么时候该再看一遍」串成一条线：
+
+- **试卷**分上午卷（75 道单选，每题 1 分）与下午卷（案例分析，按题给分），两种作答界面不同
+- **交卷即判分**：单选/多选/判断自动判，填空按标准答案比对，简答按关键词给分
+- **错题本**自动归档，标记「已攻克」后才离开列表
+- **记忆曲线**按 1 / 2 / 4 / 7 / 15 / 30 天排下一次复习，掌握度低的排前面
+- **学习报告**把得分率、知识点掌握度、薄弱环节摊开看
+
+## 功能
+
+| 模块 | 学生 | 管理员 |
+| --- | --- | --- |
+| 题库 | 浏览、按知识点筛选、看解析 | 增删改题目与知识点 |
+| 我的题库 | 自建科目/知识点/题目，设为公开或私有 | 同左 |
+| 试卷 | 按上午/下午卷作答、续答、查看成绩单 | 自动组卷（题型配额）、手工组卷 |
+| 错题本 | 归档、标记攻克 | — |
+| 今日复习 | 按记忆曲线到期的知识点清单 | — |
+| 学习报告 | 得分率趋势、知识点掌握度 | — |
+| 用户管理 | — | 封禁/解封/改角色/重置口令/删除 |
+
+权限模型：题目归属科目，科目有 `owner_id` 与 `visibility`（public / private）。**私有题库只有作者自己看得到，管理员也一样**——越权查不到，不是隐藏入口。
+
+## 技术栈
+
+- **运行时**：Node.js 22+（用到内置 `node:sqlite`），生产环境跑 Node 24
+- **Web**：Express 5，唯一的第三方依赖
+- **数据库**：SQLite（WAL 模式），`node:sqlite` 的 `DatabaseSync`
+- **页面**：服务端模板字符串直出，无前端框架、无打包、无 hydration
+- **样式**：一份手写 CSS（约 600 行），全站靠 CSS 变量控制
+- **鉴权**：`crypto.scryptSync` + 每用户独立盐，HttpOnly Cookie 会话，7 天过期
+
+没有 React，没有 Tailwind，没有构建产物。`npm start` 就是全部。
+
+## 快速开始
+
+```bash
+git clone <this-repo> zhixue
+cd zhixue
+npm install
+npm start
+# → http://127.0.0.1:3081
+```
+
+首次启动会自动建库、灌入示例科目（计算机网络 160 题）与网络工程师真题（需 `lib/data/real/` 下的解析产物），并创建两个账号：
+
+- `admin / admin123`（管理员）
+- `student / student123`（学生）
+
+> 这两个是**本地开发用**的默认口令。线上部署请用环境变量 `SEED_ADMIN_PASSWORD` / `SEED_STUDENT_PASSWORD` 指定，或用 `var/rotate-password.js` 轮换后删掉默认值。
+
+## 自检
+
+```bash
+npm run check
+```
+
+两段：纯函数单测（判分规则、题型配额、记忆曲线）+ 端到端（另起临时库与临时进程，真实走一遍登录 → 开卷 → 交卷 → 成绩单 → 错题本 → 复习 → 报告 → 管理后台）。当前 55 + 44 项全绿。
+
+## 目录
+
+```
+server.js            路由与启动（单文件，按分区注释）
+lib/
+  db.js              SQLite 连接与建表
+  auth.js            口令哈希、会话、中间件
+  security.js        限流、CSRF 同源校验、安全响应头
+  paper.js           组卷、判分、选项配额
+  learn.js           记忆曲线、错题本、掌握度
+  grade.js           逐题判分规则（单选/多选/判断/填空/简答）
+  access.js          科目可见性（public + 私有归属）
+  seed.js            示例数据
+  bank_ne*.js        网络工程师题库与真题灌库（幂等）
+  data/real/         真题解析产物（JSON）
+views/               页面模板（pages.js / manage.js / layout.js）
+assets/              手写 CSS 与真题配图
+test/run.js          自检脚本
+deploy/              线上部署用的 systemd / nginx 配置
+```
+
+## 部署要点
+
+`deploy/` 下有三个文件：`setup-server.sh`（装 Node 24、建用户与 systemd 单元）、`nginx-zhixue.conf`（HTTPS 反代到 127.0.0.1:3081）、`zhixue-proxy.inc`。
+
+线上必须设的环境变量：
+
+```
+COOKIE_SECURE=1        # Cookie 加 Secure，只在 https 下回传
+DEMO_TOKEN=<随机串>     # 演示直登令牌，不设则 /demo 返回 404
+REGISTER_OFF=1         # 关闭自助注册（演示环境建议开）
+```
+
+## 安全设计
+
+- 登录限流：单 IP 10 次 / 10 分钟，同一账号 20 次 / 小时，超限锁定
+- 所有 POST 做 Origin/Referer 同源校验，跨站请求直接 403
+- Cookie：HttpOnly + SameSite=Lax（线上加 Secure）
+- 响应头：CSP、X-Frame-Options、nosniff、Referrer-Policy、Permissions-Policy、COOP
+- `X-Robots-Tag: noindex` + `robots.txt` 全禁，避免快照泄露
+- 页面上不出现任何口令；演示入口走环境变量里的随机令牌
+- 服务进程 `NoNewPrivileges` / `ProtectSystem=full`，只有数据目录可写
+
+## 已知限制
+
+- 下午卷案例分析的分值按每题统一 15 分计，部分年份真实卷面是 20/25 分不等，卷面总分与官方可能有出入
+- 少量 PDF 因原文选项是图片而未能入库，未做 OCR 补全
+- 真题来自网络公开资源，仅用于学习；版权归原作者
+
+## 许可
+
+MIT

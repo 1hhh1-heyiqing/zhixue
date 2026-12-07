@@ -1,0 +1,910 @@
+{
+ "slug": "am-2005-11",
+ "year": 2005,
+ "session": "下",
+ "title": "2005年11月 网络工程师 上午卷（综合知识）真题",
+ "source": "2005年下半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "阵列处理机属于 （ ） 计算机。",
+   "options": [
+    "sisd",
+    "simd",
+    "misd",
+    "mimd"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "采用 （ ） 不能将多个处理机互连构成多处理机系统。",
+   "options": [
+    "std 总线",
+    "交叉开关",
+    "pci 总线",
+    "centronic 总线"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "某计算机系统的可靠性结构是如下图所示的双重串并联结构，若所构成系统的每个部件的可靠度为 0．9 ，即 r=0．9 ，则系统的可靠度为 （ ） 。",
+   "options": [
+    "0.9997",
+    "0.9276",
+    "0.9639",
+    "0.6561"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "若每一条指令都可以分解为取指、分析和执行三步。已知取指时间 t 取指=5△t，分析时间 t 分析=2△t，执行时间 t 执行=5△t。如果按顺序方式从头到尾执行完 500 条指令需（1）△t。如果按照[执行]k、[分析]k+1、[取指]k+2 重叠的流水线方式执行指令，从头到尾执行完 500 条指令需 （2） △t。",
+   "options": [
+    "5590",
+    "5595",
+    "6000",
+    "6007"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "若每一条指令都可以分解为取指、分析和执行三步。已知取指时间 t 取指=5△t，分析时间 t 分析=2△t，执行时间 t 执行=5△t。如果按顺序方式从头到尾执行完 500 条指令需（1）△t。如果按照[执行]k、[分析]k+1、[取指]k+2 重叠的流水线方式执行指令，从头到尾执行完 500 条指令需 （2） △t。",
+   "options": [
+    "2492",
+    "2500",
+    "2510",
+    "2515"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "在开发一个系统时，如果用户对系统的目标是不很清楚，难以定义需求，这时最好使用 （ ） 。",
+   "options": [
+    "原型法",
+    "瀑布模型",
+    "v-模型",
+    "螺旋模型"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "应该在 （ ） 阶段制定系统测试计划。",
+   "options": [
+    "需求分析",
+    "概要设计",
+    "详细设计",
+    "系统测试"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "已经发布实施的标准（包括已确认或修改补充的标准），经过实施一定时期后，对其内容再次审查，以确保其有效性、先进性和适用性，其周期一般不超过 （ ） 年。",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "（ ） 不需要登记或标注版权标记就能得到保护。",
+   "options": [
+    "专利权",
+    "商标权",
+    "著作权",
+    "财产权"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "在下图所示的树型文件中，方框表示目录，圆圈表示文件，“/”表示路径的分隔符“/”路径之首时表示根目录。图中， （1） 。假设当前目录是 d1，进程 a 以如下两种方式打开文件 f1 ：方式① fd1＝open（\" （2） /f1\"，o_rdonly）；方式② fd1＝open（\"/d1/w1/f1\"，o_rdonly）；其中，方式①的工作效率比方式②的工作效率高，因为采用方式①的文件系统 （3） 。",
+   "options": [
+    "子目录 w2 中文件 f2 和子目录 d2 中文件 f2 是完全相同的",
+    "子目录 w2 中文件 f2 和子目录 d2 中文件 f2 是不相同的",
+    "子目录 w2 中文件 f2 和子目录 d2 中文件 f2 是可能相同也可能不相同",
+    "树型文件系统中不允许出现相同名字的文件"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "在下图所示的树型文件中，方框表示目录，圆圈表示文件，“/”表示路径的分隔符“/”路径之首时表示根目录。图中， （1） 。假设当前目录是 d1，进程 a 以如下两种方式打开文件 f1 ：方式① fd1＝open（\" （2） /f1\"，o_rdonly）；方式② fd1＝open（\"/d1/w1/f1\"，o_rdonly）；其中，方式①的工作效率比方式②的工作效率高，因为采用方式①的文件系统 （3） 。",
+   "options": [
+    "/d1/w1",
+    "d1/w1",
+    "w1",
+    "f1"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "在下图所示的树型文件中，方框表示目录，圆圈表示文件，“/”表示路径的分隔符“/”路径之首时表示根目录。图中， （1） 。假设当前目录是 d1，进程 a 以如下两种方式打开文件 f1 ：方式① fd1＝open（\" （2） /f1\"，o_rdonly）；方式② fd1＝open（\"/d1/w1/f1\"，o_rdonly）；其中，方式①的工作效率比方式②的工作效率高，因为采用方式①的文件系统 （3） 。",
+   "options": [
+    "可以直接访问根目录下的文件 f1",
+    "可用从当前路径开始查找需要访问的文件 f1",
+    "只需要访问一次磁盘，就可以读取文件 f1，而方式 ② 需要二次",
+    "只需要访问一次磁盘，就可以读取文件 f1，而方式 ② 需要三次"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "按照同步光纤网传输标准（sonet），oc-3 的数据速率为 （ ） mb/s 。",
+   "options": [
+    "150.336",
+    "155.520",
+    "622.080",
+    "2488.320"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "设信号的波特率为 600baud，采用幅度—相位复合调制技术，由 4 种幅度和 8 种相位组成 16 种码元，则信道的数据率为 （ ） 。",
+   "options": [
+    "600 b/s",
+    "2400 b/s",
+    "4800 b/s",
+    "9600 b/s"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "双极型 ami 编码经过一个噪声信道，接收的波形如图所示，那么出错的是第 （ ）位。",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "9"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "若信息码字为 11100011，生成多项式 g（x）=x5+x4+x+1，则计算出的 crc 校验码为 （ ） 。",
+   "options": [
+    "01101",
+    "11010",
+    "001101",
+    "0011010"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "若采用后退 n 帧 arq 协议进行流量控制，帧编号字段为 7 位，则发送窗口的最大长度为 （ ） 。",
+   "options": [
+    "7",
+    "8",
+    "127",
+    "128"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "在 iso osi/rm 中， （ ） 实现数据压缩功能。",
+   "options": [
+    "应用层",
+    "表示层",
+    "会话层",
+    "网络层"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "以太网中的帧属于 （ ） 协议数据单元。",
+   "options": [
+    "物理层",
+    "数据链路层",
+    "网络层",
+    "应用层"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "匿名 ftp 访问通常使用 （ ） 作为用户名。",
+   "options": [
+    "guest",
+    "email 地址",
+    "anonymous",
+    "主机 id"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "adsl 采用多路复用技术是 （1） ，最大传输距离可达 （2） 米。",
+   "options": [
+    "tdm",
+    "fdm",
+    "wdm",
+    "cdma"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "adsl 采用多路复用技术是 （1） ，最大传输距离可达 （2） 米。",
+   "options": [
+    "500",
+    "1000",
+    "5000",
+    "10000"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "布线实施后需要进行测试，在测试线路的主要指标中， （1） 是指一对相邻的另一对线通过电磁感应所产生的耦合信号。 （2） 是由于集肤效应、绝缘损耗、阻抗不匹配、连接电阻等因素，造成信号沿链路传输时的损失。",
+   "options": [
+    "近端串绕",
+    "衰减值",
+    "回波损耗",
+    "传输延迟"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "布线实施后需要进行测试，在测试线路的主要指标中， （1） 是指一对相邻的另一对线通过电磁感应所产生的耦合信号。 （2） 是由于集肤效应、绝缘损耗、阻抗不匹配、连接电阻等因素，造成信号沿链路传输时的损失。",
+   "options": [
+    "近端串绕",
+    "衰减值",
+    "回波损耗",
+    "传输延迟"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "通常情况下，信息插座的安装位置距离地面的高度为 （ ） cm 。",
+   "options": [
+    "10 ～ 20",
+    "20 ～ 30",
+    "30 ～ 50",
+    "50 ～ 70"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "在 linux 操作系统中手工安装 apache 服务器时，默认的 web 站点的目录为 （ ） 。",
+   "options": [
+    "/etc/httpd",
+    "/var/log/httpd",
+    "/etc/home",
+    "/home/httpd"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "在 linux 中， （ ） 命令可用显示当前用户的工作目录。",
+   "options": [
+    "#where",
+    "#md",
+    "#pwd",
+    "#rd"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "下列选项中， （ ） 不属于 windows 的网络应用程序接口（api）。",
+   "options": [
+    "winsock",
+    "nfs",
+    "rpc",
+    "netbios"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "atm 适配层的功能是 （ ） 。",
+   "options": [
+    "分割和合并用户数据",
+    "信元头的组装和拆分",
+    "比特定时",
+    "信元校验"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "fttx ＋ lan 接入网采用的传输介质为 （ ） 。",
+   "options": [
+    "同轴电缆",
+    "光纤",
+    "5 类双绞线",
+    "光纤和 5 类双绞线"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "窃取是对 （1） 的攻击，ddos 攻击破坏了 （2） 。",
+   "options": [
+    "可用性",
+    "保密性",
+    "完整性",
+    "真实性"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "窃取是对 （1） 的攻击，ddos 攻击破坏了 （2） 。",
+   "options": [
+    "可用性",
+    "保密性",
+    "完整性",
+    "真实性"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "数据加密标准（ des ）是一种分组密码，将明文分成大小 （1） 位的块进行加密，密钥长度为 （2） 位。",
+   "options": [
+    "16",
+    "32",
+    "56",
+    "64"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "数据加密标准（ des ）是一种分组密码，将明文分成大小 （1） 位的块进行加密，密钥长度为 （2） 位。",
+   "options": [
+    "16",
+    "32",
+    "56",
+    "128"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "下面关于数字签名的说法错误的是 （ ） 。",
+   "options": [
+    "能够保证信息传输过程中的保密性",
+    "能够对发送者的身份进行认证",
+    "如果接收者对报文进行了篡改，会被发现",
+    "网络中的某一用户不能冒充另一用户作为发送者或接收者"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "在 rip 协议中，默认的路由更新周期是 （ ） 秒。",
+   "options": [
+    "30",
+    "60",
+    "90",
+    "100"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "在距离矢量路由协议中，可以使用多种方法防止路由循环，以下选项中，不属于这些方法的是 （ ） 。",
+   "options": [
+    "垂直翻转（flip vertical）",
+    "水平分裂（split horizon）",
+    "反向路由中毒（poison reverse）",
+    "设置最大度量值（metric infinity）"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "关于外部网关协议 bgp ，以下选项中，不正确的是 （ ） 。",
+   "options": [
+    "bgp 是一种距离矢量协议",
+    "bgp 通过 udp 发布路由信息",
+    "bgp 支持路由汇聚功能",
+    "bgp 能够检测路由循环"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "运行 ospf 协议的路由器每 10 秒钟向它的各个接口发送 hello 分组，接收到 hello 分组的路由器就知道了邻居的存在。如果在 （ ） 秒内没有从特定的邻居接收到这种分组，路由器就认为那个邻居不存在了。",
+   "options": [
+    "30",
+    "40",
+    "50",
+    "60"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "在广播网络中， ospf 协议要选出一个指定路由器（designated router ，dr）。 dr 有几个作用，以下关于 dr 的描述中， （ ） 不是 dr 的作用。",
+   "options": [
+    "减少网络通信量",
+    "检测网络故障",
+    "负责为整个网络生成 lsa",
+    "减少链路状态数据库的大小"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "使用 traceroute 命令测试网络可以 （ ） 。",
+   "options": [
+    "检验链路协议是否运行正常",
+    "检验目标网络是否在路由表中",
+    "检验应用程序是否正常",
+    "显示分组到达目标经过的各个路由器"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "能显示 ip、icmp、tcp、udp 统计信息的 windows 命令是 （ ） 。",
+   "options": [
+    "netstat -s",
+    "netstat -e",
+    "netstat -r",
+    "netstat -a"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "在 rmon 管理信息库中，矩阵组存储的信息是 （ ） 。",
+   "options": [
+    "一对主机之间建立的 tcp 连接数",
+    "一对主机之间交换的 ip 分组数",
+    "一对主机之间交换的字节数",
+    "一对主机之间出现冲突的次数"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "假设有一个局域网，管理站每 15 分钟轮询被管理设备一次，一次查询访问需要的时间是 200ms ，则管理站最多可以支持 （ ） 个网络设备。",
+   "options": [
+    "400",
+    "4000",
+    "4500",
+    "5000"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "使用 raid 作为网络存储设备有许多好处，以下关于 raid 的叙述中不正确的是（ ） 。",
+   "options": [
+    "raid 使用多块廉价磁盘阵列构成,提高了性能价格比",
+    "raid 采用交叉存取技术，提高了访问速度",
+    "raid0 使用磁盘镜像技术，提高了可靠性",
+    "raid3 利用一台奇偶校验盘完成容错功能，减少了冗余磁盘数量"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "在路由表中设置一条默认路由，目标地址应为 （1） ，子网掩码应为 （2） 。",
+   "options": [
+    "127.0.0.0",
+    "127.0.0.1",
+    "1.0.0.0",
+    "0.0.0.0"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "在路由表中设置一条默认路由，目标地址应为 （1） ，子网掩码应为 （2） 。",
+   "options": [
+    "0.0.0.0",
+    "255.0.0.0",
+    "0.0.0.255",
+    "255.255.255.255"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "属于网络 112.10.200.0/21 的地址是 （ ） 。",
+   "options": [
+    "112.10.198.0",
+    "112.10.206.0",
+    "112.10.217.0",
+    "112.10.224.0"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "设有下面 4 条路由：172.18.129.0/24 、172.18.130.0/24 、172.18.132.0/24 和 172.18.133.0/24 ，如果进行路由汇聚，能覆盖这 4 条路由的地址是 （ ） 。",
+   "options": [
+    "172.18.128.0/21",
+    "172.18.128.0/22",
+    "172.18.130.0/22",
+    "172.18.132.0/23"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "网络 122.21.136.0/24 和 122.21.143.0/24 经过路由汇聚，得到的网络地址是（ ） 。",
+   "options": [
+    "122.21.136.0/22",
+    "122.21.136.0/21",
+    "122.21.143.0/22",
+    "122.21.128.0/24"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "如果路由器配置了 bgp 协议，要把网络地址 133.1.2.0/24 发布给邻居，那么发布这个公告的命令是（ ） 。",
+   "options": [
+    "r1(config-route)#network 133.1.2.0",
+    "r1(config-route)#network 133.1.2.0 0.0.0.255",
+    "r1(config-route)#network-advertise 133.1.2.0",
+    "r1(config-route)#network 133.1.2.0 mask 255.255.255.0"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "如果要彻底退出路由器或者交换机的配置模式，输入的命令是 （ ） 。",
+   "options": [
+    "exit",
+    "no config-mode",
+    "ctrl+c",
+    "ctrl+z"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "把路由器配置脚本从 ram 写入 nvram 的命令是 （ ） 。",
+   "options": [
+    "save ram nvram",
+    "save ram",
+    "copy running-config startup-config",
+    "copy all"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "虚拟局域网中继协议（vtp）有三种工作模式，即服务器模式、客户机模式和透明模式，以下关于这 3 种工作模式的叙述中，不正确的是 （ ） 。",
+   "options": [
+    "在服务器模式可以设置 vlan 信息",
+    "在服务器模式下可以广播 vlan 配置信息",
+    "在客户机模式下不可以设置 vlan 信息",
+    "在透明模式下不可以设置 vlan 信息"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "按照网络分级设计模型，通常把网络设计分为 3 层，即核心层、汇聚层和接入层，以下关于分级网络的描述中，不正确的是 （ ） 。",
+   "options": [
+    "核心层承担访问控制列表检查功能",
+    "汇聚层实现网络的访问策略控制",
+    "工作组服务器放置在接入层",
+    "在接入层可以使用集线器代替交换机"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "以太网中如果发生介质访问冲突，按照二进制指数后退算法决定下一次重发的时间，使用二进制后退算法的理由是 （ ） 。",
+   "options": [
+    "这种算法简单",
+    "这种算法执行速度快",
+    "这种算法考虑了网络负载对冲突的影响",
+    "这种算法与网络的规模大小无关"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "在 802.11 定义的各种业务中，优先级最低的是 （ ） 。",
+   "options": [
+    "分布式竞争访问",
+    "带应答的分布式协调功能",
+    "服务访问节点轮询",
+    "请求 / 应答式通信"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "802.11b 定义了无线网的安全协议 wep （wired equivalent privacy）。以下关于 wep 的描述中，不正确的是 （ ） 。",
+   "options": [
+    "wep 使用 rc4 流加密协议",
+    "wep 支持 40 位密钥和 128 位密钥",
+    "wep 支持端到端的加密与认证",
+    "wep 是一种对称密钥机制"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "下列路由器协议中， （ ） 用于 as 之间的路由选择。",
+   "options": [
+    "rip",
+    "ospf",
+    "is-is",
+    "bgp"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "iee802.3ae 10gb/s 以太网标准支持的工作模式是 （ ） 。",
+   "options": [
+    "全双工",
+    "半双工",
+    "单工",
+    "全双工和半双工"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "通过代理服务器使内部局域网中的客户机访问 internet 时， （ ） 不属于代理服务器的功能。",
+   "options": [
+    "共享 ip 地址",
+    "信息缓存",
+    "信息转发",
+    "信息加密"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "下列 （ ） 设备可以隔离 arp 广播帧。",
+   "options": [
+    "路由器",
+    "网桥",
+    "以太网交换机",
+    "集线器"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "在 windows 系统中， （ ） 不是网络服务组件。",
+   "options": [
+    "ras",
+    "http",
+    "iis",
+    "dns"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "在 osi 参考模型中，数据链路层处理的数据单位是 （ ） 。",
+   "options": [
+    "比特",
+    "帧",
+    "分组",
+    "报文"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "在 ogsa 标准中定义了 （ ） 的概念，它提供一组遵守特定的约定并定义明确的接口，是实体之间产生、管理和交换信息的机制。",
+   "options": [
+    "object",
+    "grid service",
+    "web service",
+    "xml"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "midi enables people to use （1） computers and electronic musical instruments . there are actually three components to midi, the communications \" （2） \", the hardware interface and a distribution",
+   "options": [
+    "personal",
+    "electronic",
+    "multimedia",
+    "network"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "midi enables people to use （1） computers and electronic musical instruments . there are actually three components to midi, the communications \" （2） \", the hardware interface and a distribution",
+   "options": [
+    "device",
+    "protocol",
+    "network",
+    "controller"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "midi enables people to use （1） computers and electronic musical instruments . there are actually three components to midi, the communications \" （2） \", the hardware interface and a distribution",
+   "options": [
+    "format",
+    "text",
+    "wave",
+    "center"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "midi enables people to use （1） computers and electronic musical instruments . there are actually three components to midi, the communications \" （2） \", the hardware interface and a distribution",
+   "options": [
+    "video",
+    "faxmail",
+    "graphic",
+    "audio"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "midi enables people to use （1） computers and electronic musical instruments . there are actually three components to midi, the communications \" （2） \", the hardware interface and a distribution",
+   "options": [
+    "messages",
+    "packets",
+    "frame",
+    "information"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "certificates are （1） documents attesting to the （2） of a public key to an individual or other entity. they allow verification of the claim that a given public key does in fact belong to a given individual. certificates help prevent someone from using a phony key to （3） someone else.in their simplest form, certificates contain a public key and a name. as commonly used, a certificate also contains an （4） date, the name of the ca that issued the certificate, a serial number, and perhaps other information. most importantly, it contains the digital （5） of the certificate issuer.the most widely accepted format for certificates is x.509 , thus, certificates can be read or written by any application complying with x.509.",
+   "options": [
+    "text",
+    "data",
+    "digital",
+    "structured"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "certificates are （1） documents attesting to the （2） of a public key to an individual or other entity. they allow verification of the claim that a given public key does in fact belong to a given individual. certificates help prevent someone from using a phony key to （3） someone else.in their simplest form, certificates contain a public key and a name. as commonly used, a certificate also contains an （4） date, the name of the ca that issued the certificate, a serial number, and perhaps other information. most importantly, it contains the digital （5） of the certificate issuer.the most widely accepted format for certificates is x.509 , thus, certificates can be read or written by any application complying with x.509.",
+   "options": [
+    "connecting",
+    "binding",
+    "composing",
+    "conducting"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "certificates are （1） documents attesting to the （2） of a public key to an individual or other entity. they allow verification of the claim that a given public key does in fact belong to a given individual. certificates help prevent someone from using a phony key to （3） someone else.in their simplest form, certificates contain a public key and a name. as commonly used, a certificate also contains an （4） date, the name of the ca that issued the certificate, a serial number, and perhaps other information. most importantly, it contains the digital （5） of the certificate issuer.the most widely accepted format for certificates is x.509 , thus, certificates can be read or written by any application complying with x.509.",
+   "options": [
+    "impersonate",
+    "personate",
+    "damage",
+    "control"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "certificates are （1） documents attesting to the （2） of a public key to an individual or other entity. they allow verification of the claim that a given public key does in fact belong to a given individual. certificates help prevent someone from using a phony key to （3） someone else.in their simplest form, certificates contain a public key and a name. as commonly used, a certificate also contains an （4） date, the name of the ca that issued the certificate, a serial number, and perhaps other information. most importantly, it contains the digital （5） of the certificate issuer.the most widely accepted format for certificates is x.509 , thus, certificates can be read or written by any application complying with x.509.",
+   "options": [
+    "communication",
+    "computation",
+    "expectation",
+    "expiration"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "certificates are （1） documents attesting to the （2） of a public key to an individual or other entity. they allow verification of the claim that a given public key does in fact belong to a given individual. certificates help prevent someone from using a phony key to （3） someone else.in their simplest form, certificates contain a public key and a name. as commonly used, a certificate also contains an （4） date, the name of the ca that issued the certificate, a serial number, and perhaps other information. most importantly, it contains the digital （5） of the certificate issuer.the most widely accepted format for certificates is x.509 , thus, certificates can be read or written by any application complying with x.509.",
+   "options": [
+    "signature",
+    "mark",
+    "stamp",
+    "hypertext"
+   ],
+   "answer": "A",
+   "why": ""
+  }
+ ]
+}

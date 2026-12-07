@@ -1,0 +1,50 @@
+{
+ "slug": "pm-2022-05",
+ "year": 2022,
+ "session": "上",
+ "title": "网络工程师（中级）2022 年上半年下午卷 · 真题 4 大题 75 分",
+ "source": "2022年上半年网络工程师下午真题与答案（案例分析）.pdf",
+ "count": 4,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "试题一(20 分)\n阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n某分支机构网络拓扑图如 1-1 所示，该网络通过 BGP 接收总部网络路由，设备 1 与设备 2 作为该\n网络的网关设备，且运行 VRRP(虚拟网络冗余协议)，与出口设备运行 OSPF。\n该网络规划两个网段 10.11.229,0/24 和 10.11.230.0/24，其中 10.11.229.0 网段只能访问总部网络。\n10.11.230.0 网段只能访问互联网。\n【问题 1】(4 分)\n分支机构有营销部、市场部、生产部、人事部四个部门，每个部门需要访问互联网主机数量如表所示，\n现计划对网段 10.11.230.0/24 进行子网划分，为以上四个部分规划 IP 地址，请补充表中的空(1)-(4)。\n【问题 2】(8 分)\n在该网络中为避免环路，应该在交换机上配置(5)，生成 BGP 路由有 network 与 import 两种方式，\n以下描述正确的是(6)(7)(8)。\n空(6)-(8)备选答案：\nA.Network 方式逐条精确匹配路由\nB.Network 方式优先级高\nC.Import 方式按协议类型引入路由\nD.Import 方式逐条精确匹配路由\nE.Network 方式按协议类型引入路由\nF.Import 方式优先级高\n【问题 3】(4 分)\n若设备 1 处于活动状态(Master)，设备 2 的状态在哪条链路出现故障时会发生改变?请说明状态改变\n的原因。\n【问题 4】(4 分)\n如果路由器与总部网络的线路中断，在保证数据安全的前提下，分支机构可以在客户端采用什么方式\n访问总部网络?在防火墙上采用什么方式访问总部网络?",
+   "figure": "/assets/figs/pm/pm-2022-05-c1.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "试题二(20 分)\n阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n如图，为某公司的网络拓扑图。\n【问题 1】(6 分)\n某日，网站管理员李工报告网站访问慢，他查看了互联网接入区防火墙的日志。日志如图：\n根据日志显示，初步判断该公司服务器遭到(1)攻击。该种攻击最常见的攻击方式为(2)、(3)等，李工\n立即开启防火墙相关防护功能，几分钟后，服务器恢复了正常使用。\n空(1)-(3)备选答案：\nA.ARP\nB.蜜罐\nC.DDoS\nD.SQL 注入\nE.IP 地址欺骗\nF.ICMP flood\nG.UDP flood\n【问题 2】(8 分)\n某日。10 层区域用户反映，上网时断时续，网络管理员李工经过现场勘查，发现该用户通过 DHCP\n获取到 192.168.1.0/24 网段的地址，而公司该楼层分配的地址段为 10.10.10.1/24，经判断该网络\n有用户私接路由器，于是李工在楼层的接入交换机上开启交换机(4)功能后，用户上网正常，同事开\n启(5)功能后，可防止公司内部电脑感染病毒，伪造 MAC 地攻击网关。\n空(4)-(5)备选答案：\nA.ARP detection\nB.DHCP\nC.DHCP Relay\nD.DHCP Snooping\n为加强终端接入管理，李工对接入交换机配置限制每个端口只能学习 1 个终端设备的 MAC 地址，具\n体如下：\ninterface GigabitEthernet 0/0/1\nport-security(6)\nport-security-mac-num mac-number(7)\n【问题 3】(4 分)\n随着业务发展，公司需对存储系统升级，当前需要存储的数据主要为数据库、ERP、图片、视频、文\n档等。其中，数据库、ERP 采用机构 SSD 硬盘存储。使用 RAID 5 冗余技术。该用干技术通过(8)\n方式来实现数据冗余保护，每个 RAID 组至少应配备(9)块硬盘。\n【问题 4】(2 分)\n要求存储系统在不中断业务的基础上，快速获得一个 LUN 在某个时刻的完成数据拷贝进行业务分\n析，可以使用(10)功能实现。\n空(10)备选答案：\nA.快照\nB.镜像\nC.远程复制\nD.LUN 拷贝",
+   "figure": "/assets/figs/pm/pm-2022-05-c2.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "试题三(20 分)\n阅读以下说明，回答问题 1 至问题 3，将解答填入答题纸对应的解答栏内。\n【说明】\n图为某公司的总部和分公司网络拓扑，分公司和总部数据中心通过 ISP1 的网络和 ISP2 的网络互连。\n并且连接 5G 出口作为应急链路，分公司和总部数据中心交互的业务有语音、视频、FTP 和 HTTP 四\n种。要求通过配置策略路由实现分公司访问业务分流。配置网络质量分析(NOA)与静态路由联动实现\n链路冗余。其中，语音和视频以 ISPI 为主链路、ISP2 为备份:FTP 和 HTTP 以 ISP2 为主链路，ISP1\n为备份。\n【问题 1】(4 分)\n通过在 R1 上配置策略路由，以实现分公司访问总部的流量可根据业务类型分组到 L1 和 L2 两条链\n路并形成主备关系，首先完成 ACL 相关配置。\n配置 R1 上的 ACL 来定义流：\n首先定义视频业务流 ACL 2000:\n[R1l acl 2000\n[R1-acl-basic-2000] rule 1permit destination(1)00255.255\n[R1-acl-basic-2000] quit\n定义 Web 业务流 ACL 3000:\n[R1] acl 3000\n[R1-acl-adv-3000] rule 1 permit tep destination anydestination-port (2) 0.0.255.255\n[R1-acl-basic-3000] quit\n【问题 2】(8 分)\n完成 R1 策略路由剩余相关配置\n1:创建流分类，匹配相关 ACL 定义的流\n[R1] traffic classifier video\n[R1-classifier-video] if-match acl 2000\n[R1-classifier-video] quit\n[R1] traffic classifier web\n[R1-classifier-web] if-match acl 3000\n[R1-classifier-web] quit\n2:创建流行为并配置重定向\n[R1l traffic behavior b1\n[R1-behavior-b1] redirect ip-nexthop(3)\n[R1-behavior-b1] quit\n[R1] traffic behavior b2\n[R1-behavior-b2] redirect ip-nexthop(4)\n[R1-behavior-b2] quit\n3:创建流策略，并在接口上应用\n[R1] traffic policy p1\n[R1-trafficpolicy-pl] classifier video behavior b1\n[R1-trafficpolicy-pl] classifier wb behavior(5)\n[R1-trafficpolicy-pl] quit\n[R1] interface GigabitEthernet0/0/0\n[R1-GigabitEthernet0/0/0] traffic-policy1(6)\n[R1-GigabitEthernet0/0/0] quit\n【问题 3】(8 分)\n在总部网络，通过配置静态路由与 NQA 联动，实现 R2 对主链路的 ICMP 监控，如果发现主链路断\n开，自动切换到备份链路。\n在 R2 上完成如下配置：\n1:开启 NQA，配置 ICMP 类型的 NQA 测试例，检测 R2 到 ISP1 和 ISP2 网关的链路连通状态\nISP1 链路探测:\n[R2] nqa test-instance admin ispl //配置名为 admin ispl 的 NQA 测试例\n……其他配置省略\nISP2 链路探测:\n[R2] nqa test-instance admin isp2\n[R2-nqa-admin-isp2] test-type icmp\n[R2-nqa-admin-isp2] destination-addressipv4(7) //配置 NQA 测试目的地址\n[R2-nqa-admin-isp2] frequency10 //配置 NQA 两次测试之间间隔 10 秒\n[R2-nqa-admin-isp2] probe-count2 //配置 NQA 测试探针数目为 2\n[R2-nga-admin-isp2] start now\n2:配置静态路由\n[R2]ip route-static 30.0.0.0 255.0.0.0(8) track nqa admin isp1\nR2lip route-static 40.0.0.0 255.0.0.0 40.24.0.4 track naa admin isp2\n[R2]ip route-static 0.0.00 0.0.0.0 40.24.0.4 preference 100 track nga admin isp2\n[R2]ip route-static 0.0.0.0 0.0.0.0(9) preference 110 track nqa admin isp1\n[R2]ip route-static 0.0.0.0 0.0.0.0(10)preference 120",
+   "figure": "/assets/figs/pm/pm-2022-05-c3.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "试题四(15 分)\n阅读以下说明，回答问题 1 至问题 2，将解答填入答题纸对应的解答栏内。\n【说明】\n某公司两个机构之间的通信示意图如下图，为保证通信的可靠性，在正常情况下，R1 通过 GE1/0/1\n接口与 RB 通信，GE1/0/2 和 GE1/0/3 接口作为备份接口，当接口故障或者带宽不足时，快速切换\n到备份接口，由备份接口来承担业务流量或者负载分担。\n【问题 1】(8 分)\n评价系统可靠性通常采用 MTBF(Mean Time Between Failures，平均故障间隔时间)和 MTTR(Mean\nTime to Repair，平均修复时间)这两个技术指标。其中 MTBF 是指系统无故障运行的平均时间，通\n常以(1)为单位。MTBF 越(2)，可靠性也就越高，在实际的网络中，故障难以避免，保证可靠性的技\n术从两个方面实现，故障检测技术和链路冗余，其中常见的关键链路冗余有接口备份、(3)、(4)和双\n机热备份技术。\n【问题 2】(7 分)\n路由器 RA 和 RB 的 GE1/0/1 接口为主接口，GE1/0/2 和 GE1/0/3 接口分别为备份接口，其优先级\n分别为 30 和 20，切换延时均为 10s。\n1.配置各接口 IP 地址及 HostA 和 HostB 之间的静态路由配置 R1 各接口的 IP 地址，RB 的配置\n略。(5)\n[Huawei] (6)RA\n[RA] interface GigabitEthernet 1/0/1\n[RA-GigabitEthernet0/0/1] (7)10.1.1.1 255.255.255.0\n[RA-GigabitEthernet0/0/1] quit\n.....\n#在 RA 上配置去往 Host B 所在网段的静态路由。\n[RA](8)192.168.100.0 24 10.1.1.2\n.....\n2.在 RA 上配置主备接口\n[RA] interface GigabitEthernet 1/0/1\n[RA-GigabitEthernet1/0/1] standby interface GigabitEthernet1/0/2(10)\n2.在 RA 上配置主备接口\n[RA] interface GigabitEthernet 1/0/1\n[RA-GigabitEthernet1/0/1] standby interface GigabitEthernet 1/0/2(10)\n[RA-GigabitEthernet1/0/1] standby interface GigabitEthernet 1/0/3 20\n[RA-GigabitEthernet1/0/1] standby(11) 10 10\n[RA-GigabitEthernet1/0/1] quit\n空(5)-(11)\nA.sysname/sysn\nB. timer delay\nC. standby\nD.30\nE.ip address\nF.system-view/sys\nG.ip route-static",
+   "figure": "/assets/figs/pm/pm-2022-05-c4.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  }
+ ]
+}

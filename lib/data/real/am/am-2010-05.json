@@ -1,0 +1,910 @@
+{
+ "slug": "am-2010-05",
+ "year": 2010,
+ "session": "上",
+ "title": "2010年05月 网络工程师 上午卷（综合知识）真题",
+ "source": "2010年上半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "计算机指令一般包括操作码和地址码两部分，为分析执行一条指令，其 （ ） 。",
+   "options": [
+    "操作码应存入指令寄存器（ir），地址码应存入程序计数器(pc)。",
+    "操作码应存入程序计数器(pc)，地址码应存入指令寄存器（ir）。",
+    "操作码和地址码都应存入指令寄存器。",
+    "操作码和地址码都应存入程序计数器。"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "进度安排的常用图形描述方法有 gantt 图和 pert 图。gantt 图不能清晰地描述 （1） ；pert 图可以给出哪些任务完成后才能开始另一些任务。下图所示的 pert 图中，事件 6 的最晚开始时刻是 （2） 。",
+   "options": [
+    "每个任务从何时开始",
+    "每个任务到何时结束",
+    "每个任务的进展情况",
+    "各任务之间的依赖关系"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "进度安排的常用图形描述方法有 gantt 图和 pert 图。gantt 图不能清晰地描述 （1） ；pert 图可以给出哪些任务完成后才能开始另一些任务。下图所示的 pert 图中，事件 6 的最晚开始时刻是 （2） 。",
+   "options": [
+    "0",
+    "1",
+    "10",
+    "11"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "使用白盒测试方法时，确定测试用例应根据 （ ） 和指定的覆盖标准。",
+   "options": [
+    "程序的内部逻辑",
+    "程序结构的复杂性",
+    "使用说明书",
+    "程序的功能"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "若某整数的 16 位补码为 ffffh（h 表示十六进制），则该数的十进制值为 （ ） 。",
+   "options": [
+    "0",
+    "-1",
+    "216-1",
+    "-216+1"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "若在系统中有若干个互斥资源 r，6 个并发进程，每个进程都需要 2 个资源 r，那么使系统不发生死锁的资源 r 的最少数目为 （ ） 。",
+   "options": [
+    "6",
+    "7",
+    "9",
+    "12"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "软件设计时需要遵循抽象、模块化、信息隐蔽和模块独立原则。在划分软件系统模块时，应尽量做到 （ ） 。",
+   "options": [
+    "高内聚高耦合",
+    "高内聚低耦合",
+    "低内聚高耦合",
+    "低内聚低耦合"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "程序的三种基本控制结构是 （ ） 。",
+   "options": [
+    "过程、子程序和分程序",
+    "顺序、选择和重复",
+    "递归、堆栈和队列",
+    "调用、返回和跳转"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "栈是一种按“后进先出”原则进行插入和删除操作的数据结构，因此， （ ） 必须用栈。",
+   "options": [
+    "函数或过程进行递归调用及返回处理",
+    "将一个元素序列进行逆置",
+    "链表结点的申请和释放",
+    "可执行程序的装入和卸载"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "两个以上的申请人分别就相同内容的计算机程序的发明创造，先后向国务院专利行政部门提出申请， （ ） 可以获得专利申请权。",
+   "options": [
+    "所有申请人均",
+    "先申请人",
+    "先使用人",
+    "先发明人"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "第三层交换根据 （ ） 对数据包进行转发。",
+   "options": [
+    "mac 地址",
+    "ip 地址",
+    "端口号",
+    "应用协议"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "按照 ieee 802.1d 协议，当交换机端口处于 （ ） 状态时，既可以学习 mac 帧中的源地址，又可以把接收到的 mac 帧转发到适当的端口。",
+   "options": [
+    "阻塞（blocking）",
+    "学习（learning）",
+    "转发（forwarding）",
+    "监听（listening）"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "以下关于帧中继网的叙述中，错误的是 （ ） 。",
+   "options": [
+    "帧中继提供面向连接的网络服务",
+    "帧在传输过程中要进行流量控制",
+    "既可以按需提供带宽，也可以适应突发式业务",
+    "帧长可变，可以承载各种局域网的数据帧。"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "在地面上相隔 2000km 的两地之间通过卫星信道传送 4000 比特长的数据包，如果数据速率为 64kb/s，则从开始发送到接收完成需要的时间是 （ ） 。",
+   "options": [
+    "48ms",
+    "640ms",
+    "322.5ms",
+    "332.5ms"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "同步数字系列（sdh）是光纤信道复用标准，其中最常用的 stm-1(oc-3)据速率是 （1） ，stm-4(oc-12)的数据速率是 （2） 。",
+   "options": [
+    "155.520mb/s",
+    "622.080mb/s",
+    "2488.320mb/s",
+    "10gb/s"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "同步数字系列（sdh）是光纤信道复用标准，其中最常用的 stm-1(oc-3)据速率是 （1） ，stm-4(oc-12)的数据速率是 （2） 。",
+   "options": [
+    "155.520mb/s",
+    "622.080mb/s",
+    "2488.320mb/s",
+    "10gb/s"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "采用 crc 进行差错校验，生成多项式为 g(x)=x4+x+1，信息码字为 10111，则计算出的 crc 校验码是 （ ） 。",
+   "options": [
+    "0000",
+    "0100",
+    "0010",
+    "1100"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "数字用户线（dsl）是基于普通电话线的宽带接入技术，可以在铜质双绞线上同时传送数据和话音信号。下列选项中，数据速率最高的 dsl 标准是 （ ） 。",
+   "options": [
+    "adsl",
+    "vdsl",
+    "hdsl",
+    "radsl"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "下列 fttx 组网方案中，光纤覆盖面最广的是 （ ） 。",
+   "options": [
+    "fttn",
+    "fttc",
+    "ftth",
+    "fttz"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "网络地址和端口翻译（napt）用于 （1） ，这样做的好处是 （2） 。",
+   "options": [
+    "把内部的大地址空间映射到外部的小地址空间",
+    "把外部的大地址空间映射到内部的小地址空间",
+    "把内部的所有地址映射到一个外部地址",
+    "把外部的所有地址映射到一个内部地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "网络地址和端口翻译（napt）用于 （1） ，这样做的好处是 （2） 。",
+   "options": [
+    "可以快速访问外部主机",
+    "限制了内部对外部主机的访问",
+    "增强了访问外部资源的能力",
+    "隐藏了内部网络的 ip 配置"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "边界网关协议 bgp 的报文 （1） 传送。一个外部路由器通过发送 （2） 报文与另一个外部路由器建立邻居关系，如果得到应答，才能周期性的交换路由信息。",
+   "options": [
+    "通过 tcp 连接",
+    "封装在 udp 数据包中",
+    "通过局域网",
+    "封装在 icmp 包中"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "边界网关协议 bgp 的报文 （1） 传送。一个外部路由器通过发送 （2） 报文与另一个外部路由器建立邻居关系，如果得到应答，才能周期性的交换路由信息。",
+   "options": [
+    "update",
+    "keepalive",
+    "open",
+    "通告"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "在 ipv6 中，地址类型是由格式前缀来区分的。ipv6 可聚合全球单播地址的格式前缀是 （ ） 。",
+   "options": [
+    "001",
+    "1111 1110 10",
+    "1111 1110 11",
+    "1111 1111"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "在 ipv6的单播地址中有两种特殊地址，其中地址 0:0:0:0:0:0:0:0 表示 （1） ，地址 0:0:0:0:0:0:0:1表示 （2） 。",
+   "options": [
+    "不确定地址，不能分配给任何结点",
+    "回环地址，结点用这种地址向自身发送 ipv6 分组",
+    "不确定地址，可以分配给任何地址",
+    "回环地址，用于测试远程结点的连通性"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "在 ipv6的单播地址中有两种特殊地址，其中地址 0:0:0:0:0:0:0:0 表示 （1） ，地址 0:0:0:0:0:0:0:1表示 （2） 。",
+   "options": [
+    "不确定地址，不能分配给任何结点",
+    "回环地址，结点用这种地址向自身发送 ipv6 分组",
+    "不确定地址，可以分配给任何地址",
+    "回环地址，用于测试远程结点的连通性"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "telnet 采用客户端/服务器工作方式，采用 （ ） 格式实现客户端和服务器的数据传输。",
+   "options": [
+    "ntl",
+    "nvt",
+    "base—64",
+    "rfc 822"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "以下关于 dns 服务器的叙述中，错误的是 （ ） 。",
+   "options": [
+    "用户只能使用本网段内 dns 服务器进行域名解析",
+    "主域名服务器负责维护这个区域的所有域名信息",
+    "辅助域名服务器作为主域名服务器的备份服务器提供域名解析服务",
+    "转发域名服务器负责非本地域名的查询"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "以下域名服务器中，没有域名数据库的 （ ） 。",
+   "options": [
+    "缓存域名服务器",
+    "主域名服务器",
+    "辅助域名服务器",
+    "转发域名服务器"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "通过“internet 信息服务（iis）管理器”管理单元可以配置 ftp 服务器，若将控制端口设置为 2222，则数据端口自动设置为 （ ） 。",
+   "options": [
+    "20",
+    "80",
+    "543",
+    "2221"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在一台 apache 服务器上通过虚拟主机可以实现多个 web 站点。虚拟主机可以是基于 （1） 的虚拟主机，也可以是基于名字的虚拟主机。若某公司创建名字为 www.business.com 的虚拟主机，则需要在 （2） 服务器中添加地址记录。在 linux 中该地址记录的配置信息如下，请补充完整。namevirtualhost 192.168.0.1",
+   "options": [
+    "ip",
+    "tcp",
+    "udp",
+    "http"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "在一台 apache 服务器上通过虚拟主机可以实现多个 web 站点。虚拟主机可以是基于 （1） 的虚拟主机，也可以是基于名字的虚拟主机。若某公司创建名字为 www.business.com 的虚拟主机，则需要在 （2） 服务器中添加地址记录。在 linux 中该地址记录的配置信息如下，请补充完整。namevirtualhost 192.168.0.1",
+   "options": [
+    "snmp",
+    "dns",
+    "smtp",
+    "ftp"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "在一台 apache 服务器上通过虚拟主机可以实现多个 web 站点。虚拟主机可以是基于 （1） 的虚拟主机，也可以是基于名字的虚拟主机。若某公司创建名字为 www.business.com 的虚拟主机，则需要在 （2） 服务器中添加地址记录。在 linux 中该地址记录的配置信息如下，请补充完整。namevirtualhost 192.168.0.1",
+   "options": [
+    "webname",
+    "hostname",
+    "servername",
+    "www"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "atm 高层定义了 4 类业务，压缩视频信号的传送属于 （ ） 类业务。",
+   "options": [
+    "cbr",
+    "vbr",
+    "ubr",
+    "abr"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "某 linux dhcp 服务器 dhcpd.conf 的配置文件如下：ddns-update-style none;subnet 192.168.0.0 netmask 255.255.255.0 {range 192.168.0.200 192.168.0.254;ignore client-updates;default-lease-time 3600;max-lease-time 7200;option routers 192.168.0.1;option domain-name “test.org”;option domain-name-servers 192.168.0.2;}host test1 {hardware ethernet 00:e0:4c:70:33:65; fixed-address 192.168.0.8;}客户端 ip 地址的默认租用期为 （ ） 小时。",
+   "options": [
+    "1",
+    "2",
+    "60",
+    "120"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "dhcp 客户端不能从 dhcp 服务器获得 （ ） 。",
+   "options": [
+    "dhcp 服务器的 ip 地址",
+    "web 服务器的 ip 地址",
+    "dns 服务器的 ip 地址",
+    "默认网关的 ip 地址"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "配置 pop3 服务器时，邮件服务器的属性对话框如下图所示，其中默认情况下“服务器端口”文本框应输入 （ ） 。",
+   "options": [
+    "21",
+    "25",
+    "80",
+    "110"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "在 windows 的 dos 窗口中键入命令c:>\\nslookup> set type=ns> 202.30.192.2这个命令序列的作用是 （ ） 。",
+   "options": [
+    "查询 202.30.192.2 的邮件服务器信息",
+    "查询 202.30.192.2 到域名的映射",
+    "查询 202.30.192.2 的区域授权服务器",
+    "查询 202.30.192.2 中各种可用的信息资源记录"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "https 采用 （ ） 协议实现安全网站访问。",
+   "options": [
+    "ssl",
+    "ipsec",
+    "pgp",
+    "set"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "杀毒软件报告发现病毒 macro.melissa，由该病毒名称可以推断出病毒类型是 （1） ，这类病毒主要感染目标是 （2） 。",
+   "options": [
+    "文件型",
+    "引导型",
+    "目录型",
+    "宏病毒"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "杀毒软件报告发现病毒 macro.melissa，由该病毒名称可以推断出病毒类型是 （1） ，这类病毒主要感染目标是 （2） 。",
+   "options": [
+    "exe 或 com 可执行文件",
+    "word 或 excel 文件",
+    "dll 系统文件",
+    "磁盘引导区"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "以下acl语句中，含义为“允许172.168.0.0/24 网段所有pc访问10.1.0.10中的ftp服务”的是 （ ） 。",
+   "options": [
+    "access-list 101 deny tcp 172.168.0.0 0.0.0.255 host 10.1.0.10 eq ftp",
+    "access-list 101 permit tcp 172.168.0.0 0.0.0.255 host 10.1.0.10 eq ftp",
+    "access-list 101 deny tcp host 10.1.0.10 172.168.0.0 0.0.0.255 eq ftp",
+    "access-list 101 permit tcp host 10.1.0.10 172.168.0.0 0.0.0.255 eq ftp"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "以下关于加密算法的叙述中，正确的是 （ ） 。",
+   "options": [
+    "des 算法采用 128 位的密钥进行加密",
+    "des 算法采用两个不同的密钥进行加密",
+    "三重 des 算法采用 3 个不同的密钥进行加密",
+    "三重 des 算法采用 2 个不同的密钥进行加密"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "iis 服务支持的身份验证方法中，需要利用明文在网络上传递用户名和密码的是 （ ） 。",
+   "options": [
+    ".net passport 身份验证",
+    "集成 windows 身份验证",
+    "基本身份验证",
+    "摘要式身份验证"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "某局域网采用 snmp 进行网络管理，所有被管设备在 15 分钟内轮询一次，网络没有明显拥塞，单个轮询时间为 0.4s，则该管理站最多可支持 （ ） 个设备。",
+   "options": [
+    "18000",
+    "3600",
+    "2250",
+    "90000"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "下图是被管理对象的树结构，其中 private 子树是为私有企业管理信息准备的，目前这个子树只有一个子结点 enterprises(1)。某私有企业向 internet 编码机构申请到一个代码 920，该企业为它生产的路由器赋予的代码为 3，则该路由器的对象标识符是 （ ） 。",
+   "options": [
+    "1.3.6.1.4.920.3",
+    "3.920.4.1.6.3.1",
+    "1.3.6.1.4.1.920.3",
+    "3.920.1.4.1.6.3.1"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "使用 windows 提供的网络管理命令 （1） 可以查看本机的路由表， （2） 可以修改本机的路由表。",
+   "options": [
+    "tracert",
+    "arp",
+    "ipconfig",
+    "netstat"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "使用 windows 提供的网络管理命令 （1） 可以查看本机的路由表， （2） 可以修改本机的路由表。",
+   "options": [
+    "ping",
+    "route",
+    "netsh",
+    "netstat"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "某局域网访问 internet 速度很慢，经检测发现局域网内有大量的广播包，采用 （ ） 方法可能有效的解决该网络问题。",
+   "options": [
+    "在局域网内查杀 arp 病毒和蠕虫病毒",
+    "检查局域网内交换机端口和主机网卡是否有故障",
+    "检查局域网内是否有环路出现",
+    "提高出口带宽速度"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "下列 ip 地址中，属于私网地址的是 （ ） 。",
+   "options": [
+    "100.1.32.7",
+    "192.178.32.2",
+    "172.17.32.15",
+    "172.35.32.244"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "网络 200.105.140.0/20 中可分配的主机地址数是 （ ） 。",
+   "options": [
+    "1022",
+    "2046",
+    "4094",
+    "8192"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "下列地址中，属于 154.100.80.128/26 的可用主机地址是 （ ） 。",
+   "options": [
+    "154.100.80.128",
+    "154.100.80.190",
+    "154.100.80.192",
+    "154.100.80.254"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "无类别域间路由（cidr）技术有效的解决了路由缩放问题。使用 cidr 技术把 4 个网络c1：192.24.0.0/21 c2：192.24.16.0/20 c3：192.24.8.0/22 c4：192.24.34.0/23汇聚成一条路由信息，得到的网络地址是 （ ） 。",
+   "options": [
+    "192.24.0.0/13",
+    "192.24.0.0/24",
+    "192.24.0.0/18",
+    "192.24.8.0/20"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "112.24.25 应该属于 （1） 子网，主机地址 202.112.24.100 应该属于 （2） 子网。",
+   "options": [
+    "c0",
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "112.24.25 应该属于 （1） 子网，主机地址 202.112.24.100 应该属于 （2） 子网。",
+   "options": [
+    "c0",
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "交换机命令 show interfaces type0/port_# switchport|trunk 用于显示中继连接的配置情况，下面是显示例子：2950#show interface fastethernet0/1 switchport name: fa0/1 switchport: enabled administrative mode: trunk operational mode: trunk administrative trunking encapsulation: dot1q operational trunking encapsulation: dot1q egotiation of trunking: disabled access mode vlan: 0((inactive))trunking native mode vlan: 1(default)trunking vlans enabled: all trunking vlans active: 1,2 pruning vlans enabled: 2-1001 priority for untagged frames: 0 override vlan tag priority: false voice vlan: none在这个例子中，端口 fa0/1 的链路模式被设置为 （1） 状态，默认的 vlan 是 （2） 。",
+   "options": [
+    "desirable",
+    "no-negoriate",
+    "autonegotiate",
+    "trunk"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "交换机命令 show interfaces type0/port_# switchport|trunk 用于显示中继连接的配置情况，下面是显示例子：2950#show interface fastethernet0/1 switchport name: fa0/1 switchport: enabled administrative mode: trunk operational mode: trunk administrative trunking encapsulation: dot1q operational trunking encapsulation: dot1q egotiation of trunking: disabled access mode vlan: 0((inactive))trunking native mode vlan: 1(default)trunking vlans enabled: all trunking vlans active: 1,2 pruning vlans enabled: 2-1001 priority for untagged frames: 0 override vlan tag priority: false voice vlan: none在这个例子中，端口 fa0/1 的链路模式被设置为 （1） 状态，默认的 vlan 是 （2） 。",
+   "options": [
+    "vlan0",
+    "vlan1",
+    "vlan2",
+    "vlan3"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "按照 cisco 公司的 vlan 中继协议（vtp），当交换机处于 （ ） 模式时可以改变 vlan 配置，并把配置信息分发到管理域中的所有交换机。",
+   "options": [
+    "客户机（client）",
+    "传输（transmission）",
+    "服务器（server）",
+    "透明（transportate）"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "交换机命令 switch（config）#vtp pruning 的作用是 （ ） 。",
+   "options": [
+    "制定交换机的工作模式",
+    "启用 vtp 静态修剪",
+    "制定 vtp 域名",
+    "启动 vtp 动态修剪"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "ieee802.3 规定的最小帧长为 64 字节，这个帧长是指 （ ） 。",
+   "options": [
+    "从前导字段到校验和的字段",
+    "从目标地址到校验和的长度",
+    "从帧起始符到校验和的长度",
+    "数据字段的长度"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "千兆以太网标准 802.3z 定义了一种帧突发方式（frame bursting），这种方式是指 （ ） 。",
+   "options": [
+    "一个站可以突然发送一个帧",
+    "一个站可以不经过竞争就启动发送过程",
+    "一个站可以连续发送多个帧",
+    "一个站可以随机地发送紧急数据"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "ieee 802.11 标准定义的 peer to peer 网络是 （ ） 。",
+   "options": [
+    "一种需要 ap 支持的无线网络",
+    "一种不需要有线网络和接入点支持的点对点网络",
+    "一种采用特殊协议的有线网络",
+    "一种高速骨干数据网络"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "ieee802.11g 标准支持最高数据速率可达 （ ） mb/s。",
+   "options": [
+    "5",
+    "11",
+    "54",
+    "100"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "下图表示一个局域网的互联拓扑，方框中的数字是网桥 id ，用字母来区分不同的网段。按照 ieee 802.1d协议，id 为 （1） 的网桥被选为根网桥，如果所有网段的传输费用为 1，则 id 为 92 的网桥连接网段 （2） 的端口为根端口。",
+   "options": [
+    "3",
+    "7",
+    "92",
+    "12"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "下图表示一个局域网的互联拓扑，方框中的数字是网桥 id ，用字母来区分不同的网段。按照 ieee 802.1d协议，id 为 （1） 的网桥被选为根网桥，如果所有网段的传输费用为 1，则 id 为 92 的网桥连接网段 （2） 的端口为根端口。",
+   "options": [
+    "a",
+    "b",
+    "d",
+    "e"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "建筑物综合布线系统的干线子系统 （1） ，水平子系统 （2） 。",
+   "options": [
+    "各个楼层接线间配线架到工作区信息插座之间所安装的线缆",
+    "由终端到信息插座之间的连线系统",
+    "各楼层设备之间的互联系统",
+    "连接各个建筑物的通信系统"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "建筑物综合布线系统的干线子系统 （1） ，水平子系统 （2） 。",
+   "options": [
+    "各个楼层接线间配线架到工作区信息插座之间所安装的线缆",
+    "由终端到信息插座之间的连线系统",
+    "各楼层设备之间的互联系统",
+    "连接各个建筑物的通信系统"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "假设生产管理网络系统采用 b/s 工作方式，经常上网用户数为 150 个，每用户每分钟产生 8 个事务处理任务，平均事务量大小为 0.05mb，则这个系统需要的信息传输速率为 （ ） 。",
+   "options": [
+    "4mb/s",
+    "6mb/s",
+    "8mb/s",
+    "12mb/s"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "网络设计过程包括逻辑网络设计和物理网络设计两个阶段，每个阶段都要产生相应的文档。以下选项中， （1） 属于逻辑网络设计文档， （2） 属于物理网络设计文档。",
+   "options": [
+    "网络 ip 地址分配方案",
+    "设备列表清单",
+    "几种访谈的信息资料",
+    "网络内部通信的流量分析"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "网络设计过程包括逻辑网络设计和物理网络设计两个阶段，每个阶段都要产生相应的文档。以下选项中， （1） 属于逻辑网络设计文档， （2） 属于物理网络设计文档。",
+   "options": [
+    "网络 ip 地址分配方案",
+    "设备列表清单",
+    "几种访谈的信息资料",
+    "网络内部通信的流量分析"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "although a given waveform may contain frequencies over a very broad range, as a practical matter any transmission system will be able to accommodate only a limited band of （1） . this, in turn,limits the data rate that can be carried on the transmission （2） . a square wave has an infinite number of frequency components and hence an infinite （3） .however, the peak amplitude of the kth frequency component, kf, is only 1/k, so most of the （4） in this waveform is in the first few frequency components. in general, any digital waveform will have （5） bandwidth. if we attempt to transmit this waveform as a signal over any medium, the transmission system will limit the bandwidth that can be transmitted.",
+   "options": [
+    "frequencies",
+    "connections",
+    "diagrams",
+    "resources"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "although a given waveform may contain frequencies over a very broad range, as a practical matter any transmission system will be able to accommodate only a limited band of （1） . this, in turn,limits the data rate that can be carried on the transmission （2） . a square wave has an infinite number of frequency components and hence an infinite （3） .however, the peak amplitude of the kth frequency component, kf, is only 1/k, so most of the （4） in this waveform is in the first few frequency components. in general, any digital waveform will have （5） bandwidth. if we attempt to transmit this waveform as a signal over any medium, the transmission system will limit the bandwidth that can be transmitted.",
+   "options": [
+    "procedures",
+    "function",
+    "route",
+    "medium"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "although a given waveform may contain frequencies over a very broad range, as a practical matter any transmission system will be able to accommodate only a limited band of （1） . this, in turn,limits the data rate that can be carried on the transmission （2） . a square wave has an infinite number of frequency components and hence an infinite （3） .however, the peak amplitude of the kth frequency component, kf, is only 1/k, so most of the （4） in this waveform is in the first few frequency components. in general, any digital waveform will have （5） bandwidth. if we attempt to transmit this waveform as a signal over any medium, the transmission system will limit the bandwidth that can be transmitted.",
+   "options": [
+    "source",
+    "bandwidth",
+    "energy",
+    "cost"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "although a given waveform may contain frequencies over a very broad range, as a practical matter any transmission system will be able to accommodate only a limited band of （1） . this, in turn,limits the data rate that can be carried on the transmission （2） . a square wave has an infinite number of frequency components and hence an infinite （3） .however, the peak amplitude of the kth frequency component, kf, is only 1/k, so most of the （4） in this waveform is in the first few frequency components. in general, any digital waveform will have （5） bandwidth. if we attempt to transmit this waveform as a signal over any medium, the transmission system will limit the bandwidth that can be transmitted.",
+   "options": [
+    "frequency",
+    "energy",
+    "amplitude",
+    "phase"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "although a given waveform may contain frequencies over a very broad range, as a practical matter any transmission system will be able to accommodate only a limited band of （1） . this, in turn,limits the data rate that can be carried on the transmission （2） . a square wave has an infinite number of frequency components and hence an infinite （3） .however, the peak amplitude of the kth frequency component, kf, is only 1/k, so most of the （4） in this waveform is in the first few frequency components. in general, any digital waveform will have （5） bandwidth. if we attempt to transmit this waveform as a signal over any medium, the transmission system will limit the bandwidth that can be transmitted.",
+   "options": [
+    "small",
+    "limited",
+    "infinite",
+    "finite"
+   ],
+   "answer": "C",
+   "why": ""
+  }
+ ]
+}

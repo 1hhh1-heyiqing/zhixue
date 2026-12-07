@@ -1,0 +1,910 @@
+{
+ "slug": "am-2017-11",
+ "year": 2017,
+ "session": "下",
+ "title": "2017年11月 网络工程师 上午卷（综合知识）真题",
+ "source": "2017年下半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "在程序的执行过程中， Cache 与主存的地址映射是由（）完成的。",
+   "options": [
+    "操作系统",
+    "程序员调度",
+    "硬件自动",
+    "用户软件"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "某四级指令流水线分别完成取指、取数、运算、保存结果四步操作。若完成上述操作的时间依次为 8ns、9ns、4ns、8ns，则该流水线的操作周期应至少为（）ns。",
+   "options": [
+    "4",
+    "8",
+    "9",
+    "33"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "内存按字节编址。若用存储容量为 32Kx8bit 的存储器芯片构成地址从 A0000H 到 DFFFFH 的内存，则至少需要（）片芯片。",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "32"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "计算机系统的主存主要是由（）构成的。",
+   "options": [
+    "DRAM",
+    "SRAM",
+    "Cache",
+    "EEPROM"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "计算机运行过程中，CPU 需要与外设进行数据交换。采用（）控制技术时，CPU 与外设可并行工作。",
+   "options": [
+    "程序查询方式和中断方式",
+    "中断方式和 DMA 方式",
+    "程序查询方式和 DMA 方式",
+    "程序查询方式、中断方式和 DMA 方式"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "李某购买了一张有注册商标的应用软件光盘，则李某享有（）。",
+   "options": [
+    "注册商标专用权",
+    "该光盘的所有权",
+    "该软件的著作权",
+    "该软件的所有权"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "某软件项目的活动图如下图所示，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，边上的数字表示活动的持续时间（天）。完成该项目的最少时间为（7）。由于某种原因，现在需要同一个开发人员完成 BC 和 BD，到完成该项目如最少时闻为（8）天。",
+   "options": [
+    "11",
+    "18",
+    "20",
+    "21"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "某软件项目的活动图如下图所示，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，边上的数字表示活动的持续时间（天）。完成该项目的最少时间为（7）。由于某种原因，现在需要同一个开发人员完成 BC 和 BD，到完成该项目如最少时闻为（8）天。",
+   "options": [
+    "11",
+    "18",
+    "20",
+    "21"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "以下关于程序设计语言的叙述中，错误的是（）。",
+   "options": [
+    "脚本语言中不使用变量和函数",
+    "标记语言常用于描述格式化和链接",
+    "脚本语言采用解释方式实现",
+    "编译型语言的执行效率更高"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "在基于 Web 的电子商务应用中，访问存储于数据库中的业务对象的常用方式之一是（）。",
+   "options": [
+    "JDBC",
+    "XML",
+    "CGI",
+    "COM"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "下图所示的调制方式是（11），若数据速率为 1kb/s ，则载波速率为（12）Hz。",
+   "options": [
+    "DPSK",
+    "BPSK",
+    "QPSK",
+    "MPSK"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "下图所示的调制方式是（11），若数据速率为 1kb/s ，则载波速率为（12）Hz。",
+   "options": [
+    "1000",
+    "2000",
+    "4000",
+    "8000"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "E1 载波的子信道速率为（）kb/s。",
+   "options": [
+    "8",
+    "16",
+    "32",
+    "64"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "100BASE-T4 采用的编码技术为（14），利用（15）传输介质进行数据传输。",
+   "options": [
+    "4B5B",
+    "8B6T",
+    "8B10B",
+    "MLT-3"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "100BASE-T4 采用的编码技术为（14），利用（15）传输介质进行数据传输。",
+   "options": [
+    "光纤",
+    "UTP-5",
+    "UTP-3",
+    "同轴电缆"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "在异步通信中，每个字符包含 1 位起始位、8 位数据位、1 位奇偶位和 2 位终止位，若有效数据速率为 800b/s ，采用 QPSK 调制，则码元速率为（）波特。",
+   "options": [
+    "600",
+    "800",
+    "1200",
+    "1600"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "5 个 64kb/s 的信道按统计时分多路复用在一条主线路上传输，主线路的开销为 4% ，假定每个子信道利用率为90% ，那么这些信道在主线路上占用的带宽为（）kb/s。",
+   "options": [
+    "128",
+    "248",
+    "300",
+    "320"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "下列分组交换网络中，采用的交换技术与其他 3 个不同的是（）网。",
+   "options": [
+    "IP",
+    "X.25",
+    "帧中继",
+    "ATM"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "以下关于 OSPF 路由协议的描述中，错误的是（）。",
+   "options": [
+    "采用 dijkstra 算法计算到达各个目标的最短通路",
+    "计算并得出整个网络的拓扑视图",
+    "向整个网络中每一个路由器发送链路代价信息",
+    "定期向邻居发送 Keepalive 报文表明存在"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "相比于 TCP，UDP 的优势为（）。",
+   "options": [
+    "可靠传输",
+    "开销较小",
+    "拥塞控制",
+    "流量控制"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "以太网可以传送最大的 TCP 段为（）字节。",
+   "options": [
+    "1480",
+    "1500",
+    "1518",
+    "2000"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "IP 数据报经过 MTU 较小的网络时需要分片。假设一个大小为 1500 的报文分为 2 个较小报文，其中 一个报文大小为 800 字节，则另一个报文的大小至少为（）字节。",
+   "options": [
+    "700",
+    "720",
+    "740",
+    "800"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "IPv4 首部中填充字段的作用是（）。",
+   "options": [
+    "维持最小帧长",
+    "保持 IP 报文的长度为字节的倍数",
+    "确保首部为 32 比特的倍数",
+    "受 MTU 的限制"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "主机甲向主机乙发送了一个 TCP 连接建立请求，主机乙给主机甲的响应报文中，标志字段正确的是（）。",
+   "options": [
+    "SYN=1，ACK=1，FIN=0",
+    "SYN=1，ACK=1，FIN=1",
+    "SYN=0，ACK=1，FIN=0",
+    "SYN=1，ACK=0，FIN=0"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "浏览器向 Web 服务器发送了一个报文，其 TCP 段不可能出现的端口组合是（）。",
+   "options": [
+    "源端口号为 2345，目的端口号为 80",
+    "源端口号为 80，目的端口号为 2345",
+    "源端口号为 3146，目的端口号为 8080",
+    "源端口号为 6553，目的端口号为 5534"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "以下关于 VLAN 标记的说法中，错误的是（）。",
+   "options": [
+    "交换机根据目标地址和 VLAN 标记进行转发决策",
+    "进入目的网段时，交换机删除 VLAN 标记，恢复原来的帧结构",
+    "添加和删除 VLAN 标记的过程处理速度较慢，会引入太大的延迟",
+    "VLAN 标记对用户是透明的"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "RSVP 协议通过（）来预留资源。",
+   "options": [
+    "发送方请求路由器",
+    "接收方请求路由器",
+    "发送方请求接收方",
+    "接收方请求发送方"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "在 BGP4 协议中，当接收到对方 open 报文后，路由器采用（）报文响应，从而建立两个路由器之间的邻居关系。",
+   "options": [
+    "hello",
+    "update",
+    "keepalive",
+    "notification"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "某网络拓扑如下图所示。要得到如下所示的输出信息，应在设备（29）上执行（30）命令。",
+   "options": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "某网络拓扑如下图所示。要得到如下所示的输出信息，应在设备（29）上执行（30）命令。",
+   "options": [
+    "display arp",
+    "display rip 1 route",
+    "display ip routing-table",
+    "display mac"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在 Linux 中，要复制整个目录，应使用（）命令。",
+   "options": [
+    "cat-a",
+    "mv-a",
+    "cp-a",
+    "rm-a"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "在 Linux 中，（）是默认安装 DHCP 服务器的配置文件。",
+   "options": [
+    "/etc/dhcpd.conf",
+    "/etc/dhcp.conf",
+    "/var/dhcpd.conf",
+    "/var/dhcp.conf"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "（）是 Linux 中 Samba 的功能。",
+   "options": [
+    "提供文件和打印机共事服务",
+    "提供 FTP 服务",
+    "提供用户的认证服务",
+    "提供 IP 地址分配服务"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "进行域名解析的过程中，若主域名服务器故障，由转发域名服务器传回解析结果，下列说法中正确的是（）。",
+   "options": [
+    "辅助域名服务器配置了递归算法",
+    "辅助域名服务器配置了迭代算法",
+    "转发域名服务器配置了递归算法",
+    "转发域名服务器配置了迭代算法"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "在 DNS 资源记录中，（）记录类型的功能是实现域名与其别名的关联。",
+   "options": [
+    "MX",
+    "NS",
+    "CNAME",
+    "PTR"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "在 Windows 环境下，租约期满后，DHCP 客户端可以向 DHCP 服务器发送一个（）报文来请求重新租用 IP 地址。",
+   "options": [
+    "Dhcpdiscover",
+    "Dhcprequest",
+    "Dhcprenew",
+    "Dhcpack"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "在运行 Windows Server 2008 R2 的 DNS 服务器上要实现 IP 地址到主机名的映射，应建立（）记录。",
+   "options": [
+    "指针(PTR)",
+    "主机信息 (HINFO)",
+    "服务位置（SRV)",
+    "规范名称 (CNAME)"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "下面的应用中，（）基于 UDP 协议。",
+   "options": [
+    "HTTP",
+    "telnet",
+    "RIP",
+    "FTP"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "在一台服务器上只开放了 25 和 110 两个端口，这台服务器可以提供（）服务。",
+   "options": [
+    "E-Mail",
+    "WEB",
+    "DNS",
+    "FTP"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "与 HTTP 相比, HTTPS 协议将传输的内容进行加密，更加安全。HTTPS 基于（40）安全协议，其默认端口是（41）。",
+   "options": [
+    "RSA",
+    "DES",
+    "SSL",
+    "SSH"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "与 HTTP 相比, HTTPS 协议将传输的内容进行加密，更加安全。HTTPS 基于（40）安全协议，其默认端口是（41）。",
+   "options": [
+    "1023",
+    "443",
+    "80",
+    "8080"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "下列攻击行为中属于典型被动攻击的是（）。",
+   "options": [
+    "拒绝服务攻击",
+    "会话拦截",
+    "系统干涉",
+    "修改数据命令"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "168.3.1 NetBIOS over Tcpip . . . . . . . . . . : Enabled",
+   "options": [
+    "IP 地址 192.168.3.12 是该 PC 机未续约过得 ip 地址",
+    "该 PC 的 IP 地址租期为 12 个小时",
+    "该 PC 与 DHCP 服务器位于同一个网段",
+    "进行 DNS 查询时首先查询服务器 8.8.8.8"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "无线局域网通常采用的加密方式是 WPA2，其安全加密算法是（）。",
+   "options": [
+    "AES 和 TKIP",
+    "DES 和 TKIP",
+    "AES 和 RSA",
+    "DES 和 RSA"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "以下关于入侵检测系统的描述中，正确的是（）。",
+   "options": [
+    "实现内外网隔离与访问控制",
+    "对进出网络的信息进行实时的监测与比对，及时发现攻击行为",
+    "隐藏内部网络拓扑",
+    "预防、检测和消除网络病毒"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "在 SNMP 协议中，代理收到管理站的一个 GET 请求后，若不能提供该实例的值，则（）。",
+   "options": [
+    "返回下个实例的值",
+    "返回空值",
+    "不予响应",
+    "显示错误"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "SNMP 是一种异步请求/响应协议，采用（）协议进行封装。",
+   "options": [
+    "IP",
+    "ICMP",
+    "TCP",
+    "UDP"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "某单位网络拓扑如下图所示：路由器 AR2 路由表内容如下所示.从路由信息中可以看出， DHCPServer 所在网段是（48）；pc1 所在网段是（49）；路由器 AR2 接口 GE0/0/0 地址为（50）。",
+   "options": [
+    "192.168.0.0/24",
+    "192.168.1.0/24",
+    "201.1.1.0/30",
+    "127.0.0.0/24"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "某单位网络拓扑如下图所示：路由器 AR2 路由表内容如下所示.从路由信息中可以看出， DHCPServer 所在网段是（48）；pc1 所在网段是（49）；路由器 AR2 接口 GE0/0/0 地址为（50）。",
+   "options": [
+    "192.168 .0.0/24",
+    "192.168.1.0/24",
+    "201.1.1.0/30",
+    "127.0.0.0/24"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "某单位网络拓扑如下图所示：路由器 AR2 路由表内容如下所示.从路由信息中可以看出， DHCPServer 所在网段是（48）；pc1 所在网段是（49）；路由器 AR2 接口 GE0/0/0 地址为（50）。",
+   "options": [
+    "192.168.0.1",
+    "192.168.l.254",
+    "201.1.1.1",
+    "201.1.1.2"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "IPv4 的 D 类地址是组播地址， 224.0.0.1 表示（）构成的组播组。",
+   "options": [
+    "DHCP 服务器",
+    "RIPv2 路由器",
+    "本地子网中的所有主机",
+    "OSPF 路由器"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "在设置家用无线路由器时，下面（）可以作为 DHCP 服务器地址池。",
+   "options": [
+    "169.254.30.1-169.254.30.254",
+    "224.15.2.1-224.15.2.100",
+    "192.168.1.1-192.168. 1.10",
+    "255.15.248.128-255.15.248.255"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "使用 CIDR 技术把 4 个 C 类网络 202.15.145.0/24 、202.15.147.0/24 、202.15.149.0/24 和 202.15.150.0/24汇聚成一个超网，得到的地址是（）。",
+   "options": [
+    "202.15.128.0/20",
+    "202.15.144.0/21",
+    "202.15.145.0/23",
+    "202.15.152.0/22"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "下面的地址中，可以分配给某台主机接口的地址是（）。",
+   "options": [
+    "224.0.0.23",
+    "220.168.124.127/30",
+    "61.10.19 1.255/18",
+    "192.114.207.78/27"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "以下 IP 地址中，属于网络 201.110.12.224/28 的主机 IP 是（）。",
+   "options": [
+    "201.110.12.224",
+    "201.110.12.238",
+    "201.110.12.239",
+    "20 1.110.12.240"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "以下关于直通交换的叙述中，正确的是（）。",
+   "options": [
+    "比存储转发交换速率要慢",
+    "存在坏帧传播的风险",
+    "接收到帧后简单存储，进行 CRC 校验后快速转发",
+    "采用软件方式查找站点转发"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "采用 CSMA/CD协议的基带总线，段长为 1000M，数据速率为 10Mb/s ，信号传播速度为 200m/us，则该网络上的最小帧长应为（）比特。",
+   "options": [
+    "50",
+    "100",
+    "150",
+    "200"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "以下关于在 IPv6 中任意播地址的叙述中，错误的是（）。",
+   "options": [
+    "只能指定给 IPv6 路由器",
+    "可以用作目标地址",
+    "可以用作源地址",
+    "代表一组接口的标识符"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "在 windows 中，以下命令运行结果中不出现网关 IP 地址的是（）。",
+   "options": [
+    "arP",
+    "ipconfig",
+    "netstat",
+    "tracert"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "当站点收到\"在数据包组装期间生存时间为 0\"的 ICMP 报文，说明（）。",
+   "options": [
+    "回声请求没得到响应",
+    "IP 数据报目的网络不可达",
+    "因为拥塞丢弃报文",
+    "因 IP 数据报部分分片丢失，无法组装"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "在 Windows 用户管理中，使用组策略 A-G-DL-P，其中 A 表示（ ）。",
+   "options": [
+    "用户账号",
+    "资源访问权限",
+    "域本地组",
+    "通用组"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "以下关于 VLAN 的叙述中，错误的是（）。",
+   "options": [
+    "VLAN 把交换机划分成多个逻辑上独立的区域",
+    "VLAN 可以跨越交换机",
+    "VLAN 只能按交换机端口进行划分",
+    "VLAN 隔离了广播，可以缩小广播风暴的范围"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "假如有 3 块容量是 300G 的硬盘做 RAID5 阵列，则这个 RAID5 的容量是（）。",
+   "options": [
+    "300G",
+    "4500",
+    "600G",
+    "900G"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "以下关于层次化网络设计的叙述中，错误的是（）。",
+   "options": [
+    "核心层实现数据分组从一个区域到另一个区域的高速转发",
+    "接入层应提供丰富接口和多条路径来缓解通信瓶颈",
+    "汇聚层提供接入层之间的互访",
+    "汇聚层通常进行资源的访问控制"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "（）不属于入侵检测技术。",
+   "options": [
+    "专家系统",
+    "模型检测",
+    "简单匹配",
+    "漏洞扫描"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "关于华为交换机设置密码，正确的说法是（）。①华为交换机的缺省用户名是 admin，无密码②通过 B∞tOM 可以重置 Cònsole 口密码③ telnet 登录密码丢失，通过 Console 口登录交换机后重新进行配置④通过 COnsole 口登录交换机重置 B∞tROM 密码。",
+   "options": [
+    "①②③④",
+    "②③④",
+    "②③",
+    "①③④"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "观察交换机状态指示灯是初步判断交换机故障的检测方法，以下关于交换机状态指示灯的描述中，错误的是（）。",
+   "options": [
+    "交换机指示灯显示红色表明设备故障或者告警，需要关注和立即采取行动",
+    "STCK 指示灯绿色表示接口在提供远程供电",
+    "SYS 指示灯亮红色表明交换机可能存在风扇或温度告警",
+    "交换机业务接口对应单一指示灯，常亮表示连接，快闪表示数据传送"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "下面消除交换机上 MAC 地址漂移告警的方法中，描述正确的是（）。①人工把发生漂移的接口 shutdown②在接口上配置 error-down.自动 down 掉漂移的端口③在接口上配置 quit-vlan.使发生漂移的接口指定 VLAN 域内退出④在接口上配置 stp tc-protection 解决 MAC 地址漂移。",
+   "options": [
+    "①②③④",
+    "②③④",
+    "②③",
+    "①②③"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "两台交换机的光口对接，其中一台设备的光 UP，另一台设备的光口 DOWN 定位此类故障的思路包括（）。①光纤是否交叉对接②两端使用的光模块被长和速率是否→样③两端 COMB0 口是否都设置为光口④两个光口是否未同时配置自协商或者强制协商。",
+   "options": [
+    "①②③④",
+    "②③④",
+    "②③",
+    "①③④"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "某 STP 网络从链路故障中恢复时，端口收敛时间超过 30 秒，处理该故障的思路不包括：（）。",
+   "options": [
+    "确认对端端口开启 STP",
+    "确认端口是工作在 STP 模式",
+    "确认端口的链路类型是点对点",
+    "确认端口模式为中继模式"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "routing in circuit-switching networks has traditionally involved a static routing strategy with the use of（71）paths to respond to increased load . modern routing strategies provide more adaptive and flexible approaches . the routing function of a packet-switching network attempts to find the least-cost route through the network , with cost based on the number of （72）,expected delay , or other metrics in virtually all packet-switching networks , some sort f adaptive routing technique is used . adaptive routing algorithms typically rely on the（73）information about traffic conditions among nodes . in most cases , adaptive strategies depend n status information that is（74）at one place but used at another .there is a tradeoff here tween the quality of the information and the amount of（75）. the exchanged information itself a load on the constituent networks , causing a performance degradation.",
+   "options": [
+    "only",
+    "single",
+    "alternate",
+    "series"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "routing in circuit-switching networks has traditionally involved a static routing strategy with the use of（71）paths to respond to increased load . modern routing strategies provide more adaptive and flexible approaches . the routing function of a packet-switching network attempts to find the least-cost route through the network , with cost based on the number of （72）,expected delay , or other metrics in virtually all packet-switching networks , some sort f adaptive routing technique is used . adaptive routing algorithms typically rely on the（73）information about traffic conditions among nodes . in most cases , adaptive strategies depend n status information that is（74）at one place but used at another .there is a tradeoff here tween the quality of the information and the amount of（75）. the exchanged information itself a load on the constituent networks , causing a performance degradation.",
+   "options": [
+    "hops",
+    "sites",
+    "members",
+    "points"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "routing in circuit-switching networks has traditionally involved a static routing strategy with the use of（71）paths to respond to increased load . modern routing strategies provide more adaptive and flexible approaches . the routing function of a packet-switching network attempts to find the least-cost route through the network , with cost based on the number of （72）,expected delay , or other metrics in virtually all packet-switching networks , some sort f adaptive routing technique is used . adaptive routing algorithms typically rely on the（73）information about traffic conditions among nodes . in most cases , adaptive strategies depend n status information that is（74）at one place but used at another .there is a tradeoff here tween the quality of the information and the amount of（75）. the exchanged information itself a load on the constituent networks , causing a performance degradation.",
+   "options": [
+    "exchange",
+    "transportation",
+    "reception",
+    "transmissio"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "routing in circuit-switching networks has traditionally involved a static routing strategy with the use of（71）paths to respond to increased load . modern routing strategies provide more adaptive and flexible approaches . the routing function of a packet-switching network attempts to find the least-cost route through the network , with cost based on the number of （72）,expected delay , or other metrics in virtually all packet-switching networks , some sort f adaptive routing technique is used . adaptive routing algorithms typically rely on the（73）information about traffic conditions among nodes . in most cases , adaptive strategies depend n status information that is（74）at one place but used at another .there is a tradeoff here tween the quality of the information and the amount of（75）. the exchanged information itself a load on the constituent networks , causing a performance degradation.",
+   "options": [
+    "rejected",
+    "collected",
+    "discarded",
+    "transmitted"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "routing in circuit-switching networks has traditionally involved a static routing strategy with the use of（71）paths to respond to increased load . modern routing strategies provide more adaptive and flexible approaches . the routing function of a packet-switching network attempts to find the least-cost route through the network , with cost based on the number of （72）,expected delay , or other metrics in virtually all packet-switching networks , some sort f adaptive routing technique is used . adaptive routing algorithms typically rely on the（73）information about traffic conditions among nodes . in most cases , adaptive strategies depend n status information that is（74）at one place but used at another .there is a tradeoff here tween the quality of the information and the amount of（75）. the exchanged information itself a load on the constituent networks , causing a performance degradation.",
+   "options": [
+    "packets",
+    "information",
+    "data",
+    "overhead"
+   ],
+   "answer": "D",
+   "why": ""
+  }
+ ]
+}

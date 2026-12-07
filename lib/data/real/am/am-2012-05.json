@@ -1,0 +1,910 @@
+{
+ "slug": "am-2012-05",
+ "year": 2012,
+ "session": "上",
+ "title": "2012年05月 网络工程师 上午卷（综合知识）真题",
+ "source": "2012年上半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "位于 cpu 与主存之间的高速缓冲存储器 cache 用于存放部分主存数据的拷贝，主存地址与 cache 地址之间的转换工作由( )完成。",
+   "options": [
+    "硬件",
+    "软件",
+    "用户",
+    "程序员"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "内存单元按字节编址，地址 0000a000h～0000bfffh 共有( )个存储单元。",
+   "options": [
+    "8192k",
+    "1024k",
+    "13k",
+    "8k"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "相联存储器按( )访问。",
+   "options": [
+    "地址",
+    "先入后出的方式",
+    "内容",
+    "先入先出的方式"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "若 cpu 要执行的指令为：mov r1，#45（即将数值 45 传送到寄存器 r1 中），则该指令中采用的寻址方式为( ) 。",
+   "options": [
+    "直接寻址和立即寻址",
+    "寄存器寻址和立即寻址",
+    "相对寻址和直接寻址",
+    "寄存器间接寻址和直接寻址"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "数据流图(dfd)对系统的功能和功能之间的数据流进行建模，其中顶层数据流图描述了系统的( ) 。",
+   "options": [
+    "处理过程",
+    "输入与输出",
+    "数据存储",
+    "数据实体"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "以下关于类继承的说法中，错误的是( )。",
+   "options": [
+    "通过类继承，在程序中可以复用基类的代码",
+    "在继承类中可以增加新代码",
+    "在继承类中不能定义与被继承类（基类）中的方法同名的方法",
+    "在继承类中可以覆盖被继承类（基类）中的方法"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "下图是一个软件项目的活动图，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，边上的值表示完成活动所需要的时间，则( )在关键路径上。",
+   "options": [
+    "b",
+    "c",
+    "d",
+    "h"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "软件开发的增量模型( )。",
+   "options": [
+    "最适用于需求被清晰定义的情况",
+    "是一种能够快速构造可运行产品的好方法",
+    "最适合于大规模团队开发的项目",
+    "是一种不适用于商业产品的创新模型"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "假设某软件公司与客户签订合同开发一个软件系统，系统的功能有较清晰定义，且客户对交付时间有严格要求，则该系统的开发最适宜采用 ( ) 。",
+   "options": [
+    "瀑布模型",
+    "原型模型",
+    "v-模型",
+    "螺旋模型"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "中国企业 m 与美国公司 l 进行技术合作，合同约定 m 使用一项在有效期内的美国专利，但该项美国专利未在中国和其他国家提出申请。对于 m 销售依照该专利生产的产品，以下叙述正确的是( )。",
+   "options": [
+    "在中国销售，m 需要向 l 支付专利许可使用费",
+    "返销美国，m 不需要向 l 支付专利许可使用费",
+    "在其他国家销售，m 需要向 l 支付专利许可使用费",
+    "在中国销售，m 不需要向 l 支付专利许可使用费"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "网络中存在各种交换设备，下面的说法中错误的是( )。",
+   "options": [
+    "以太网交换机根据 mac 地址进行交换",
+    "帧中继交换机只能根据虚电路号 dlci 进行交换",
+    "三层交换机只能根据第三层协议进行交换",
+    "atm 交换机根据虚电路标识进行信元交换"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "通过以太网交换机连接的一组工作站( )。",
+   "options": [
+    "组成一个冲突域，但不是一个广播域",
+    "组成一个广播域，但不是一个冲突域",
+    "既是一个冲突域，又是一个广播域",
+    "既不是冲突域，也不是广播域"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "e1 载波的数据速率是(1) mb/s，t1 载波的数据速率是(2) mb/s。",
+   "options": [
+    "1.544",
+    "2.048",
+    "6.312",
+    "8.448"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "e1 载波的数据速率是(1) mb/s，t1 载波的数据速率是(2) mb/s。",
+   "options": [
+    "1.544",
+    "2.048",
+    "6.312",
+    "8.448"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "设信道带宽为 3400hz，采用 pcm 编码，采样周期为 125μs，每个样本量化为 256 个等级，则信道的数据速率为( )。",
+   "options": [
+    "10kb/s",
+    "16kb/s",
+    "56kb/s",
+    "64kb/s"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "曼彻斯特编码的效率是(1)%，4b/5b 编码的效率是(2)%。",
+   "options": [
+    "40",
+    "50",
+    "80",
+    "100"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "曼彻斯特编码的效率是(1)%，4b/5b 编码的效率是(2)%。",
+   "options": [
+    "40",
+    "50",
+    "80",
+    "100"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "arp 协议的作用是(1)，它的协议数据单元封装在(2)中传送。arp 请求是采用(3)方式发送的。",
+   "options": [
+    "由 mac 地址求 lp 地址",
+    "由 ip 地址求 mac 地址",
+    "由 lp 地址查域名",
+    "由域名查 ip 地址"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "arp 协议的作用是(1)，它的协议数据单元封装在(2)中传送。arp 请求是采用(3)方式发送的。",
+   "options": [
+    "ip 分组",
+    "以太帧",
+    "tcp 段",
+    "udp 报文"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "arp 协议的作用是(1)，它的协议数据单元封装在(2)中传送。arp 请求是采用(3)方式发送的。",
+   "options": [
+    "单播",
+    "组播",
+    "广播",
+    "点播"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "rip 是一种基于(1)算法的路由协议，一个通路上最大跳数是．(2)，更新路由表的原则是到各个目标网络的(3) 。",
+   "options": [
+    "链路状态",
+    "距离矢量",
+    "固定路由",
+    "集中式路由"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "rip 是一种基于(1)算法的路由协议，一个通路上最大跳数是．(2)，更新路由表的原则是到各个目标网络的(3) 。",
+   "options": [
+    "7",
+    "15",
+    "31",
+    "255"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "rip 是一种基于(1)算法的路由协议，一个通路上最大跳数是．(2)，更新路由表的原则是到各个目标网络的(3) 。",
+   "options": [
+    "距离最短",
+    "时延最小",
+    "流量最小",
+    "路径最空闲"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "ospf 协议使用(1)报文来保持与其邻居的连接。下面关于 ospf 拓扑数据库的描述中，正确的是(2)。",
+   "options": [
+    "hello",
+    "keepalive",
+    "spf",
+    "lsu"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "ospf 协议使用(1)报文来保持与其邻居的连接。下面关于 ospf 拓扑数据库的描述中，正确的是(2)。",
+   "options": [
+    "每一个路由器都包含了拓扑数据库的所有选项",
+    "在同一区域中的所有路由器包含同样的拓扑数据库",
+    "使用 dijkstra 算法来生成拓扑数据库",
+    "使用 lsa 分组来更新和维护拓扑数据库"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "tcp 协议使用(1)次握手机制建立连接，当请求方发出 syn 连接请求后，等待对方回答(2)，这样可以防止建立错误的连接。",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "tcp 协议使用(1)次握手机制建立连接，当请求方发出 syn 连接请求后，等待对方回答(2)，这样可以防止建立错误的连接。",
+   "options": [
+    "syn,ack",
+    "fin,ack",
+    "psh,ack",
+    "rst,ack"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "采用 dhcp 分配 lp 地址无法做到(1)，当客户机发送 dhcpdiscover 报文时采用(2)方式发送。",
+   "options": [
+    "合理分配 i 地址资源",
+    "减少网管员工作量",
+    "减少 ip 地址分配出错可能",
+    "提高域名解析速度"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "采用 dhcp 分配 lp 地址无法做到(1)，当客户机发送 dhcpdiscover 报文时采用(2)方式发送。",
+   "options": [
+    "广播",
+    "任意播",
+    "组播",
+    "单播"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "客户端登陆 ftp 服务器后使用( )命令来上传文件。",
+   "options": [
+    "get",
+    "!dir",
+    "put",
+    "bye"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "smtp 传输的邮件报文采用 ( )格式表示。",
+   "options": [
+    "ascii",
+    "zip",
+    "pnp",
+    "html"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "在下列选项中，属于 iis 6.0 提供的服务组件是( ) 。",
+   "options": [
+    "samba",
+    "ftp",
+    "dhcp",
+    "dns"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "与 route print 具有相同功能的命令是( )。",
+   "options": [
+    "ping",
+    "arp-a",
+    "netstat-r",
+    "tracert-d"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "下面的 linux 命令中，能关闭系统的命令是( )。",
+   "options": [
+    "kill",
+    "shutdown",
+    "exit",
+    "lgout"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "在 linux 中，dns 服务器的配置文件是( )。",
+   "options": [
+    "/etc/hostname",
+    "/etc/host.conf",
+    "/etc/resolv.conf",
+    "/etc/httpd.conf"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "在 linux 中，可以利用( )命令来终止某个进程。",
+   "options": [
+    "kill",
+    "dead",
+    "quit",
+    "exit"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "dns 服务器中提供了多种资源记录，其中( )定义了区域的邮件服务器及其优先级。",
+   "options": [
+    "soa",
+    "ns",
+    "ptr",
+    "mx"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "某用户正在 intemet 浏览网页，在 windows 命令窗口中输入(1)命令后得到下图所示的结果。",
+   "options": [
+    "arp-a",
+    "ipconfig/all",
+    "route",
+    "nslookup"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "某用户正在 intemet 浏览网页，在 windows 命令窗口中输入(1)命令后得到下图所示的结果。",
+   "options": [
+    "由本机发出的 web 页面请求报文",
+    "由 intemet 返回的 web 响应报文",
+    "由本机发出的查找网关 mac 地址的 arp 报文",
+    "由 intemet 返回的 arp 响应报文"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "在 windows 系统中，默认权限最低的用户组是( )。",
+   "options": [
+    "everyone",
+    "administrators",
+    "power users",
+    "users"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "iis6.0 支持的身份验证安全机制有 4 种验证方法，其中安全级别最高的验证方法是( )。",
+   "options": [
+    "匿名身份验证",
+    "集成 windows 身份验证",
+    "基本身份验证",
+    "摘要式身份验证"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "以下关于钓鱼网站的说法中，错误的是( )。",
+   "options": [
+    "钓鱼网站仿冒真实网站的 url 地址",
+    "钓鱼网站是一种网络游戏",
+    "钓鱼网站用于窃取访问者的机密信息",
+    "钓鱼网站可以通过 email 传播网址"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "支持安全 web 服务的协议是( )。",
+   "options": [
+    "https",
+    "wins",
+    "soap",
+    "http"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "甲和乙要进行通信，甲对发送的消息附加了数字签名，乙收到该消息后利用( )验证该消息的真实性。",
+   "options": [
+    "甲的公钥",
+    "甲的私钥",
+    "乙的公钥",
+    "乙的私钥"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "下列算法中，( )属于摘要算法。",
+   "options": [
+    "des",
+    "md5",
+    "diffie-hellman",
+    "aes"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "网络的可用性是指( )。",
+   "options": [
+    "网络通信能力的大小",
+    "用户用于网络维修的时间",
+    "网络的可靠性",
+    "用户可利用网络时间的百分比"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "网络管理的 5 大功能域是( )。",
+   "options": [
+    "配置管理、故障管理、计费管理、性能管理和安全管理",
+    "配置管理、故障管理、计费管理、带宽管理和安全管理",
+    "配置管理、故障管理、成本管理、性能管理和安全管理",
+    "配置管理、用户管理、计费管理、性能管理和安全管理"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "snmpv2 提供了 3 种访问管理信息的方法，这 3 种方法不包括( )。",
+   "options": [
+    "管理站向代理发出通信请求",
+    "代理向管理站发出通信请求",
+    "管理站与管理站之间的通信",
+    "代理向管理站发送陷入报文"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "嗅探器改变了网络接口的工作模式，使得网络接口( )。",
+   "options": [
+    "只能够响应发送给本地的分组",
+    "只能够响应本网段的广播分组",
+    "能够响应流经网络接口的所有分组",
+    "能够响应所有组播信息"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "icmp 协议的功能包括(1)，当网络通信出现拥塞时，路由器发出 icmp (2)报文。",
+   "options": [
+    "传递路由信息",
+    "报告通信故障",
+    "分配网络地址",
+    "管理用户连接"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "icmp 协议的功能包括(1)，当网络通信出现拥塞时，路由器发出 icmp (2)报文。",
+   "options": [
+    "回声请求",
+    "掩码请求",
+    "源抑制．",
+    "路由重定向"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "lp 地址分为公网地址和私网地址，以下地址中属于私网地址的是( )。",
+   "options": [
+    "10.216.33.124",
+    "127.0.0.1",
+    "172.34,21.15",
+    "192.32.146.23"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "如果子网 172.6.32.0/20 被划分为子网 172.6.32.0/26，则下面的结论中正确的是( )。",
+   "options": [
+    "被划分为 62 个子网",
+    "每个子网有 64 个主机地址",
+    "被划分为 32 个子网",
+    "每个子网有 62 个主机地址"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "地址 192.168.37.192/25 是(1) ，地址 172.17.17.255/23 是(2)。",
+   "options": [
+    "网络地址",
+    "组播地址",
+    "主机地址",
+    "定向广播地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "地址 192.168.37.192/25 是(1) ，地址 172.17.17.255/23 是(2)。",
+   "options": [
+    "网络地址",
+    "组播地址",
+    "主机地址",
+    "定向广播地址"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "某公司有 2000 台主机，则必须给它分配(1)个 c 类网络。为了使该公司的网络地址在路由表中只占一行，给它指定的子网掩码必须是(2)。",
+   "options": [
+    "2",
+    "8",
+    "16",
+    "24"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "某公司有 2000 台主机，则必须给它分配(1)个 c 类网络。为了使该公司的网络地址在路由表中只占一行，给它指定的子网掩码必须是(2)。",
+   "options": [
+    "255.192.0.0",
+    "25 5.240.0.0",
+    "255.255.240.0",
+    "255.255.248.0"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "以下给出的地址中，属于子网 172.112.15.19/28 的主机地址是( ) 。",
+   "options": [
+    "172.112.15.17",
+    "172.112.15.14",
+    "172.112.15.16",
+    "172.112.15.31"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "ipv6 地址分为 3 种类型，它们是( )。",
+   "options": [
+    "a 类地址、b 类地址、 c 类地址",
+    "单播地址、组播地址、任意播地址",
+    "单播地址、组播地址、广播地址",
+    "公共地址、站点地址、接口地址"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "ftp 默认的控制连接端口是( )。",
+   "options": [
+    "20",
+    "21",
+    "23",
+    "25"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "路由器命令“router(config)# access-list l deny 192.168.1.1”的含义是( )。",
+   "options": [
+    "不允许源地址为 192.168.1.1 的分组通过",
+    "允许源地址为 192.168,1.1 的分组通过",
+    "不允许目标地址为 192.168.1.1 的分组通过",
+    "允许目标地址为 192.168.1.1 的分组通过"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "局域网冲突时槽的计算方法如下。假设 tphy 表示工作站的物理层时延，c 表示光速，s 表示网段长度，tr 表示中继器的时延，在局域网最大配置的情况下，冲突时槽等于 ( )。",
+   "options": [
+    "s/0.7c+2tphy+8tr",
+    "2s/0.7c+2tphy+8tr",
+    "2s/0.7c+tphy+8tr",
+    "2s/0.7c+2tphy+4tr"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "在局域网标准中，100base-t 规定从收发器到集线器的距离不超过( )米。",
+   "options": [
+    "100",
+    "185",
+    "300",
+    "1000"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "802.11 在 mac 层采用了( )协议。",
+   "options": [
+    "csma/cd",
+    "csma/ca",
+    "dqdb",
+    "令牌传递"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "在无线局域网中，ap 的作用是(1)。新标准 ieee802.lln 提供的最高数据速率可达到(2)。",
+   "options": [
+    "无线接入",
+    "用户认证",
+    "路由选择",
+    "业务管理"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "在无线局域网中，ap 的作用是(1)。新标准 ieee802.lln 提供的最高数据速率可达到(2)。",
+   "options": [
+    "54mb/s",
+    "100s",
+    "200mb/s",
+    "300mb/s"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "ieee 802.16 工作组提出的无线接入系统空中接口标准是( )。",
+   "options": [
+    "gprs",
+    "umb",
+    "lte",
+    "wimax"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "安全电子邮件使用( )协议。",
+   "options": [
+    "pgp",
+    "https",
+    "mime",
+    "des"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "建筑物综合布线系统中的园区子系统是指( )。",
+   "options": [
+    "由终端到信息插座之间的连线系统",
+    "楼层接线间到工作区的线缆系统",
+    "各楼层设备之间的互连系统",
+    "连接各个建筑物的通信系统"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "下面有关 rmon 的论述中，错误的是( )。",
+   "options": [
+    "rmon 的管理信息库提供整个子网的管理信息",
+    "rmon 的管理信息库属于 mib-2 的一部分",
+    "rmon 监视器可以对每个分组进行统计和分析",
+    "rmon 监视器不包含 mib-2 的功能"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "the tcp protocolis a (1) layer protocol. each connection connects two tcps that may be just one physical network apart or located on opposite sides ofthe globe. in other words, each connection creates a (2) witha length that may be totally different from another path created by another connection. this means that tcp cannot use the same retransmission time for all connections. selecting afixed retransnussion time for all connections can result in serious consequences. ifthe retransmission time does not allow enough time for a (3) to reach the destination and an acknowledgment to reach the source, it can result in retransmission of segments that are still on the way. conversely,if the retransnussion time is longer than necessary for a short path, it may result in delay for the application programs.even for one single connection, the retransmission time should not be fixed.a connection may be able to send segments and receive (4)faster during nontraffic period than during congested periods. tcp uses the dynamic retransmission time,a transmission time is different for each connection and which may be changed during the same connection. retransmission time can be made(5) by basing it on the round-trip time (rtt). several formulas are used for this purpose.",
+   "options": [
+    "physical",
+    "network",
+    "transport",
+    "application"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "the tcp protocolis a (1) layer protocol. each connection connects two tcps that may be just one physical network apart or located on opposite sides ofthe globe. in other words, each connection creates a (2) witha length that may be totally different from another path created by another connection. this means that tcp cannot use the same retransmission time for all connections. selecting afixed retransnussion time for all connections can result in serious consequences. ifthe retransmission time does not allow enough time for a (3) to reach the destination and an acknowledgment to reach the source, it can result in retransmission of segments that are still on the way. conversely,if the retransnussion time is longer than necessary for a short path, it may result in delay for the application programs.even for one single connection, the retransmission time should not be fixed.a connection may be able to send segments and receive (4)faster during nontraffic period than during congested periods. tcp uses the dynamic retransmission time,a transmission time is different for each connection and which may be changed during the same connection. retransmission time can be made(5) by basing it on the round-trip time (rtt). several formulas are used for this purpose.",
+   "options": [
+    "path",
+    "window",
+    "response",
+    "process"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "the tcp protocolis a (1) layer protocol. each connection connects two tcps that may be just one physical network apart or located on opposite sides ofthe globe. in other words, each connection creates a (2) witha length that may be totally different from another path created by another connection. this means that tcp cannot use the same retransmission time for all connections. selecting afixed retransnussion time for all connections can result in serious consequences. ifthe retransmission time does not allow enough time for a (3) to reach the destination and an acknowledgment to reach the source, it can result in retransmission of segments that are still on the way. conversely,if the retransnussion time is longer than necessary for a short path, it may result in delay for the application programs.even for one single connection, the retransmission time should not be fixed.a connection may be able to send segments and receive (4)faster during nontraffic period than during congested periods. tcp uses the dynamic retransmission time,a transmission time is different for each connection and which may be changed during the same connection. retransmission time can be made(5) by basing it on the round-trip time (rtt). several formulas are used for this purpose.",
+   "options": [
+    "process",
+    "segment",
+    "program",
+    "user"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "the tcp protocolis a (1) layer protocol. each connection connects two tcps that may be just one physical network apart or located on opposite sides ofthe globe. in other words, each connection creates a (2) witha length that may be totally different from another path created by another connection. this means that tcp cannot use the same retransmission time for all connections. selecting afixed retransnussion time for all connections can result in serious consequences. ifthe retransmission time does not allow enough time for a (3) to reach the destination and an acknowledgment to reach the source, it can result in retransmission of segments that are still on the way. conversely,if the retransnussion time is longer than necessary for a short path, it may result in delay for the application programs.even for one single connection, the retransmission time should not be fixed.a connection may be able to send segments and receive (4)faster during nontraffic period than during congested periods. tcp uses the dynamic retransmission time,a transmission time is different for each connection and which may be changed during the same connection. retransmission time can be made(5) by basing it on the round-trip time (rtt). several formulas are used for this purpose.",
+   "options": [
+    "connections",
+    "requests",
+    "acknowledgments",
+    "datagrams"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "the tcp protocolis a (1) layer protocol. each connection connects two tcps that may be just one physical network apart or located on opposite sides ofthe globe. in other words, each connection creates a (2) witha length that may be totally different from another path created by another connection. this means that tcp cannot use the same retransmission time for all connections. selecting afixed retransnussion time for all connections can result in serious consequences. ifthe retransmission time does not allow enough time for a (3) to reach the destination and an acknowledgment to reach the source, it can result in retransmission of segments that are still on the way. conversely,if the retransnussion time is longer than necessary for a short path, it may result in delay for the application programs.even for one single connection, the retransmission time should not be fixed.a connection may be able to send segments and receive (4)faster during nontraffic period than during congested periods. tcp uses the dynamic retransmission time,a transmission time is different for each connection and which may be changed during the same connection. retransmission time can be made(5) by basing it on the round-trip time (rtt). several formulas are used for this purpose.",
+   "options": [
+    "long",
+    "short",
+    "fixed",
+    "dynamic"
+   ],
+   "answer": "D",
+   "why": ""
+  }
+ ]
+}

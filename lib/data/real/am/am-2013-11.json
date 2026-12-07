@@ -1,0 +1,910 @@
+{
+ "slug": "am-2013-11",
+ "year": 2013,
+ "session": "下",
+ "title": "2013年11月 网络工程师 上午卷（综合知识）真题",
+ "source": "2013年下半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "在程序执行过程中，cache 与主存的地址映像由 （ ） 。",
+   "options": [
+    "硬件自动完成",
+    "程序员调度",
+    "操作系统管理",
+    "程序员与操作系统协同完成"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "指令寄存器的位数取决于 （ ）。",
+   "options": [
+    "存储器的容量",
+    "指令字长",
+    "数据总线的宽度",
+    "地址总线的宽度"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "若计算机存储数据采用的是双符号位（00 表示正号、11 表示负号），两个符号相同的数相加时，如果运算结果的两个符号位经（） 运算得 1，则可判定这两个数相加的结果产生了溢出。",
+   "options": [
+    "逻辑与",
+    "逻辑或",
+    "逻辑同或",
+    "逻辑异或"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "若某计算机字长为 32 位，内存容量为 2gb，按字编址，则可寻址范围为 （ ）。",
+   "options": [
+    "1024m",
+    "1gb",
+    "512m",
+    "2gb"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "视频信息是连续的图像序列，（ ） 是构成视频信息的基本元素。",
+   "options": [
+    "帧",
+    "场",
+    "幅",
+    "像素"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "下图是一个软件项目的活动图，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，则里程碑（1） 在关键路径上，若在实际项目进展中，活动 ad 在活动 ac 开始 3 天后才开始，而完成活动 dg 过程中，由于临时事件发生，实际需要 15 天才能完成，则完成该项目的最短时间比原计划多了 （2） 天。",
+   "options": [
+    "b",
+    "c",
+    "d",
+    "i"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "下图是一个软件项目的活动图，其中顶点表示项目里程碑，连接顶点的边表示包含的活动，则里程碑（1） 在关键路径上，若在实际项目进展中，活动 ad 在活动 ac 开始 3 天后才开始，而完成活动 dg 过程中，由于临时事件发生，实际需要 15 天才能完成，则完成该项目的最短时间比原计划多了 （2） 天。",
+   "options": [
+    "8",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "为说明某一问题，在学术论文中需要引用某些资料，以下叙述中错误的是（ ） 。",
+   "options": [
+    "既可引用发表的作品，也可引用未发表的作品",
+    "只能限于介绍、评论作品",
+    "只要不构成自己作品的主要部分，可适当引用资料",
+    "不必征得原作者的同意，不需要向他支付报酬"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "程序运行过程中常使用参数值函数（过程）间传递信息，引用调用传递的是实参的 （ ）。",
+   "options": [
+    "地址",
+    "类型",
+    "名称",
+    "值"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "算术表达式 a+(b-c)*d 的后缀式是 （ ） （+、-、*表示算术的加、减、乘运算，运算符的优先级和结合性遵循惯例）。",
+   "options": [
+    "b c – d * a +",
+    "a b c – d * +",
+    "a b + c – d *",
+    "a b c d – * +"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "帧中继网络的虚电路建立在（1） ，这种虚电路的特点是 （2） 。",
+   "options": [
+    "数据链路层",
+    "网络层",
+    "传输层",
+    "会话层"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "帧中继网络的虚电路建立在（1） ，这种虚电路的特点是 （2） 。",
+   "options": [
+    "没有流量控制功能，也没有拥塞控制功能",
+    "没有流量控制功能，但具有拥塞控制功能",
+    "具有流量控制功能，但没有拥塞控制功能",
+    "具有流量控制功能，也具有拥塞控制功能"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "循环冗余校验标准 crc-16 的生成多项式为 g(x)=x16+x15+x2+1，它产生的校验码是（1） 位，接收端发现错误后采取的措施是 （2） 。",
+   "options": [
+    "2",
+    "4",
+    "16",
+    "32"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "循环冗余校验标准 crc-16 的生成多项式为 g(x)=x16+x15+x2+1，它产生的校验码是（1） 位，接收端发现错误后采取的措施是 （2） 。",
+   "options": [
+    "自动纠错",
+    "报告上层协议",
+    "重新生成数据",
+    "自动请求重发"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "设信道带宽为 3000hz，信噪比为 30db，则信道可达到的最大数据速率为 （ ）b/s。",
+   "options": [
+    "100000",
+    "200000",
+    "300000",
+    "400000"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "下面哪个字段包含在 tcp 头部和 udp 头部？ （ ）。",
+   "options": [
+    "发送顺序号",
+    "窗口",
+    "源端口",
+    "紧急指针"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "下面的选项中，与服务质量管理有关的协议是（1） ，这种协议的主要特点是 （2） 。",
+   "options": [
+    "rsvp",
+    "vtp",
+    "atm",
+    "udp"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "下面的选项中，与服务质量管理有关的协议是（1） ，这种协议的主要特点是 （2） 。",
+   "options": [
+    "由接收方向路由器预约资源",
+    "由发送方向接收方预约资源",
+    "由发送方向路由器预约资源",
+    "由接收方向发送方预约资源"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "chap 协议是 ppp 链路中采用的一种身份认证协议，这种协议采用 （1）握手方式周期性的验证通信对方的身份，当认证服务器发出一个挑战报文时，则终端就计算该报文的 （2） 并把结果返回服务器。",
+   "options": [
+    "两次",
+    "三次",
+    "四次",
+    "周期性"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "chap 协议是 ppp 链路中采用的一种身份认证协议，这种协议采用 （1）握手方式周期性的验证通信对方的身份，当认证服务器发出一个挑战报文时，则终端就计算该报文的 （2） 并把结果返回服务器。",
+   "options": [
+    "密码",
+    "补码",
+    "chap 值",
+    "hash 值"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "ip 头和 tcp 头的最小开销合计为（1）字节，以太网最大帧长为 1518 字节，则可以传送的 tcp 数据最大为 （2）字节。",
+   "options": [
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "ip 头和 tcp 头的最小开销合计为（1）字节，以太网最大帧长为 1518 字节，则可以传送的 tcp 数据最大为 （2）字节。",
+   "options": [
+    "1434",
+    "1460",
+    "1480",
+    "1500"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "vlan 中继协议（vtp）的作用是 （1），按照 vtp 协议，交换机的运行模式有 （2） 。如果要启动 vtp 动态修剪，则（3） 。",
+   "options": [
+    "启动 vlan 自动配置过程",
+    "减少 vlan 配置信息的冲突",
+    "让同一管理域中的所有交换机共享 vlan 配置信息",
+    "建立动态配置 vlan 的环境"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "vlan 中继协议（vtp）的作用是 （1），按照 vtp 协议，交换机的运行模式有 （2） 。如果要启动 vtp 动态修剪，则（3） 。",
+   "options": [
+    "服务器模式，客户机模式，透明模式",
+    "服务器模式，客户机模式，终端模式",
+    "路由器模式，交换机模式，终端模式",
+    "路由器模式，交换机模式，透明模式"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "vlan 中继协议（vtp）的作用是 （1），按照 vtp 协议，交换机的运行模式有 （2） 。如果要启动 vtp 动态修剪，则（3） 。",
+   "options": [
+    "管理域中的交换机必须配置成一个服务器和多个客户机",
+    "管理域中的所有交换机都不能配置成终端模式",
+    "管理域中的所有交换机都不能配置成透明模式",
+    "管理域中的所有交换机都必须配置成服务器"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "在下面的标准中，定义快速生成树协议的是（1） ，支持端口认证的协议是 （2） 。",
+   "options": [
+    "ieee802.1d",
+    "ieee802.1w",
+    "ieee802.1s",
+    "ieee802.1x"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "在下面的标准中，定义快速生成树协议的是（1） ，支持端口认证的协议是 （2） 。",
+   "options": [
+    "ieee802.1d",
+    "ieee802.1w",
+    "ieee802.1s",
+    "ieee802.1x"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "在某路由器上查看路由信息，结果如下所示。其中标志“s”表示这条路由是（ ）",
+   "options": [
+    "源路由",
+    "静态路由",
+    "发送路由",
+    "快捷路由"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "下图中第 23 条记录是某客户机收到的 tcp 报文，从结果中可以看出该客户机的 ip 地址为 （1） ，该 tcp 报文是 （2） 。",
+   "options": [
+    "218.30.66.266",
+    "219.245.67.39",
+    "219.245.67.185",
+    "219.245.67.193"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "下图中第 23 条记录是某客户机收到的 tcp 报文，从结果中可以看出该客户机的 ip 地址为 （1） ，该 tcp 报文是 （2） 。",
+   "options": [
+    "连接建立请求报文",
+    "错误复位报文",
+    "连接建立响应报文",
+    "连接断开响应报文"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在 linux 操作系统中把外部设备当作文件统一管理，外部设备文件通常放在 （ ） 目录中。",
+   "options": [
+    "/dev",
+    "/lib",
+    "/etc",
+    "/bin"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "linux 中，下列（ ）命令可以更改一个文件的权限设置。",
+   "options": [
+    "attrib",
+    "file",
+    "chmod",
+    "change"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "以下关于 dns 服务器的说法中，错误的是 （ ） 。",
+   "options": [
+    "dns 的域名空间是由树状结构组织的分层域名",
+    "转发域名服务器位于域名树的顶层",
+    "辅助域名服务器定期从主域名服务器获得更新数据",
+    "转发域名服务器负责所有非本地域名的查询"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "某单位架设了域名服务器来进行本地域名解析，在客户机上运行 nslookup 查询某服务器名称时能解析出 ip 地址，查询 ip 地址时却不能解析出服务器名称，解决这一问题的方法是 （ ） 。",
+   "options": [
+    "在 dns 服务器区域上允许动态更新",
+    "在客户机上用 ipconfig/flushdns 刷新 dns 缓存",
+    "在 dns 服务器上为该服务器创建 ptr 记录",
+    "重启 dns 服务"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "下列关于 dhcp 配置的叙述中，错误的是 （ ） 。",
+   "options": [
+    "在 windows 环境下，客户机可用命令 ipconfig /renew 重新申请 ip 地址",
+    "若可供分配的 ip 地址较多，可适当增加地址租约期限",
+    "dhcp 服务器不需要配置固定的 ip 地址",
+    "dhcp 服务器可以为不在同一网段的客户机分配 ip 地址"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "smtp 协议用于（ ）电子邮件。",
+   "options": [
+    "接收",
+    "发送",
+    "丢弃",
+    "阻挡"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "配置 pop3 服务器时，邮件服务器中默认开放 tcp 的 （ ） 端口。",
+   "options": [
+    "21",
+    "25",
+    "53",
+    "110"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "在 windows的 cmd 命令窗口中输入（ ）命令可以用来诊断域名系统基础结构的信息和查看 dns 服务器的 ip 地址。",
+   "options": [
+    "dnsserver",
+    "dnsconfig",
+    "nslookup",
+    "dnsnamed"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "计算机网络机房建设中，为了屏蔽外界干扰、漏电及电火花等，要求所有计算机网络设备的机箱、机柜、机壳等都需接地，该接地系统称为安全地，安全地接地电阻要求小于（ ）。",
+   "options": [
+    "1ω",
+    "4ω",
+    "5ω",
+    "10ω"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "某单位局域网配置如下图所示，pc2 发送到 internet 上的报文源 ip 地址为 （ ） 。",
+   "options": [
+    "192.168.0.2",
+    "192.168.0.1",
+    "202.117.112.1",
+    "202.117.112.2"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "下面 acl 语句中，表达“禁止外网和内网之间互相 ping”的是 （ ） 。",
+   "options": [
+    "access-list 101 permit any any",
+    "access-list 101 permit icmp any any",
+    "access-list 101 deny any any",
+    "access-list 101 deny icmp any any"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "下列网络攻击行为中，属于 dos 攻击的是 （ ） 。",
+   "options": [
+    "特洛伊木马攻击",
+    "syn flooding 攻击",
+    "端口欺骗攻击",
+    "ip 欺骗攻击"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "pki 体制中，保证数字证书不被篡改的方法是（ ）。",
+   "options": [
+    "用 ca 的私钥对数字证书签名",
+    "用 ca 的公钥对数字证书签名",
+    "用证书主人的私钥对数字证书签名",
+    "用证书主人的公钥对数字证书签名"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "报文摘要算法 sha-1 输出的位数是 （ ） 。",
+   "options": [
+    "100 位",
+    "128 位",
+    "160 位",
+    "180 位"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "下列算法中，不属于公开密钥加密算法的是 （ ）。",
+   "options": [
+    "ecc",
+    "dsa",
+    "rsa",
+    "des"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "在 dhcp 服务器配置过程中，可以把使用 dhcp 协议获取 ip 地址的主机划分为不同的类别进行管理，下面划分类别的规则合理的是（ ）。",
+   "options": [
+    "移动用户划分到租约期较长的类别",
+    "固定用户划分到租约期较短的类别",
+    "服务器划分到租约期最短的类别",
+    "服务器可以采用保留地址"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "在某公司局域网中的一台 windows 主机中，先运行 （ ） 命令，再运行“arp -a“命令，系统显示的信息如下图所示",
+   "options": [
+    "arp –s 192.168.1.1 00-23-8b-be-60-37",
+    "arp –s 192.168.1.2 192.168.1.201-00-5c-06-38-24",
+    "arp –s 192.168.1.3 00-00-00-00-00-00",
+    "arp –s 192.168.1.254 00-22-15-f2-6b-ca"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "snmpc 软件支持的 4 个内置 tcp 服务是 （ ） 。",
+   "options": [
+    "ftp、smtp、web 和 telnet",
+    "dhcp、smtp、web 和 telenet",
+    "dns、smtp、web 和 telnet",
+    "tftp、smtp、web 和 telenet"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "mib-2 的系统组中，（ ）对象以 7 位二进制数表示，每一位对应 osi/rm 7 层协议中的一层。",
+   "options": [
+    "sysdeser",
+    "sysuptime",
+    "sysname",
+    "sysservices"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "snmpv2snmpv2 提供了几种访问管理信息的方法，其中属于 snmpv2 特有的是 （ ） 。",
+   "options": [
+    "管理站与代理之间的请求/响应通信",
+    "管理站与管理站之间的请求/响应通信",
+    "代理到管理站的非确认通信",
+    "代理向管理站发送到陷入报文"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "属于网络 202.115.200.0/21 的地址是 （ ） 。",
+   "options": [
+    "202.115.198.0",
+    "202.115.206.0",
+    "202.115.217.0",
+    "202.115.224.0"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "4 条路由：220.117.129.0/24、220.117.130.0/24、220.117.132.0/24 和 220.117.133.0/24 经过汇聚后得到的网络地址是（ ）。",
+   "options": [
+    "220.117.132.0/23",
+    "220.117.128.0/22",
+    "220.117.130.0/22",
+    "220.117.128.0/21"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "某单位局域网段 200.16.0.0，其中包含 480 台知己，指定给该网络合理的子网掩码是 （1） ，下面的地址中不属于这个网络的地址是（2）。",
+   "options": [
+    "255.255.255.0",
+    "255.255.252.0",
+    "255.255.254.0",
+    "255.255.248.0"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "某单位局域网段 200.16.0.0，其中包含 480 台知己，指定给该网络合理的子网掩码是 （1） ，下面的地址中不属于这个网络的地址是（2）。",
+   "options": [
+    "200.16.0.23",
+    "200.16.3.0",
+    "200.16.1.255",
+    "200.16.1.0"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "两个主机的 ip 地址分别是 10.11.7.24 和 10.11.7.100，要使得这两个主机包含着同一子网中，则指定的子网掩码长度应该为 （ ）比特。",
+   "options": [
+    "25",
+    "26",
+    "27",
+    "28"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "ipv6 链路本地单播地址的前缀为（1），可聚集全球单播地址的前缀为 （2） 。",
+   "options": [
+    "001",
+    "1111 1110 10",
+    "1111 1110 11",
+    "1111 1111"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "ipv6 链路本地单播地址的前缀为（1），可聚集全球单播地址的前缀为 （2） 。",
+   "options": [
+    "001",
+    "1111 1110 10",
+    "1111 1110 11",
+    "1111 1111"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "在 ipv4 向 ipv6 的过渡期间，如果要使得两个 ipv6 节点可以通过现有的 ipv4 网络进行通信，则该使用 （1） ；如果要使得纯 ipv6 节点可以与纯 ipv4 节点进行通信，则需要使用 （2） 。",
+   "options": [
+    "堆栈技术",
+    "双协议栈技术",
+    "隧道技术",
+    "翻译技术"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "在 ipv4 向 ipv6 的过渡期间，如果要使得两个 ipv6 节点可以通过现有的 ipv4 网络进行通信，则该使用 （1） ；如果要使得纯 ipv6 节点可以与纯 ipv4 节点进行通信，则需要使用 （2） 。",
+   "options": [
+    "堆栈技术",
+    "双协议栈技术",
+    "隧道技术",
+    "翻译技术"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "以太网链路聚合技术是将 （ ）。",
+   "options": [
+    "多个逻辑链路聚合成一个物理链路",
+    "多个逻辑链路聚合成一个逻辑链路",
+    "多个物理链路聚合成一个物理链路",
+    "多个物理链路聚合成一个逻辑链路"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "pop3 协议采用（1）模式进行通信，当客户机需要服务时，客户端软件与 pop3 服务器建立 （2） 连接。",
+   "options": [
+    "browser",
+    "client/server",
+    "peer to peer",
+    "peer to server"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "pop3 协议采用（1）模式进行通信，当客户机需要服务时，客户端软件与 pop3 服务器建立 （2） 连接。",
+   "options": [
+    "tcp",
+    "udp",
+    "php",
+    "ip"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "tcp 协议使用（1）次握手过程建立连接，这中方法可以防止 （2） ，tcp 使用的流量控制协议是 （3）。",
+   "options": [
+    "一",
+    "二",
+    "三",
+    "四"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "tcp 协议使用（1）次握手过程建立连接，这中方法可以防止 （2） ，tcp 使用的流量控制协议是 （3）。",
+   "options": [
+    "出现半连接",
+    "出现错误连接",
+    "假冒的连接",
+    "无法连接"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "tcp 协议使用（1）次握手过程建立连接，这中方法可以防止 （2） ，tcp 使用的流量控制协议是 （3）。",
+   "options": [
+    "固定大小的滑动窗口协议",
+    "可变大小的滑动窗口协议",
+    "后退 n 帧 arq 协议",
+    "选择性重发 arq 协议"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "ieee 802.11 标准采用的工作频段是 （1） ，下列标准中采用双频工作模式的是 （2） 。",
+   "options": [
+    "900mhz 和 800mhz",
+    "900mhz 和 2.4ghz",
+    "5ghz 和 800mhz",
+    "2.4ghz 和 5ghz"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "ieee 802.11 标准采用的工作频段是 （1） ，下列标准中采用双频工作模式的是 （2） 。",
+   "options": [
+    "ieee802.11a",
+    "ieee802.11b",
+    "ieee802.11g",
+    "ieee802.11n"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "pc 机不能接入因特网，这时采用抓包工具捕获的以太网接口发出的信息如下：可以看出该 pc 机的 ip 地址为（1），默认网关的 ip 地址为 （2） ，pc 不能接入 internet 的原因可能是 （3） 。",
+   "options": [
+    "213.127.115.31",
+    "213.127.115.255",
+    "213.127.115.254",
+    "224.1.1.1"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "pc 机不能接入因特网，这时采用抓包工具捕获的以太网接口发出的信息如下：可以看出该 pc 机的 ip 地址为（1），默认网关的 ip 地址为 （2） ，pc 不能接入 internet 的原因可能是 （3） 。",
+   "options": [
+    "213.127.115.31",
+    "213.127.115.255",
+    "213.127.115.254",
+    "224.1.1.1"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "pc 机不能接入因特网，这时采用抓包工具捕获的以太网接口发出的信息如下：可以看出该 pc 机的 ip 地址为（1），默认网关的 ip 地址为 （2） ，pc 不能接入 internet 的原因可能是 （3） 。",
+   "options": [
+    "dns 解析错误",
+    "tcp/ip 协议安装错误",
+    "不能连接到网关",
+    "dhcp 服务器工作不正常"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "thede facto standard application program interface (api) for tcp/ip applicationsis the “sockets”interface. although this api was developed for （1） in the early 1960s it has also been implemented on a widevariety of no-unix systems. tcp/ip （2） writtenusing the sockets api have in the past enjoyed a high degree of portability andwe would like the same（3）with ipv6applications. but changesare required to the sockets api to support ipv6 andthis memo describes these changes. these include a new socket address structureto carry ipv6 （4） ,new address conversion functions,and some new socket options. these extensions are designed to provide access tothe basic ipv6 features requited by tcp and udp applications,includingmulticasting, while introducing a minimums of change into the system and providingcomplete （5）for existing ipv4 applications.",
+   "options": [
+    "windows",
+    "linux",
+    "unix",
+    "dos"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "thede facto standard application program interface (api) for tcp/ip applicationsis the “sockets”interface. although this api was developed for （1） in the early 1960s it has also been implemented on a widevariety of no-unix systems. tcp/ip （2） writtenusing the sockets api have in the past enjoyed a high degree of portability andwe would like the same（3）with ipv6applications. but changesare required to the sockets api to support ipv6 andthis memo describes these changes. these include a new socket address structureto carry ipv6 （4） ,new address conversion functions,and some new socket options. these extensions are designed to provide access tothe basic ipv6 features requited by tcp and udp applications,includingmulticasting, while introducing a minimums of change into the system and providingcomplete （5）for existing ipv4 applications.",
+   "options": [
+    "applications",
+    "networks",
+    "protocols",
+    "systems"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "thede facto standard application program interface (api) for tcp/ip applicationsis the “sockets”interface. although this api was developed for （1） in the early 1960s it has also been implemented on a widevariety of no-unix systems. tcp/ip （2） writtenusing the sockets api have in the past enjoyed a high degree of portability andwe would like the same（3）with ipv6applications. but changesare required to the sockets api to support ipv6 andthis memo describes these changes. these include a new socket address structureto carry ipv6 （4） ,new address conversion functions,and some new socket options. these extensions are designed to provide access tothe basic ipv6 features requited by tcp and udp applications,includingmulticasting, while introducing a minimums of change into the system and providingcomplete （5）for existing ipv4 applications.",
+   "options": [
+    "portability",
+    "availability",
+    "calability",
+    "reliability"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "thede facto standard application program interface (api) for tcp/ip applicationsis the “sockets”interface. although this api was developed for （1） in the early 1960s it has also been implemented on a widevariety of no-unix systems. tcp/ip （2） writtenusing the sockets api have in the past enjoyed a high degree of portability andwe would like the same（3）with ipv6applications. but changesare required to the sockets api to support ipv6 andthis memo describes these changes. these include a new socket address structureto carry ipv6 （4） ,new address conversion functions,and some new socket options. these extensions are designed to provide access tothe basic ipv6 features requited by tcp and udp applications,includingmulticasting, while introducing a minimums of change into the system and providingcomplete （5）for existing ipv4 applications.",
+   "options": [
+    "connections",
+    "protocols",
+    "networks",
+    "address"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "thede facto standard application program interface (api) for tcp/ip applicationsis the “sockets”interface. although this api was developed for （1） in the early 1960s it has also been implemented on a widevariety of no-unix systems. tcp/ip （2） writtenusing the sockets api have in the past enjoyed a high degree of portability andwe would like the same（3）with ipv6applications. but changesare required to the sockets api to support ipv6 andthis memo describes these changes. these include a new socket address structureto carry ipv6 （4） ,new address conversion functions,and some new socket options. these extensions are designed to provide access tothe basic ipv6 features requited by tcp and udp applications,includingmulticasting, while introducing a minimums of change into the system and providingcomplete （5）for existing ipv4 applications.",
+   "options": [
+    "availability",
+    "compatibility",
+    "capability",
+    "reliability"
+   ],
+   "answer": "B",
+   "why": ""
+  }
+ ]
+}

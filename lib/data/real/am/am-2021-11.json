@@ -1,0 +1,910 @@
+{
+ "slug": "am-2021-11",
+ "year": 2021,
+ "session": "下",
+ "title": "2021年11月 网络工程师 上午卷（综合知识）真题",
+ "source": "2021年下半年网络工程师上午真题（综合知识）.pdf",
+ "count": 75,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "微机系统中，( )不属于 CPU的运算器组成部件。",
+   "options": [
+    "程序计数器",
+    "累加寄存器",
+    "多路转换器",
+    "ALU单元"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "stem": "Python语言的特点不包括( )",
+   "options": [
+    "跨平台、开源",
+    "编译型",
+    "支持面向对象程序设计",
+    "动态编"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "stem": "软件测试时，白盒测试不能发现( )",
+   "options": [
+    "代码路径中的错误",
+    "死循环",
+    "逻辑错设",
+    "功能错识"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "stem": "云计算有多种部署模型，当云按照服务方式提供给大众时，称为( )",
+   "options": [
+    "公有云",
+    "私有云",
+    "专属云",
+    "混合云"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "stem": "某工厂使用一个软件系统变现质检过程的自动化，并逐步特代人工质检。该系统属于( )",
+   "options": [
+    "面向作业处理的系统",
+    "面向管理控制的系统",
+    "面向决策计划的系统",
+    "面向数据汇总的系统"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 6,
+   "stem": "外包是一种合同协议。外包合同中的关键核心文件是( )",
+   "options": [
+    "技术等级协议(TLA)",
+    "服务等级协议(SLA)",
+    "项目执行协议(PEA)",
+    "企业管理协议(EMA)"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 7,
+   "stem": "数据标准化是一种按照预定规程对共享数据实施规范化管理的过程。数据标准化的对象是数据元素和元数据。以下①～⑥中，( )属于数据标准化主要包括的三个阶段。①数据元素标准阶段②元数据标准阶段③业务建模阶段④软件安装部署阶段⑤数据规范化阶段⑥文档规范化阶段",
+   "options": [
+    "①②③",
+    "③⑤⑥",
+    "④⑤⑥",
+    "①③⑤"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 8,
+   "stem": "在软件开发过程中，系统测试阶段的测试目标来自于( )阶段。",
+   "options": [
+    "需求分析",
+    "概要设计",
+    "详细设计",
+    "软件实现"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 9,
+   "stem": "信息系统的文档是开发人员与用户交流的工具。在系统规划和系统分析阶段用户与系统分析人员交流所使用的文档不包括( )。",
+   "options": [
+    "可行性研究报告",
+    "总体规划报告",
+    "项目开发计划",
+    "用户使用手册"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 10,
+   "stem": "( )是构成我国保护计算机软件著作权的两个基本法律文件。",
+   "options": [
+    "《计算机款件保护条例》和《软件法》",
+    "《中华入民共和国著作权法》和《软件法》",
+    "《中华人民共和国著作权法》和《计算机软件保护条例》",
+    "《中华人民共和国版权法》和《中华人民共和国著作权法》"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 11,
+   "stem": "在光纤通信中，( )设备可以将光信号放大进行远距离传输。",
+   "options": [
+    ".光纤中继器",
+    "光纤耦合器",
+    "光发信机",
+    "光检测器"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 12,
+   "stem": "在 10GBase-ER 标准中，使用单模光纤最大传输距离是( )。",
+   "options": [
+    "300米",
+    "5公里",
+    "10公里",
+    "40公里"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 13,
+   "stem": "在 OSI参考模型中，传输层外理的数据单位是( )。",
+   "options": [
+    "比特",
+    "帧",
+    "分组",
+    "报文"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 14,
+   "stem": "某信道带宽为 1MHz，采用 4幅度 8 相位调制最大可以组成(1)种码元。若此信道信号的码元宽度为 10 微秒，则数据速率为(2)kb/s。",
+   "options": [
+    "5",
+    "10",
+    "16",
+    "32"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 15,
+   "stem": "某信道带宽为 1MHz，采用 4幅度 8 相位调制最大可以组成(1)种码元。若此信道信号的码元宽度为 10 微秒，则数据速率为(2)kb/s。",
+   "options": [
+    "50",
+    "100",
+    "500",
+    "1000"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 16,
+   "stem": "使用 ADSL 接入电话网采用的认证协议是( )。",
+   "options": [
+    "802.1x",
+    "802.5",
+    "PPPoA",
+    "PPPoE"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 17,
+   "stem": "在主机上禁止( )协议，可以不响应来自别的主机的 Ping包。",
+   "options": [
+    "UDP",
+    "ICMP",
+    "TLS",
+    "ARP"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 18,
+   "stem": "HDLC协议中，帧的编号和应答号存放在( )字段中。",
+   "options": [
+    "标志",
+    "地址",
+    "控制",
+    "数据"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 19,
+   "stem": "在 OSPF路由协议中，路由器在( )进行链路状态广播。",
+   "options": [
+    "固定 30 秒后周期性地",
+    "固定 60 秒后周期性地",
+    "收到对端请求后",
+    "链路状态发生改变后"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 20,
+   "stem": "ARP报文分为 ARP Request和 ARP Response，其中 ARP Request采用(1)进行传送，ARP Response 采用(2)进行传送。",
+   "options": [
+    "广播",
+    "组播",
+    "多播",
+    "单播"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 21,
+   "stem": "ARP报文分为 ARP Request和 ARP Response，其中 ARP Request采用(1)进行传送，ARP Response 采用(2)进行传送。",
+   "options": [
+    "广播",
+    "组播",
+    "多播",
+    "单播"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 22,
+   "stem": "Ping使用了( )类型的 ICMP查询报文。",
+   "options": [
+    "Echo Reply",
+    "Host Unreachable",
+    "Redirect for Host",
+    "Source Queach"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 23,
+   "stem": "以下关于路由协议的叙述中，错误的是( )。",
+   "options": [
+    "路由协议是通过执行一个算法来完成路由选择的一种协议",
+    "动态路由协议可以分为距离向量路由协议和链路状态路由协议",
+    "路由协议是一种允许数据包在主机之间传送信息的协议",
+    "路由器之间可以通过路由协议学习网络的拓扑结构"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 24,
+   "stem": "以下关于 RIPV2对于 RIPV1 改进的说法中，错误的是( )。",
+   "options": [
+    "RIPv2是基于链路状态的路由协议",
+    "RIPy2可以支持 VLSM",
+    "RIPV2可以支持认证，有明文和 MD5两种方式",
+    "RIPv2采用的是组播更新"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 25,
+   "stem": "以下关于 OSFP 路由协议的说法中，错误的是( )。",
+   "options": [
+    "OSPF是基于分布式的链路状态协议",
+    "OSPF是一种内部网关路由协设",
+    "OSPF可以用于自治系统之间的路由选择",
+    "OSPP为减少洪泛链路状态的信息量，可以将自治系统划分为更小的区域"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 26,
+   "stem": "以下关于 IS-IS路由协议的说法中，错误的是( )。",
+   "options": [
+    "IS-IS是基于距离矢量的路由协议",
+    "IS-IS属于内部网关路由协议",
+    "IS-IS路由协议将自治系统分为骨干区域和非骨干区域",
+    "IS-IS路由协议中 Level-2路由器可以和不同区域的 Level-2或者 Level-1-2路由器形成邻居关系。"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 27,
+   "stem": "以下关于 BGP路出协议的说法中，错误的是( )。",
+   "options": [
+    "BGP协议是一种外部网关协议",
+    "BGP协议为保证可靠性使用 TCP作为承载协议，使用端口号是 179",
+    "BGP协议使用 keep-alive 报文周期性的证实邻居站的连通性",
+    "BGP协议不支持路由汇聚功能"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 28,
+   "stem": "下列协议中，使用明文传输的是( )。",
+   "options": [
+    "SSH",
+    "Telnet",
+    "SFTP",
+    "HTPS"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 29,
+   "stem": "在浏览器地址栏输入 ftp://ftp.tsinghua.edu.cn/进行访问时，首先执行的操作是( )",
+   "options": [
+    "域名解析",
+    "建立控制命令连接",
+    "建立文件传输连接",
+    "发送 FTP命令"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 30,
+   "stem": "下列端口号中，不属于常用电子邮件协议默认使用的端口的是( )。",
+   "options": [
+    "23",
+    "25",
+    "110",
+    "143"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 31,
+   "stem": "在 Linux 中，用于解析主机域名的文件是( )。",
+   "options": [
+    "/dev/host.conf",
+    "/etc/hosts",
+    "/dev/resolv.conf",
+    "/etc/resolv.conf"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 32,
+   "stem": "在 linux 中，可以使用命令( )将文件 abe.txt 拷贝到目录/home/my/office中，且保留原文件访问权限。",
+   "options": [
+    "$cp-1 abc.txt/home/my/office",
+    "$cp-p abc.txt/home/my/office",
+    "$cp-R abc.txt/home/my/office",
+    "$cp-f abc.txt/home/my/office"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 33,
+   "stem": "在 Linux 中，要使用命令“chmod-Rxxx/home/abc\"修改目录/home/abc的访问权限为可读、可写、可执行，命令中的“xxx”应该是( )。",
+   "options": [
+    "777",
+    "555",
+    "444",
+    "222"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 34,
+   "stem": "在 Windows中，DNS客户端手工向服务器注册时使用的命令是( )。",
+   "options": [
+    "ipconfig/release",
+    "ipconfig/flushdns",
+    "ipconfig/displaydns",
+    "ipconfig/registerdns"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 35,
+   "stem": "Windows Server 2008 R2上内嵌的 Web服务器是( )服务器。",
+   "options": [
+    "IIS",
+    "Apache",
+    "Tomcat",
+    "Nginx"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 36,
+   "stem": "Windows中，在命令行输入( )命令可以得到如下的回显。Server: UnKnown Adress: 159.47.11.80 xxx.edu.cn primary name server = nsl.xxx.edu.cn responsible mail addr = mailxxx.edu.cn serial = 2020061746 refresh= 1200(20 mins)retry= 7200(2 hours)expire = 3600(1 hour)default TTL = 3600(1 hour)",
+   "options": [
+    "nslookup -type=A xxx.edu.cn",
+    "nslookup -type=CNAME xxx.edu.cn",
+    "nslookup -type=NS xxx.edu.cn",
+    "nlookup type=PTR xxx.edu.cn"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 37,
+   "stem": "用户使用 ftp://zza.com访问某文件服务，默认通过目标端口为(1)的请求报文建立(2)链接。",
+   "options": [
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 38,
+   "stem": "用户使用 ftp://zza.com访问某文件服务，默认通过目标端口为(1)的请求报文建立(2)链接。",
+   "options": [
+    "TCP",
+    "UDP",
+    "HTTP",
+    "FTP"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 39,
+   "stem": "以下关于电子邮件服务的说法中，正确的是( )。",
+   "options": [
+    "收到的邮件会即时自动的存储在预定目录中",
+    "电子邮件需要用户手动接收",
+    "不同操作系统使用不同的默认端口",
+    "电子邮件地址格式允许用户自定义"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 40,
+   "stem": "用户可以使用( )向 DHCP服务器重新请求 IP地址配置。",
+   "options": [
+    "ipconfig/renew",
+    "ipconfig/release",
+    "ipconfig/reconfig",
+    "ipconfig/reboot"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 41,
+   "stem": "Linux防火墙 iptables命令的-P 参数表示( )。",
+   "options": [
+    "协议",
+    "表",
+    "策略",
+    "跳转"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 42,
+   "stem": "在防火墙域间安全策略中，不是 outbound 方向数据流的是( )。",
+   "options": [
+    "从 Trust区域到 Local区域的数据流",
+    "从 Trust区域到 Untrust区域的数据流",
+    "从 Trust区域到 DMZ区域的数据流",
+    "从 DMZ区域到 Untrust区域的数据"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 43,
+   "stem": "PKC证书主要用于确保( )的合法性。",
+   "options": [
+    "主体私钥",
+    "CA私钥",
+    "主体公钥",
+    "CA公钥"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 44,
+   "stem": "AES是一种( )。",
+   "options": [
+    "公钥加密算法",
+    "流密码算法",
+    "分组加密算法",
+    "消息摘要算法"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 45,
+   "stem": "以下关于 HTTPS的描述中，正确的是( )。",
+   "options": [
+    "HTTPS和 SHTTP 是同一个协议的不同简称",
+    "HTTPS服务器端使用的缺省 TCP端口是 110",
+    "HTTPS是传输层协议",
+    "HTTPS是 HTTP和 SSL/TLS的组合"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 46,
+   "stem": "与 SNMP所采用的传输层协议相同的是( )。",
+   "options": [
+    "HTTP",
+    "SMTP",
+    "FTP",
+    "DNS"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 47,
+   "stem": "管理员发现交换机的二层转发表空间被占满，清空后短时间内仍然会被沾满，造成这种现象的原因可能是( )。",
+   "options": [
+    "交换机内存故障",
+    "存在环路造成广播风暴",
+    "接入设备过多",
+    "利用虚假的 MAC进行攻击"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 48,
+   "stem": "某网络结构如下图所示。PCI的用户在浏览器地址栏中入 www.abc.com获取响应页面，而输入 61.102.58.77可以正常打开 Web页面，则导致该现象的可能是( )。",
+   "options": [
+    "域名解析失败",
+    "网关配置错误",
+    "PCI网络参数配置错误",
+    "路由配置错误"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 49,
+   "stem": "某数据中心做存储系统设计，从性价比角度考量，最合适的几余方式是(1)，当该 RAID配备 N块磁盘时，实际可用数为(2)块。",
+   "options": [
+    "RAID 0",
+    "RAID 1",
+    "RAID 5",
+    "RAID 10"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 50,
+   "stem": "某数据中心做存储系统设计，从性价比角度考量，最合适的几余方式是(1)，当该 RAID配备 N块磁盘时，实际可用数为(2)块。",
+   "options": [
+    "N",
+    "N-1",
+    "N/2",
+    "N4"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 51,
+   "stem": "下面的 IP 地址中，能够作为主机地址的是( )",
+   "options": [
+    "168.254.0.243/30",
+    "10.20.30.40/29",
+    "172.16.18.0/22",
+    "192.168.11.191/26"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 52,
+   "stem": "下面的 IP 地址中，不属于同一网络的是( )",
+   "options": [
+    "172.20.34.28/21",
+    "172.20.39.100/21",
+    "172.20.32.176/21",
+    "172.20.40.177/21"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 53,
+   "stem": "某公司中，最大的局域网可容纳 200个主机，最小的局域网可容纳 20 用可变长子网掩码划分子网，其最长的拖码(1)位，最短的掩码(2).",
+   "options": [
+    "24",
+    "25",
+    "26",
+    "27"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 54,
+   "stem": "某公司中，最大的局域网可容纳 200个主机，最小的局域网可容纳 20 用可变长子网掩码划分子网，其最长的拖码(1)位，最短的掩码(2).",
+   "options": [
+    "24",
+    "25",
+    "26",
+    "27"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 55,
+   "stem": "PC1的 IP地址为 192.168.5.16，PC2 的 IP地址为 192.168.5.100，PC1和 PC2在同一网段中，其子网掩码可能是( )",
+   "options": [
+    "255.255.255.240",
+    "255.255.255.224",
+    "255.255.255.192",
+    "255.255.255.128"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 56,
+   "stem": "下列命令片段含义是( )。system-view[HUAWEI] observe-port 1 interface gigabitethernet 0/0/1[HUAWEI] interface gigabitethernet 0/0/2[HUAWEI-GigabitEthernet0/0/2] port-mirroring to observe-port 1 inbound",
+   "options": [
+    "配置端口镜像",
+    "配置链路聚合",
+    "配置逻辑接口",
+    "配置访问控制策略"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 57,
+   "stem": "使用( )命令可以显示 OSPF接口信息。",
+   "options": [
+    "display ospf error",
+    "display this",
+    "display ospf brief",
+    "display ospf interfac"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 58,
+   "stem": "GVRP是跨交换机进行 VLAN动态注册和删除的协议，关于对 GVRP描述不准确的是( )。",
+   "options": [
+    "GVRP是 GARP的一种应用，由 IEEE制定",
+    "交换机之间的协议报文交互必须在 VLANT runk链路上进行",
+    "GVRP协议所支持的 VLANID范围为 1-1001",
+    "GVRP配置时需要在每一台交换机上建立 VLAN"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 59,
+   "stem": "使用命令 vlan batch 10 15 to 19 25 28 to 30创建了( )个 VLAN。",
+   "options": [
+    "6",
+    "10",
+    "5",
+    "9"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 60,
+   "stem": "VLAN帧的最小帧长是(1)字节，其中表示帧优先级的字段是(2)。",
+   "options": [
+    "60",
+    "64",
+    "1518",
+    "1522"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 61,
+   "stem": "VLAN帧的最小帧长是(1)字节，其中表示帧优先级的字段是(2)。",
+   "options": [
+    "Type",
+    "PRI",
+    "CFI",
+    "VID"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 62,
+   "stem": "与 CSMA相比，CSMA/CD( )。",
+   "options": [
+    "充分利用传播延迟远小于传输延迟的特性，减少了冲突后信道的浪费",
+    "将冲突的产生控制在传播时间内，减少了冲突的概率",
+    "在发送数据前和发送数据过程中侦听信道，不会产生冲突",
+    "站点竞争信道，提高了信道的利用率"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 63,
+   "stem": "采用 CSMA/CD进行介质访问，两个站点连续冲突 3 次后再次冲突的( )。",
+   "options": [
+    "12",
+    "1/4",
+    "1/8",
+    "1/16"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 64,
+   "stem": "下列通信技术标准中，使用顾带相同的是( )。",
+   "options": [
+    "802.11a和 802.11b",
+    "802.11b和 802.11g",
+    "802.a和 802.11g",
+    "802.11a和 802.11n"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 65,
+   "stem": "以下关子 WTFI6的说法中，错误的是( )。",
+   "options": [
+    "支持完整版的 MU-MIMO",
+    "理论吞吐量最高可达 9.6Gbps",
+    "遵从协议 802.11ax",
+    "工作段在 5GHZ"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 66,
+   "stem": "以下关于无线漫游的说法中，错误的是( )。",
+   "options": [
+    "漫游是有 AP 发起的",
+    "漫游分为二层漫游和三层漫游",
+    "三层漫游必须在同一个 SSID",
+    "客户端在 AP 间漫游，AP可以处于不同的 VLAN"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 67,
+   "stem": "在大型无线网络中，AP 通常通过 DHCP option( )来获取 AC 的 IP 地址。",
+   "options": [
+    "43",
+    "60",
+    "66",
+    "138"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 68,
+   "stem": "网络规划中，冗余设计不能( )。",
+   "options": [
+    "提高链路可靠性",
+    "增强负载能力",
+    "提高数据安全性",
+    "加快路由收效"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 69,
+   "stem": "某公司局域网使用DHCP动态获取10.10.10.1/24网段的IP地址，某天公司大量终端获得了192.168.1.0/24网段的地址，可在接入交换机上配置( )功能杜绝该问费再次出现。",
+   "options": [
+    "dhcp relay",
+    "dhcp snooping",
+    "mac-address static",
+    "arp static"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 70,
+   "stem": "项目范围管理过程如下所示，其正确的流程顺序是( )。①定义范围②核实范围③收集需求④控制范围⑤创建工作分解结构",
+   "options": [
+    "②④①③⑤",
+    "①②④③⑤",
+    "③⑤①②④",
+    "③①⑤②④"
+   ],
+   "answer": "D",
+   "why": ""
+  },
+  {
+   "n": 71,
+   "stem": "Network security is the protection of the underlying networkinginfrastructur (1) access, misuse,or theft. It involves creating a secureinfrastructure for device and applications to work in a (2) manner.Network security combines multiple defenses at the edge and in thenetwork. Each network security layer implements (4) controls.Authorized users gain access to network resources. A (3) is a networdevice that monitors incoming and outgoing network traffic and decideswhetherblock specific trffic based on a defined set of security rules. Avirtual (5) encrypts the connection from an endpoint to a network,often over the internet.remote-aceess VPN uses IPsee or Seeure Soekets Layer to aufhenticate thebetween device and network.",
+   "options": [
+    "unauthorized",
+    "authorized",
+    "normal",
+    "frequent"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 72,
+   "stem": "Network security is the protection of the underlying networkinginfrastructur (1) access, misuse,or theft. It involves creating a secureinfrastructure for device and applications to work in a (2) manner.Network security combines multiple defenses at the edge and in thenetwork. Each network security layer implements (4) controls.Authorized users gain access to network resources. A (3) is a networdevice that monitors incoming and outgoing network traffic and decideswhetherblock specific trffic based on a defined set of security rules. Avirtual (5) encrypts the connection from an endpoint to a network,often over the internet.remote-aceess VPN uses IPsee or Seeure Soekets Layer to aufhenticate thebetween device and network.",
+   "options": [
+    "economical",
+    "secure",
+    "fair",
+    "efficient"
+   ],
+   "answer": "B",
+   "why": ""
+  },
+  {
+   "n": 73,
+   "stem": "Network security is the protection of the underlying networkinginfrastructur (1) access, misuse,or theft. It involves creating a secureinfrastructure for device and applications to work in a (2) manner.Network security combines multiple defenses at the edge and in thenetwork. Each network security layer implements (4) controls.Authorized users gain access to network resources. A (3) is a networdevice that monitors incoming and outgoing network traffic and decideswhetherblock specific trffic based on a defined set of security rules. Avirtual (5) encrypts the connection from an endpoint to a network,often over the internet.remote-aceess VPN uses IPsee or Seeure Soekets Layer to aufhenticate thebetween device and network.",
+   "options": [
+    "computing",
+    "tanstation",
+    "policies",
+    "simulations"
+   ],
+   "answer": "C",
+   "why": ""
+  },
+  {
+   "n": 74,
+   "stem": "Network security is the protection of the underlying networkinginfrastructur (1) access, misuse,or theft. It involves creating a secureinfrastructure for device and applications to work in a (2) manner.Network security combines multiple defenses at the edge and in thenetwork. Each network security layer implements (4) controls.Authorized users gain access to network resources. A (3) is a networdevice that monitors incoming and outgoing network traffic and decideswhetherblock specific trffic based on a defined set of security rules. Avirtual (5) encrypts the connection from an endpoint to a network,often over the internet.remote-aceess VPN uses IPsee or Seeure Soekets Layer to aufhenticate thebetween device and network.",
+   "options": [
+    "firewall",
+    "router",
+    "gateway",
+    "switch"
+   ],
+   "answer": "A",
+   "why": ""
+  },
+  {
+   "n": 75,
+   "stem": "Network security is the protection of the underlying networkinginfrastructur (1) access, misuse,or theft. It involves creating a secureinfrastructure for device and applications to work in a (2) manner.Network security combines multiple defenses at the edge and in thenetwork. Each network security layer implements (4) controls.Authorized users gain access to network resources. A (3) is a networdevice that monitors incoming and outgoing network traffic and decideswhetherblock specific trffic based on a defined set of security rules. Avirtual (5) encrypts the connection from an endpoint to a network,often over the internet.remote-aceess VPN uses IPsee or Seeure Soekets Layer to aufhenticate thebetween device and network.",
+   "options": [
+    "public",
+    "private",
+    "personal",
+    "political"
+   ],
+   "answer": "B",
+   "why": ""
+  }
+ ]
+}

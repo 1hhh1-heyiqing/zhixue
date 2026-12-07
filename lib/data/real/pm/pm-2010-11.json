@@ -1,0 +1,60 @@
+{
+ "slug": "pm-2010-11",
+ "year": 2010,
+ "session": "下",
+ "title": "网络工程师（中级）2010 年下半年下午卷 · 真题 5 大题 75 分",
+ "source": "2010年下半年网络工程师下午真题（案例分析）.pdf",
+ "count": 5,
+ "cases": [
+  {
+   "n": 1,
+   "name": "案例一",
+   "stem": "试题一（共 15 分）\n阅读以下说明，回答问题 1 至问题 4，将解答填入答题纸对应的解答栏内。\n【说明】\n某企业网拓扑结构如图 1-1 所示。\n【问题 1】（4 分）\n企业根据网络需求购置了如下设备，其基本参数如表 1-1 所示。\n根据网络需求、拓扑图和设备参数类型，图 1-1 中设备 1 应选择类型为（1）的设备，设备 2 应选择类型为（2）的\n设备。\n【问题 2】（4 分）\n该网络采用核心层、汇聚层、接入层的三层架构，所有计算机都采用静态 ip 地址。为了防止恶意用户盗用 ip 地址，\n网管员可采用 （3） 的策略来防止 ip 地址盗用，该策略应在三层架构中的 （4） 层实施。\n企业架设 web 服务器对外进行公司及产品宣传，同时企业内部需架设数据库服务器存放商业机密数据，则 web 服务\n器应放置在图 1-1 中的区域 （5） ，数据库服务器应放置在区域 （6） 。\n【问题 3】（4 分）\n若网络管理员决定在企业内部增加 wlan 接入功能，无线路由器基本参数设置如图 1-2 所示。\n网络管理员决定在无线 ap 上开启 mac 地址过滤功能，若该 ap 的 mac 地址过滤表如图 1-3 所示，则下面说法正确的\n是 （7） 。\na．mac 地址为“00-oa-eb-00-07-5f”的主机可以访问 ap\nb．mac 地址为“00-oa-eb-00-07-8a”的主机可以使用 64 位 wep 密钥“1234567890”来访问 ap\nc．mac 地址为“00-oa-eb-00-07-8a”的主机可以使用 64 位 wep 密钥“0987654321”来访问 ap\nd．其它主机均可以访问本无线网络 ap\n若将 mac 地址过滤规则设为“允许列表中生效规则之外的 mac 地址访问本无线网络”，则下面说法正确的是 （8） 。\na．mac 地址为“00-oa-eb-00-07-5f”的主机可以访问 ap\nb．mac 地址为“00-oc-ec-00-08-5f”的主机可以访问 ap，不需要输入 wep 密码\nc．mac 地址为“00-oc-ec-00-08-5f”的主机可以访问 ap，需使用 64 位 wep 密码 “0123456789”\nd．mac 地址为“00-oa-eb-00-07-8a”的主机可以访问 ap，不需要输入 wep 密码\n【问题 4】（3 分）\n若 mac 地址过滤规则如图 1-4 所示，mac 地址为“00-oa-eb-00-07-5f”的主机能访问该 ap 吗？请说明原因。",
+   "figure": "/assets/figs/pm/pm-2010-11-c1.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 2,
+   "name": "案例二",
+   "stem": "试题二（共 15 分）\n阅读以下说明，回答问题 1 至问题 4,将解答填入答题纸对应的解答栏内。\n【说明】\n在 linux 操作系统中，tcp/ip 网络可通过若干文本文件及命令进行配置。\n【问题 1】（2 分）\n在 linux 操作系统下，可通过命令 （1） 获得如图 2-1 所示的网络配置参数。\n（1）备选答案：\na．netconf b．ifconf c．netconfig d．ifconfig\n【问题 2】（3 分）\n在 linux 操作系统下，可通过命令 （2） 显示路由信息。若主机所在网络的网关 ip 地址为 192.168.0.254,则可\n使用命令 （3） add default （4） 192.168.0.254 添加网关为默认路由。\n（2）备选答案：\na．netstat -nr b．is route c．ifconfig d．netconfig\n（3）备选答案：\na．route b．netstat c．ifconf d．ifconfig\n（4）备选答案：\na． gateway b．gw c．gate d．g\n【问题 3】（4 分）\n在 linux 系统中，dns 查询文件内容如下所示，该文件的默认存储位置为 （5） ，当用户做 dns 查询时，首选\ndns 服务器的 ip 地址为 （6） 。\nserach domain.test.cn\nnameserver 210.34.0.14\nnameserver 210.34.0.15\nnameserver 210.34.0.16\nnameserver 210.34.0.17\n（5）备选答案：\na．/etc/inet.conf b．/etc/resolv.conf\nc．/etc/inetd.conf d．/etc/net.conf\n（6）备选答案：\na．210.34.0.14 b．210.34.0.15\nc．210.34.0.16 d．210.34.0.17\n【问题 4】（6 分）\n文件/etc/sysconfig/network-scripts/eth0 用于存储网络配置信息，请根据图 2-1 填写下面的空缺信息，完成主\n机的配置。\ndevice=eth0\nhwaddr= （7）\nonboot=yes\nbootproto=none\nnetmask= （8）\nipaddr= （9）\ngateway= （10）\ntype=ethernet\n……",
+   "figure": "/assets/figs/pm/pm-2010-11-c2.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 3,
+   "name": "案例三",
+   "stem": "试题三（共 15 分）\n阅读以下说明，回答问题 1 至问题 5,将解答填入答题纸对应的解答栏内。\n【说明】\n某公司采用 windows server 2003 操作系统构建了一个企业网站，要求用户输入 https://www.test.com 访问该网\n站。该服务器同时又配置了 ftp 服务，域名为 ftp.test.com。在 iis6.0 安装完成后，网站的属性窗口“主目录”\n选项卡、“目录安全性”以及“网站”选项卡分别如图 3-1、图 3-2 和图 3-3 所示。\nweb 服务器安装完成后，需要在 dns 服务器中添加记录，为 web 服务器建立的正向搜索区域记录如图 3-4 所示。\n【问题 1】（2 分）\n为了让用户能够查看网站文件夹中的内容，在图 3-1 中应勾选 （1） 。\n【问题 2】（3 分）\n为了配置安全的 web 网站，在图 3-2 中需点击安全通信中的“服务器证书”按钮来获取服务器证书。获取服务器证\n书共有以下 4 个步骤，正确的排序为 （2） 。\na．生成证书请求文件\nb．在 iis 服务器上导入并安装证书\nc．从 ca 导出证书文件\nd．ca 颁发证书\n【问题 3】（2 分）\n默认情况下，图 3-3 中“ssl 端口”应填入 （3） 。\n【问题 4】（4 分）\n在图 3-4 中，“名称”栏中应输入 （4） 。\n（4）备选答案：\na．https.www b．www c．https d．index\n在如图 3-5 所示的下拉菜单中点击 （5） 可为 ftp.test.com 建立正向搜索区域记录。\n【问题 5】 该 dns 服务器配置的记录如图 3-6 所示。\n邮件交换器中优先级别最高的是 （6） ；\n（6） a．[10]mail.abc.com b．[8]mail.aaa.com\nc． [6]mail.test.com d．[2]mail2.test.com\n在客户端可以通过 （7） 来测试到 web 网站的连通性。\n（7） a．ping 62.35.216.12 b．ping 62.35.216.7\nc．ping mail.test.com d．ping ns7.test.com",
+   "figure": "/assets/figs/pm/pm-2010-11-c3.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 4,
+   "name": "案例四",
+   "stem": "试题四（共 15 分）\n阅读以下说明，回答问题 1 至问题 4,将解答填入答题纸对应的解答栏内。\n【说明】\n某企业在公司总部和分部之间采用两台 windows server 2003 服务器部署企业 ipsec vpn，将总部和分部的两个子\n网通过 internet 互联，如图 4-1 所示。\n【问题 1】（3 分）\n隧道技术是 vpn 的基本技术，隧道是由隧道协议形成的，常见隧道协议有 ipsec，pptp 和 l2tp，其中（1）和（2）\n属于第二层隧道协议，（3）属于第三层隧道协议。\n【问题 2】（3 分）\nipsec 安全体系结构包括 ah, esp 和 isa kmp/oakley 等协议。其中，（4）为 ip 包提供信息源验证和报文完整性验\n证，但不支持加密服务；（5）提供加密服务；（6）提供密钥管理服务。\n【问题 3】（6 分）\n设置 servera 和 serverb 之间通信的筛选器属性界面如图 4-2 所示，在 servera 的 ipsec 安全策略配置过程中，当\n源地址和目标地址均设置为“一个特定的 ip 子网”时，源子网 ip 地址应设为（7），目标子网 ip 地址应设为（8）。\n图 4-3 所示的隧道设置中的隧道终点 ip 地址应设为（9）。\n【问题 4】（3 分）\n在 servera 的 ipsec 安全策略配置过程中，servera 和 serverb-之间通信的 ipsec 筛选器“许可”属性设置为“协\n商安全”，并且安全措施为“加密并保持完整性”，如图 4-4 所示。根据上述安全策略填写图 4-5 中的空格，表示\n完整的 ipsec 数据包格式。\n（10）一（12）备选答案：\na．ah 头 b．esp 头 c．旧 ip 头 d．新 tcp 头\ne．ah 尾 f．esp 尾 g．旧 ip 尾 h．新 tcp 尾",
+   "figure": "/assets/figs/pm/pm-2010-11-c4.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  },
+  {
+   "n": 5,
+   "name": "案例五",
+   "stem": "试题五（共 15 分）\n阅读以下说明，回答问题 1 至问题 4,将解答填入答题纸对应的解答栏内。\n【说明】\n某单位的两个分支机构各有1台采用ipv6的主机，计划采用ipv6-over-ipv4 gre隧道技术实现两个分支机构的ipv6\n主机通信，其网络拓扑结构如图 5-1 所示。\n【问题 1】（2 分）\n使用 ipv6-over-ipv4 gre 隧道技术，可在 ipv4 的 gre 隧道上承载 im 数据报文。此时（1）作为乘客协议，（2）\n作为承载协议。\n【问题 2】（6 分）\n根据网络拓扑和需求说明，完成（或解释）路由器 r1 的配置。\nrouter(config)# ipv6 unicast-routing （3）\nrl(config)# interface serial 1/0\nr1(config-if)# （4） address （5） （6） （设置串口地址）\nr1(config-if)#no shutdown（开启串口）\nr1(config)#interface fastethemet0/0\nr1(config-if)# （7） address （8） （设置以太口地址）\nr1(config-if)#exit\n【问题 3】（6 分）\n根据网络拓扑和需求说明，解释路由器 r2 的 gre 隧道配置。\n……\nr2(config)#interface tunnel 0 （启用 tunnel 0 ）\nr2(config-if)#tunnel source sl/0 （9）\nr2(config-if)#tunnel destination 200.100.1.1 （10）\nr2(config-if)#ipv6 address 2000：2fcc：：2/64（为 tunnel 配置 ipv6 地址）\nr2(config-if)#tunnel mode gre ipv6 （11）\n【问题 4】（1 分）\nipv6 主机 pc1 的 ip 地址为 2000:2fcc::2/64,在这种配置环境下，其网关地址应为 （12） 。",
+   "figure": "/assets/figs/pm/pm-2010-11-c5.png",
+   "figure_kind": "原图",
+   "needs_figure": false,
+   "answer": "",
+   "why": ""
+  }
+ ]
+}
