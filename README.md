@@ -50,8 +50,17 @@
 
 ## 快速开始
 
+需要先装 [Node.js](https://nodejs.org) 24（最低 22.5，因为用到内置 `node:sqlite`）。
+
+最省事的方式是双击启动脚本，它会检查 Node 版本、首次运行时自动装依赖、再开浏览器：
+
+- Windows：双击 `启动系统.bat`
+- Linux / macOS：`./start.sh`
+
+手动跑也一样：
+
 ```bash
-git clone <this-repo> zhixue
+git clone https://github.com/1hhh1-heyiqing/zhixue.git zhixue
 cd zhixue
 npm install
 npm start
