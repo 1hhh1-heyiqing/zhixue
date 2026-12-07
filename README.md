@@ -33,7 +33,7 @@
 
 ## 技术栈
 
-- **运行时**：Node.js 22+（用到内置 `node:sqlite`），生产环境跑 Node 24
+- **运行时**：Node.js 24（线上实测；`engines` 要求 ≥ 22.5，因为用到内置 `node:sqlite`）
 - **Web**：Express 5，唯一的第三方依赖
 - **数据库**：SQLite（WAL 模式），`node:sqlite` 的 `DatabaseSync`
 - **页面**：服务端模板字符串直出，无前端框架、无打包、无 hydration
@@ -57,7 +57,13 @@ npm start
 - `admin / admin123`（管理员）
 - `student / student123`（学生）
 
-> 这两个是**本地开发用**的默认口令。线上部署请用环境变量 `SEED_ADMIN_PASSWORD` / `SEED_STUDENT_PASSWORD` 指定，或用 `var/rotate-password.js` 轮换后删掉默认值。
+> 这两个只是**本地开发**的默认口令，且只在数据库为空、第一次初始化时写入。线上部署请在首次启动前设好 `SEED_ADMIN_PASSWORD` / `SEED_STUDENT_PASSWORD`，或者启动后立刻轮换：
+>
+> ```bash
+> node tools/rotate-password.js admin student
+> ```
+>
+> 新口令只打印一次到终端，不落盘。演示入口 `/demo?t=<DEMO_TOKEN>` 不依赖任何口令。
 
 ## 自检
 
@@ -85,6 +91,7 @@ lib/
 views/               页面模板（pages.js / manage.js / layout.js）
 assets/              手写 CSS 与真题配图
 test/run.js          自检脚本
+tools/               真题解析脚本（PDF → JSON）与口令轮换
 deploy/              线上部署用的 systemd / nginx 配置
 ```
 
