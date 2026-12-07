@@ -102,7 +102,9 @@ async function main() {
     ok('乙同学列表里看不到', !(await B.req('GET', '/mybank')).text.includes('甲同学的私有库'));
     ok('乙同学直链访问被拒（403）', (await B.req('GET', '/bank?subject=' + bankId)).status === 403);
     ok('乙同学访问管理页被拒（403）', (await B.req('GET', '/mybank/' + bankId)).status === 403);
-    ok('管理员练习视角也看不到（私有只属于建者）', !(await admin.req('GET', '/bank')).text.includes('甲同学的私有库'));
+    // 管理员要能处理违规内容，所以可见范围是全部题库；学生之间才是完全隔离
+    ok('管理员练习视角能看到（可管理全部题库）', (await admin.req('GET', '/bank')).text.includes('甲同学的私有库'));
+    ok('管理员直链也能打开', (await admin.req('GET', '/bank?subject=' + bankId)).status === 200);
 
     console.log('\n[3] 加知识点与题目');
     r = await A.req('POST', '/mybank/' + bankId + '/topics', { name: '第一章 私有章', code: 'c1', weight: '10', parent: '' });
