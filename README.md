@@ -29,7 +29,9 @@
 | 学习报告 | 得分率趋势、知识点掌握度 | — |
 | 用户管理 | — | 封禁/解封/改角色/重置口令/删除 |
 
-权限模型：题目归属科目，科目有 `owner_id` 与 `visibility`（public / private）。**私有题库只有作者自己看得到，管理员也一样**——越权查不到，不是隐藏入口。
+权限模型：题目归属科目，科目有 `owner_id` 与 `visibility`（public / private）。公开题库所有人可见；私有题库**不会出现在别人的题库列表里**，也不在别人的练习入口里，学生之间互相隔离。管理员例外——后台可以查看与管理全部题库，这是为了能处理违规内容。
+
+私有题库的可见性判断集中在 `lib/access.js` 的 `canView` / `canEdit`，路由里一律走这两个函数，没有各页各写一套。
 
 ## 技术栈
 
@@ -37,7 +39,7 @@
 - **Web**：Express 5，唯一的第三方依赖
 - **数据库**：SQLite（WAL 模式），`node:sqlite` 的 `DatabaseSync`
 - **页面**：服务端模板字符串直出，无前端框架、无打包、无 hydration
-- **样式**：一份手写 CSS（约 600 行），全站靠 CSS 变量控制
+- **样式**：一份手写 CSS（486 行），全站靠 CSS 变量控制
 - **鉴权**：`crypto.scryptSync` + 每用户独立盐，HttpOnly Cookie 会话，7 天过期
 
 没有 React，没有 Tailwind，没有构建产物。`npm start` 就是全部。
@@ -52,7 +54,7 @@ npm start
 # → http://127.0.0.1:3081
 ```
 
-首次启动会自动建库、灌入示例科目（计算机网络 160 题）与网络工程师真题（需 `lib/data/real/` 下的解析产物），并创建两个账号：
+首次启动会自动建库：一个示例科目（计算机网络，33 题）、网络工程师题库（13 个知识点、160 道自编题），再灌入 `lib/data/real/` 下的真题解析产物（上午卷 16 份 1200 题、下午卷 27 份 118 例），并创建两个账号：
 
 - `admin / admin123`（管理员）
 - `student / student123`（学生）
@@ -90,14 +92,14 @@ lib/
   data/real/         真题解析产物（JSON）
 views/               页面模板（pages.js / manage.js / layout.js）
 assets/              手写 CSS 与真题配图
-test/run.js          自检脚本
+test/                自检脚本（run.js 跑规则与流程，access.js 跑权限隔离）
 tools/               真题解析脚本（PDF → JSON）与口令轮换
-deploy/              线上部署用的 systemd / nginx 配置
+deploy/              线上部署用的 systemd / nginx 配置与自检脚本
 ```
 
 ## 部署要点
 
-`deploy/` 下有三个文件：`setup-server.sh`（装 Node 24、建用户与 systemd 单元）、`nginx-zhixue.conf`（HTTPS 反代到 127.0.0.1:3081）、`zhixue-proxy.inc`。
+`deploy/` 下有四个文件：`setup-server.sh`（装 Node 24、建用户与 systemd 单元）、`nginx-zhixue.conf`（HTTPS 反代到 127.0.0.1:3081）、`zhixue-proxy.inc`（各个 location 里复用的反代头）、`postdeploy-check.sh`（上线后自检证书、权限与页面）。
 
 线上必须设的环境变量：
 
@@ -119,10 +121,11 @@ REGISTER_OFF=1         # 关闭自助注册（演示环境建议开）
 
 ## 已知限制
 
-- 下午卷案例分析的分值按每题统一 15 分计，部分年份真实卷面是 20/25 分不等，卷面总分与官方可能有出入
-- 少量 PDF 因原文选项是图片而未能入库，未做 OCR 补全
+- 下午卷案例分析的分值按每题统一 15 分计。部分年份真实卷面是 20/25 分不等，所以这些卷子的卷面总分（60）比官方（75）低，题目本身与答案不受影响
+- 上午卷已入库 16 份，另有部分年份因原文选项是图片、没有文本层而未能入库，未做 OCR 补全
+- 真题配图是原 PDF 的裁切图，个别年份整页图偏大
 - 真题来自网络公开资源，仅用于学习；版权归原作者
 
 ## 许可
 
-MIT
+代码以 MIT 许可发布（见 [LICENSE](LICENSE)）。`lib/data/real/` 下的真题题目、`assets/figs/` 下的真题配图版权归原出题方，不在 MIT 覆盖范围内，仅作学习用途。
