@@ -40,6 +40,14 @@
 
 判断集中在 `lib/access.js` 的 `canView` / `canEdit` / `listVisibleSubjects`，路由里一律走这几个函数，没有各页各写一套。这条边界有测试锁住：`test/access.js` 里同时断言「乙同学读不到也写不进」与「管理员能打开能管理」。
 
+### AI 错题讲解（可选）
+
+配了 `XAI_API_KEY` 后，错题本里每道题会多一个「让 Grok 讲讲」按钮，点一下由服务端调 xAI 生成针对性讲解，结果写进 `question_explanations` 表，同一道题只请求一次。**没配 key 时按钮不渲染、路由直接 404**，功能对使用者完全隐形。
+
+调用相关：单用户每天 30 次、全站每分钟 10 次，超限返回错题本页附提示；密钥只从环境变量读，失败日志里也会把它涂掉。
+
+这部分代码（`lib/explain.js`、`test/explain.js` 与对应的路由、模板改动）由 **Grok Build** 编写，维护者负责 review、补测试与集成。
+
 ## 技术栈
 
 - **运行时**：Node.js 24（线上实测；`engines` 要求 ≥ 22.5，因为用到内置 `node:sqlite`）
@@ -123,6 +131,7 @@ deploy/              线上部署用的 systemd / nginx 配置与自检脚本
 COOKIE_SECURE=1        # Cookie 加 Secure，只在 https 下回传
 DEMO_TOKEN=<随机串>     # 演示直登令牌，不设则 /demo 返回 404
 REGISTER_OFF=1         # 关闭自助注册（演示环境建议开）
+XAI_API_KEY=<可选>      # 配了才会出现「让 Grok 讲讲」，不配则整块功能隐形
 ```
 
 演示环境想让学习台一进去就有内容，可以给演示账号灌一批真实作答记录（走系统自己的判分与记忆曲线，不是手写假数据，可重复执行）：

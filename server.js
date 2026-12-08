@@ -12,6 +12,7 @@
  *   /attempt/:id/submit            交卷判分（PRG 重定向到成绩单）
  *   /result/:attemptId             成绩单与逐题解析
  *   /wrongbook /review /report     错题本、复习计划、学习报告
+ *   /wrongbook/:qid/explain        错题讲解（未配置 XAI_API_KEY 时整段 404）
  *   /admin/**                      管理后台（题库、知识点、组卷）
  */
 
@@ -29,6 +30,7 @@ const bankNE = require('./lib/bank_ne');
 const bankReal = require('./lib/bank_ne_real');
 const bankRealPm = require('./lib/bank_ne_pm_real');
 const sec = require('./lib/security');
+const explain = require('./lib/explain');
 const V = require('./views/pages');
 const M = require('./views/manage');
 const L = require('./views/layout');
@@ -74,6 +76,9 @@ const loginLimiter = sec.createLimiter({ max: 10, windowMs: 10 * 60_000, blockMs
 const userLimiter = sec.createLimiter({ max: 20, windowMs: 60 * 60_000, blockMs: 30 * 60_000 });
 // 注册：单 IP 每小时 5 个账号
 const regLimiter = sec.createLimiter({ max: 5, windowMs: 60 * 60_000, blockMs: 60 * 60_000 });
+// 错题讲解：单用户滚动 24 小时 30 次，全站每分钟 10 次。只在真正去调接口时计数。
+const explainUserLimiter = sec.createLimiter({ max: 30, windowMs: 24 * 60 * 60_000, blockMs: 60 * 60_000 });
+const explainSiteLimiter = sec.createLimiter({ max: 10, windowMs: 60_000, blockMs: 60_000 });
 
 app.use((req, res, next) => {
   if (req.path === '/healthz' || req.path.startsWith('/assets/')) return next();
@@ -410,23 +415,92 @@ app.get('/result/:id', auth.requireUser, (req, res) => {
 
 // ─────────────────────────── 错题本 ───────────────────────────
 
-app.get('/wrongbook', auth.requireUser, (req, res) => {
-  const rows = db.prepare(
+function loadWrongbook(userId) {
+  return db.prepare(
     `SELECT w.question_id, w.times, w.last_wrong_at, q.stem, q.type, q.answer, q.analysis, q.figure,
-            t.name AS topic_name
+            t.name AS topic_name, e.body AS explanation
        FROM wrong_book w
        JOIN questions q ON q.id = w.question_id
        JOIN topics t ON t.id = q.topic_id
+       LEFT JOIN question_explanations e ON e.question_id = w.question_id
       WHERE w.user_id = ? AND w.mastered = 0
       ORDER BY w.times DESC, w.last_wrong_at DESC`
-  ).all(req.user.id);
-  res.send(V.wrongbookPage({ user: req.user, rows }));
+  ).all(userId);
+}
+
+function flashText(v) {
+  if (Array.isArray(v)) return String(v[0] || '');
+  return String(v || '');
+}
+
+app.get('/wrongbook', auth.requireUser, (req, res) => {
+  res.send(V.wrongbookPage({
+    user: req.user,
+    rows: loadWrongbook(req.user.id),
+    explainOn: explain.enabled(),
+    msg: flashText(req.query.msg),
+    err: flashText(req.query.err)
+  }));
 });
 
 app.post('/wrongbook/:qid/mastered', auth.requireUser, (req, res) => {
   db.prepare('UPDATE wrong_book SET mastered = 1 WHERE user_id = ? AND question_id = ?')
     .run(req.user.id, toInt(req.params.qid, 0));
   res.redirect(303, '/wrongbook');
+});
+
+/** 超限时直接把错题本连同说明返回，不进 500 报错页 */
+function explainLimited(req, res, retryAfter, message) {
+  res.setHeader('Retry-After', String(retryAfter || 60));
+  res.status(429).send(V.wrongbookPage({
+    user: req.user,
+    rows: loadWrongbook(req.user.id),
+    explainOn: true,
+    err: message
+  }));
+}
+
+app.post('/wrongbook/:qid/explain', (req, res, next) => {
+  if (!explain.enabled()) return res.status(404).type('text/plain').send('页面不存在');
+  next();
+}, auth.requireUser, async (req, res) => {
+  const qid = toInt(req.params.qid, 0);
+  const row = db.prepare(
+    `SELECT q.id, q.stem, q.options, q.answer
+       FROM wrong_book w
+       JOIN questions q ON q.id = w.question_id
+      WHERE w.user_id = ? AND w.question_id = ? AND w.mastered = 0`
+  ).get(req.user.id, qid);
+  if (!row) return res.status(404).type('text/plain').send('页面不存在');
+
+  if (explain.getCached(db, qid)) return res.redirect(303, '/wrongbook');
+
+  const byUser = explainUserLimiter.hit('u:' + req.user.id);
+  if (!byUser.ok) {
+    return explainLimited(req, res, byUser.retryAfter, '今天的讲解次数已经用完（每天最多 30 次），请明天再试');
+  }
+  const bySite = explainSiteLimiter.hit('site');
+  if (!bySite.ok) {
+    return explainLimited(req, res, bySite.retryAfter, '讲解请求有点集中，请稍后再试');
+  }
+
+  const replyRow = db.prepare(
+    `SELECT a.reply FROM answers a
+       JOIN attempts t ON t.id = a.attempt_id
+      WHERE t.user_id = ? AND a.question_id = ?
+      ORDER BY a.correct ASC, COALESCE(t.submitted_at, t.started_at) DESC, a.id DESC
+      LIMIT 1`
+  ).get(req.user.id, qid);
+
+  const result = await explain.generate({
+    stem: row.stem,
+    options: row.options,
+    answer: row.answer,
+    reply: replyRow ? replyRow.reply : '[]'
+  });
+  if (!result.ok) return back(res, '/wrongbook', '', '讲解暂时没有生成，请稍后再试');
+  explain.saveCached(db, qid, result.body, result.model);
+  return back(res, '/wrongbook', '讲解已生成');
 });
 
 // ─────────────────────────── 复习计划 ───────────────────────────

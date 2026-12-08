@@ -109,7 +109,12 @@ async function req(cookies, method, url, form) {
 function startServer() {
   const child = spawn(process.execPath, ['server.js'], {
     cwd: ROOT,
-    env: Object.assign({}, process.env, { ZHIXUE_DB: TMP_DB, PORT: String(PORT), LIMIT_OFF: '1' }),
+    env: Object.assign({}, process.env, {
+      ZHIXUE_DB: TMP_DB,
+      PORT: String(PORT),
+      LIMIT_OFF: '1',
+      XAI_API_KEY: ''
+    }),
     stdio: ['ignore', 'pipe', 'pipe']
   });
   const out = [];
@@ -203,6 +208,9 @@ async function waitReady(child, ms) {
 
     r = await req(student, 'GET', '/wrongbook');
     ok('错题本可访问', r.status === 200 && r.text.includes('错题本'));
+    ok('未配置密钥时不渲染讲解按钮', !r.text.includes('让 Grok 讲讲'));
+    const explainPost = await req(student, 'POST', '/wrongbook/1/explain', {});
+    ok('未配置密钥时讲解接口返回 404', explainPost.status === 404, explainPost.status);
     r = await req(student, 'GET', '/review');
     ok('复习计划可访问', r.status === 200 && r.text.includes('复习计划'));
     ok('复习计划里有知识点排期', r.text.includes('后续安排'));

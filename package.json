@@ -8,7 +8,7 @@
   "scripts": {
     "start": "node server.js",
     "seed": "node lib/seed.js",
-    "check": "node test/run.js && node test/access.js"
+    "check": "node test/explain.js && node test/run.js && node test/access.js"
   },
   "engines": {
     "node": ">=22.5.0"

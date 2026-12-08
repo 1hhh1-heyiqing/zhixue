@@ -404,8 +404,20 @@ function resultPage({ user, attempt, paper, items, replies }) {
 
 // ─────────────────────────── 错题本 ───────────────────────────
 
-function wrongbookPage({ user, rows }) {
-  const list = rows.map((r, i) => `<div class="judge bad">
+function wrongbookPage({ user, rows, explainOn, msg, err }) {
+  const list = rows.map((r, i) => {
+    const ask = explainOn && !r.explanation
+      ? `<form method="post" action="/wrongbook/${r.question_id}/explain" style="margin:0">
+          <button class="btn small" type="submit">让 Grok 讲讲</button>
+        </form>`
+      : '';
+    const explained = explainOn && r.explanation
+      ? `<div class="card" style="margin-top:10px">
+          <div class="small muted">Grok 讲解</div>
+          <div class="small" style="margin-top:6px;white-space:pre-wrap">${esc(r.explanation)}</div>
+        </div>`
+      : '';
+    return `<div class="judge bad">
       <div class="row">
         <b>${i + 1}.</b>
         <span class="tag">${TYPE_LABEL[r.type] || r.type}</span>
@@ -417,12 +429,19 @@ function wrongbookPage({ user, rows }) {
       ${figureBlock(r)}
       <div class="small">正确答案：<b>${esc((JSON.parse(r.answer || '[]') || []).join(' / '))}</b></div>
       ${r.analysis ? `<div class="small muted" style="margin-top:6px">解析：${esc(r.analysis)}</div>` : ''}
-      <form method="post" action="/wrongbook/${r.question_id}/mastered" style="margin-top:8px">
-        <button class="btn small" type="submit">标记为已掌握</button>
-      </form>
-    </div>`).join('');
+      <div class="row" style="margin-top:8px">
+        <form method="post" action="/wrongbook/${r.question_id}/mastered" style="margin:0">
+          <button class="btn small" type="submit">标记为已掌握</button>
+        </form>
+        ${ask}
+      </div>
+      ${explained}
+    </div>`;
+  }).join('');
   const body = `
   <h1>错题本</h1>
+  ${alertBox(err, 'error')}
+  ${alertBox(msg, 'ok')}
   <p class="muted">同一道题反复错会累加次数；再次答对或手动标记后移出列表。</p>
   ${rows.length ? list : '<div class="card muted">错题本是空的。去 <a href="/papers">做张卷子</a> 吧。</div>'}`;
   return layout({ title: '错题本', user, active: '/wrongbook', body });
