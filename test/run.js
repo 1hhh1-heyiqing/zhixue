@@ -217,6 +217,49 @@ async function waitReady(child, ms) {
     r = await req(student, 'GET', '/report');
     ok('学习报告可访问', r.status === 200 && r.text.includes('知识点掌握情况'));
 
+    // 题库搜索 / 题型筛选 / 分页
+    r = await req(student, 'GET', '/bank?subject=1&q=' + encodeURIComponent('TCP'));
+    ok('题库关键词搜索可用', r.status === 200 && r.text.includes('共 '), r.status);
+    r = await req(student, 'GET', '/bank?subject=1&type=single');
+    ok('题库按题型筛选可用', r.status === 200 && r.text.includes('全部题型'));
+    r = await req(student, 'GET', '/bank?subject=1&page=999');
+    ok('题库页码越界不报错', r.status === 200);
+
+    // 试卷筛选
+    r = await req(student, 'GET', '/papers?subject=1&kind=am');
+    ok('试卷按场次筛选可用', r.status === 200);
+    r = await req(student, 'GET', '/papers?subject=1&q=' + encodeURIComponent('不存在的标题'));
+    ok('试卷标题无结果给空状态', r.status === 200 && r.text.includes('该科目暂无试卷'));
+
+    // 错题重练：先保证错题本里有一条待攻克记录（前面的卷子可能全答对了）
+    const stuRow = db.prepare('SELECT id FROM users WHERE username = ?').get('student');
+    const anyQ = db.prepare(
+      'SELECT q.id FROM questions q JOIN topics t ON t.id = q.topic_id WHERE t.subject_id = 1 LIMIT 1'
+    ).get();
+    db.prepare(
+      'INSERT INTO wrong_book (user_id, question_id, times, last_wrong_at, mastered) VALUES (?, ?, 2, ?, 0) ' +
+      'ON CONFLICT(user_id, question_id) DO UPDATE SET mastered = 0'
+    ).run(stuRow.id, anyQ.id, Date.now());
+    r = await req(student, 'POST', '/wrongbook/redo', {});
+    ok('错题重练生成练习卷并跳答题页', r.status === 303 && /\/attempt\/\d+/.test(r.location || ''), r.status + ' ' + (r.location || ''));
+    const redoPaper = db.prepare("SELECT * FROM papers WHERE title LIKE '错题重练%' ORDER BY id DESC LIMIT 1").get();
+    ok('错题重练卷带 wrongbook 标记', !!redoPaper && /wrongbook/.test(redoPaper.config || ''));
+    r = await req(student, 'GET', '/papers?subject=1');
+    ok('错题重练卷不出现在试卷列表', r.status === 200 && !r.text.includes('错题重练'));
+
+    // 个人设置
+    r = await req(student, 'GET', '/me');
+    ok('个人设置页可访问', r.status === 200 && r.text.includes('修改口令'));
+    r = await req(student, 'POST', '/me/profile', { nick: '新昵称', goal: '新目标' });
+    const me = db.prepare('SELECT nick, goal FROM users WHERE username = ?').get('student');
+    ok('资料已保存', r.status === 303 && me.nick === '新昵称' && me.goal === '新目标');
+    r = await req(student, 'POST', '/me/password', { current: 'wrong-pass', password: 'whatever123' });
+    ok('当前口令不对时拒绝改口令', /err=/.test(r.location || ''), r.location);
+    r = await req(student, 'POST', '/me/password', { current: 'student123', password: 'student456' });
+    ok('改口令成功', r.status === 303 && /msg=/.test(r.location || ''), r.location);
+    r = await req(null, 'POST', '/login', { username: 'student', password: 'student456' });
+    ok('新口令可以登录', r.status === 303, r.status);
+
     r = await req(student, 'GET', '/admin');
     ok('学生访问后台被拒（403）', r.status === 403, r.status);
 

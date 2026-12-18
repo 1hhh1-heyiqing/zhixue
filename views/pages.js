@@ -196,7 +196,7 @@ function dashboardPage({ user, stat, due, recent, papers, doing }) {
 
 // ─────────────────────────── 题库浏览 ───────────────────────────
 
-function bankPage({ user, subjects, subject, tree, questions, statsByTopic }) {
+function bankPage({ user, subjects, subject, tree, questions, statsByTopic, topicId = 0, kw = '', type = '', total = 0, page = 1, pages = 1 }) {
   const subNav = subjects.map((s) => `
     <a class="btn small ${subject && s.id === subject.id ? 'primary' : ''}" href="/bank?subject=${s.id}">${esc(s.name)}</a>`).join('');
   const byParent = {};
@@ -218,6 +218,24 @@ function bankPage({ user, subjects, subject, tree, questions, statsByTopic }) {
     </div>`;
   }).join('');
 
+  // 筛选/分页链接统一从这里拼，避免各处漏参数
+  const link = (extra = {}) => {
+    const p = new URLSearchParams();
+    p.set('subject', subject.id);
+    if (topicId) p.set('topic', topicId);
+    if (kw) p.set('q', kw);
+    if (type) p.set('type', type);
+    for (const [k, v] of Object.entries(extra)) {
+      if (v === '' || v == null) p.delete(k); else p.set(k, v);
+    }
+    return '/bank?' + p.toString();
+  };
+  const TYPE_CHIPS = [['', '全部题型'], ['single', '单选'], ['multi', '多选'], ['judge', '判断'], ['fill', '填空'], ['short', '简答']];
+  const typeChips = TYPE_CHIPS.map(([k, label]) =>
+    `<a class="chip ${type === k ? 'on' : ''}" href="${esc(link({ type: k, page: '' }))}">${label}</a>`).join('');
+  const curTopic = tree.find((t) => Number(t.id) === Number(topicId));
+  const filtered = Boolean(kw || type || topicId);
+
   const rows = questions.map((q) => `<tr>
       <td style="width:64px"><span class="tag">${TYPE_LABEL[q.type] || q.type}</span></td>
       <td>${esc(q.stem).slice(0, 120)}${q.stem.length > 120 ? '…' : ''}
@@ -227,10 +245,26 @@ function bankPage({ user, subjects, subject, tree, questions, statsByTopic }) {
       <td style="width:80px" class="small muted">${stars(q.difficulty)}</td>
     </tr>`).join('');
 
+  const pager = pages > 1 ? `<div class="row" style="justify-content:center;gap:8px;margin-top:14px">
+      ${page > 1 ? `<a class="btn small" href="${esc(link({ page: page - 1 }))}">上一页</a>` : ''}
+      <span class="small muted">第 ${page} / ${pages} 页</span>
+      ${page < pages ? `<a class="btn small" href="${esc(link({ page: page + 1 }))}">下一页</a>` : ''}
+    </div>` : '';
+
   const body = `
   <h1>题库</h1>
   <div class="row" style="margin-bottom:16px">${subNav}</div>
   ${subject ? `
+    <div class="chips" style="margin-bottom:10px">${typeChips}</div>
+    <form class="row" method="get" action="/bank" style="gap:8px;margin-bottom:14px;flex-wrap:wrap">
+      <input type="hidden" name="subject" value="${subject.id}">
+      ${topicId ? `<input type="hidden" name="topic" value="${topicId}">` : ''}
+      ${type ? `<input type="hidden" name="type" value="${esc(type)}">` : ''}
+      <input type="text" name="q" value="${esc(kw)}" placeholder="搜题干或解析里的关键词" style="max-width:280px">
+      <button class="btn small primary" type="submit">搜索</button>
+      ${filtered ? `<a class="btn small" href="/bank?subject=${subject.id}">清除筛选</a>` : ''}
+      <span class="small muted">共 ${total} 题${curTopic ? ' · 当前知识点：' + esc(curTopic.name) : ''}</span>
+    </form>
     <div class="grid g2">
       <div>
         <h2>知识点结构</h2>
@@ -239,7 +273,8 @@ function bankPage({ user, subjects, subject, tree, questions, statsByTopic }) {
       <div>
         <h2>题目预览</h2>
         ${questions.length ? `<div class="card"><table><tbody>${rows}</tbody></table>
-          <p class="small muted" style="margin-top:10px">题目正答不在此处展示，做完卷子在成绩单里看解析。</p></div>`
+          <p class="small muted" style="margin-top:10px">题目正答不在此处展示，做完卷子在成绩单里看解析。</p>
+          ${pager}</div>`
           : '<div class="card muted">该范围下暂无题目。</div>'}
       </div>
     </div>` : '<div class="card muted">请选择一个科目。</div>'}`;
@@ -256,7 +291,7 @@ function figureBlock(q) {
       <figcaption>题目配图</figcaption></figure>`;
 }
 
-function papersPage({ user, subjects, subject, papers }) {
+function papersPage({ user, subjects, subject, papers, kind = '', kw = '' }) {
   const subNav = subjects.map((s) => `
     <a class="btn small ${subject && s.id === subject.id ? 'primary' : ''}" href="/papers?subject=${s.id}">${esc(s.name)}</a>`).join('');
   // 上下午分场：标题里带「上午」/「下午」的自动归场，其余进「其他试卷」
@@ -266,6 +301,19 @@ function papersPage({ user, subjects, subject, papers }) {
     { key: 'pm', name: '下午卷', tip: '案例分析必做题，满分 75 分，填空题自动判分、分析题人工批改' },
     { key: 'other', name: '其他试卷', tip: '自动组卷或手工组卷的练习卷' }
   ];
+  const link = (extra = {}) => {
+    const p = new URLSearchParams();
+    if (subject) p.set('subject', subject.id);
+    if (kind) p.set('kind', kind);
+    if (kw) p.set('q', kw);
+    for (const [k, v] of Object.entries(extra)) {
+      if (v === '' || v == null) p.delete(k); else p.set(k, v);
+    }
+    return '/papers?' + p.toString();
+  };
+  const KIND_CHIPS = [['', '全部'], ['am', '上午卷'], ['pm', '下午卷'], ['other', '自编/其他']];
+  const kindChips = KIND_CHIPS.map(([k, label]) =>
+    `<a class="chip ${kind === k ? 'on' : ''}" href="${esc(link({ kind: k }))}">${label}</a>`).join('');
   const tableOf = (list) => {
     const rows = list.map((p) => `<tr>
       <td><b>${esc(p.title)}</b><div class="small muted">${esc(p.subject_name || '')}</div></td>
@@ -291,6 +339,15 @@ function papersPage({ user, subjects, subject, papers }) {
   const body = `
   <h1>试卷</h1>
   <div class="row" style="margin-bottom:16px">${subNav}</div>
+  <div class="chips" style="margin-bottom:10px">${kindChips}</div>
+  <form class="row" method="get" action="/papers" style="gap:8px;margin-bottom:16px;flex-wrap:wrap">
+    ${subject ? `<input type="hidden" name="subject" value="${subject.id}">` : ''}
+    ${kind ? `<input type="hidden" name="kind" value="${esc(kind)}">` : ''}
+    <input type="text" name="q" value="${esc(kw)}" placeholder="搜试卷标题" style="max-width:260px">
+    <button class="btn small primary" type="submit">搜索</button>
+    ${(kw || kind) ? `<a class="btn small" href="/papers${subject ? '?subject=' + subject.id : ''}">清除筛选</a>` : ''}
+    <span class="small muted">共 ${papers.length} 份</span>
+  </form>
   ${sections || '<div class="card empty">该科目暂无试卷，去 <a href="/bank">题库</a> 或 <a href="/mybank">我的题库</a> 组一张。</div>'}
   <p class="small muted">开始作答会记录开始时间；中断后可回到同一张卷子继续（未交卷的记录会保留）。</p>`;
   return layout({ title: '试卷', user, active: '/papers', body });
@@ -443,8 +500,48 @@ function wrongbookPage({ user, rows, explainOn, msg, err }) {
   ${alertBox(err, 'error')}
   ${alertBox(msg, 'ok')}
   <p class="muted">同一道题反复错会累加次数；再次答对或手动标记后移出列表。</p>
-  ${rows.length ? list : '<div class="card muted">错题本是空的。去 <a href="/papers">做张卷子</a> 吧。</div>'}`;
+  ${rows.length ? `<form method="post" action="/wrongbook/redo" style="margin-bottom:14px">
+      <button class="btn primary" type="submit">错题重练（最多 20 题）</button>
+      <span class="small muted" style="margin-left:8px">按出错次数挑题，生成一张临时练习卷</span>
+    </form>
+    ${list}` : '<div class="card muted">错题本是空的。去 <a href="/papers">做张卷子</a> 吧。</div>'}`;
   return layout({ title: '错题本', user, active: '/wrongbook', body });
+}
+
+// ─────────────────────────── 个人设置 ───────────────────────────
+
+function mePage({ user, msg, err }) {
+  const body = `
+  <h1>个人设置</h1>
+  ${alertBox(err, 'error')}
+  ${alertBox(msg, 'ok')}
+  <div class="card">
+    <h2>基本资料</h2>
+    <p class="small muted">登录账号 <b>${esc(user.username || '')}</b>${user.role === 'admin' ? ' · 管理员' : ''}</p>
+    <form method="post" action="/me/profile">
+      <label class="field"><span>显示昵称</span>
+        <input type="text" name="nick" value="${esc(user.nick || '')}" maxlength="20" required>
+      </label>
+      <label class="field"><span>学习目标（会显示在学习台与学习报告）</span>
+        <input type="text" name="goal" value="${esc(user.goal || '')}" maxlength="120" placeholder="例：本月把网络层刷到 80 分">
+      </label>
+      <button class="btn primary" type="submit">保存资料</button>
+    </form>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <h2>修改口令</h2>
+    <p class="small muted">改完后其他设备上的登录会失效，需要重新登录。</p>
+    <form method="post" action="/me/password">
+      <label class="field"><span>当前口令</span>
+        <input type="password" name="current" autocomplete="current-password" required>
+      </label>
+      <label class="field"><span>新口令（至少 6 位）</span>
+        <input type="password" name="password" autocomplete="new-password" required>
+      </label>
+      <button class="btn" type="submit">修改口令</button>
+    </form>
+  </div>`;
+  return layout({ title: '个人设置', user, active: '/me', body });
 }
 
 // ─────────────────────────── 复习计划 ───────────────────────────
@@ -662,6 +759,6 @@ function questionFormPage({ user, q, topics, error }) {
 
 module.exports = {
   loginPage, registerPage, dashboardPage, bankPage, papersPage,
-  attemptPage, resultPage, wrongbookPage, reviewPage, reportPage,
+  attemptPage, resultPage, wrongbookPage, reviewPage, reportPage, mePage,
   adminPage, questionFormPage, LETTERS
 };

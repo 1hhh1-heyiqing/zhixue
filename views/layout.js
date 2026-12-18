@@ -83,6 +83,7 @@ function layout({ title, user, active, body }) {
   <div class="nav-links">${navLinks}${adminLink}</div>
   <div class="nav-user">
     ${user ? `<span class="who">${esc(user.nick)}${user.role === 'admin' ? '<span class="tag brand">管理员</span>' : ''}</span>
+    <a class="btn small ghost" href="/me">设置</a>
     <form method="post" action="/logout" style="margin:0"><button class="btn small ghost" type="submit">退出</button></form>`
     : `<a class="btn small" href="/login">登录</a>`}
   </div>

@@ -246,6 +246,34 @@ app.post('/logout', (req, res) => {
   res.redirect(303, '/login');
 });
 
+// ─────────────────────────── 个人设置 ───────────────────────────
+
+app.get('/me', auth.requireUser, (req, res) => {
+  res.send(V.mePage({ user: req.user, msg: req.query.msg, err: req.query.err }));
+});
+
+app.post('/me/profile', auth.requireUser, (req, res) => {
+  const nick = String(req.body.nick || '').trim().slice(0, 20);
+  const goal = String(req.body.goal || '').trim().slice(0, 120);
+  if (!nick) return back(res, '/me', '', '昵称不能为空');
+  db.prepare('UPDATE users SET nick = ?, goal = ? WHERE id = ?').run(nick, goal, req.user.id);
+  back(res, '/me', '资料已保存');
+});
+
+app.post('/me/password', auth.requireUser, (req, res) => {
+  const current = String(req.body.current || '');
+  const next = String(req.body.password || '');
+  const row = db.prepare('SELECT pass_hash, pass_salt FROM users WHERE id = ?').get(req.user.id);
+  if (!row || !auth.verifyPassword(current, row.pass_salt, row.pass_hash)) {
+    return back(res, '/me', '', '当前口令不正确');
+  }
+  if (next.length < 6) return back(res, '/me', '', '新口令至少 6 位');
+  auth.changePassword(req.user.id, next);
+  // 其他设备上的旧会话一并作废，当前这次保留
+  db.prepare('DELETE FROM sessions WHERE user_id = ? AND sid <> ?').run(req.user.id, req.sid || '');
+  back(res, '/me', '口令已修改，其他设备需要重新登录');
+});
+
 // ─────────────────────────── 学习台 ───────────────────────────
 
 app.get('/dashboard', auth.requireUser, (req, res) => {
@@ -263,6 +291,7 @@ app.get('/dashboard', auth.requireUser, (req, res) => {
     return db.prepare(
       `SELECT p.*, s.name AS subject_name FROM papers p JOIN subjects s ON s.id = p.subject_id
         WHERE p.subject_id IN (${placeholders(ids.length)})
+          AND p.config NOT LIKE '%"kind":"wrongbook"%'
         ORDER BY p.created_at DESC LIMIT 4`
     ).all(...ids);
   })();
@@ -307,21 +336,40 @@ app.get('/bank', auth.requireUser, (req, res) => {
   for (const c of counts) statsByTopic[c.topic_id] = { n: Number(c.n) };
 
   const topicId = toInt(req.query.topic, 0);
-  let questions;
+  // 关键词 + 题型筛选 + 分页：题目多了以后 60 条封顶看不全
+  const kw = String(req.query.q || '').trim().slice(0, 50);
+  const TYPES = ['single', 'multi', 'judge', 'fill', 'short'];
+  const type = TYPES.includes(String(req.query.type || '')) ? String(req.query.type) : '';
+  const where = ['t.subject_id = ?'];
+  const args = [subject.id];
   if (topicId) {
     const ids = [topicId, ...tree.filter((t) => t.parent_id === topicId).map((t) => t.id)];
-    const ph = ids.map(() => '?').join(',');
-    questions = db.prepare(
-      `SELECT q.*, t.name AS topic_name FROM questions q JOIN topics t ON t.id = q.topic_id
-        WHERE q.topic_id IN (${ph}) ORDER BY q.type, q.difficulty LIMIT 60`
-    ).all(...ids);
-  } else {
-    questions = db.prepare(
-      `SELECT q.*, t.name AS topic_name FROM questions q JOIN topics t ON t.id = q.topic_id
-        WHERE t.subject_id = ? ORDER BY q.type, q.difficulty LIMIT 60`
-    ).all(subject.id);
+    where.push(`q.topic_id IN (${ids.map(() => '?').join(',')})`);
+    args.push(...ids);
   }
-  res.send(V.bankPage({ user: req.user, subjects, subject, tree, questions, statsByTopic }));
+  if (kw) {
+    where.push('(q.stem LIKE ? OR q.analysis LIKE ?)');
+    args.push(`%${kw}%`, `%${kw}%`);
+  }
+  if (type) {
+    where.push('q.type = ?');
+    args.push(type);
+  }
+  const whereSql = where.join(' AND ');
+  const total = Number(db.prepare(
+    `SELECT COUNT(*) AS n FROM questions q JOIN topics t ON t.id = q.topic_id WHERE ${whereSql}`
+  ).get(...args).n);
+  const PAGE_SIZE = 20;
+  const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+  const page = Math.min(Math.max(1, toInt(req.query.page, 1)), pages);
+  const questions = db.prepare(
+    `SELECT q.*, t.name AS topic_name FROM questions q JOIN topics t ON t.id = q.topic_id
+      WHERE ${whereSql} ORDER BY q.type, q.difficulty, q.id LIMIT ? OFFSET ?`
+  ).all(...args, PAGE_SIZE, (page - 1) * PAGE_SIZE);
+  res.send(V.bankPage({
+    user: req.user, subjects, subject, tree, questions, statsByTopic,
+    topicId, kw, type, total, page, pages
+  }));
 });
 
 // ─────────────────────────── 试卷 ───────────────────────────
@@ -338,13 +386,21 @@ app.get('/papers', auth.requireUser, (req, res) => {
     }));
   }
   const subject = subjects.find((s) => Number(s.id) === wanted) || pickDefaultSubject(subjects);
-  const list = subject
+  const kind = ['am', 'pm', 'other'].includes(String(req.query.kind || '')) ? String(req.query.kind) : '';
+  const pkw = String(req.query.q || '').trim().slice(0, 50);
+  let list = subject
     ? db.prepare(
       `SELECT p.*, s.name AS subject_name FROM papers p JOIN subjects s ON s.id = p.subject_id
-        WHERE p.subject_id = ? ORDER BY p.created_at DESC`
+        WHERE p.subject_id = ? AND p.config NOT LIKE '%"kind":"wrongbook"%'
+        ORDER BY p.created_at DESC`
     ).all(subject.id)
     : [];
-  res.send(V.papersPage({ user: req.user, subjects, subject, papers: list }));
+  if (kind) {
+    const groupOf = (p) => (/上午/.test(p.title) ? 'am' : /下午/.test(p.title) ? 'pm' : 'other');
+    list = list.filter((p) => groupOf(p) === kind);
+  }
+  if (pkw) list = list.filter((p) => String(p.title).includes(pkw));
+  res.send(V.papersPage({ user: req.user, subjects, subject, papers: list, kind, kw: pkw }));
 });
 
 /** 开卷：建（或复用）一次作答记录后跳答题页 */
@@ -447,6 +503,52 @@ app.post('/wrongbook/:qid/mastered', auth.requireUser, (req, res) => {
   db.prepare('UPDATE wrong_book SET mastered = 1 WHERE user_id = ? AND question_id = ?')
     .run(req.user.id, toInt(req.params.qid, 0));
   res.redirect(303, '/wrongbook');
+});
+
+/**
+ * 错题重练：把还没攻克的错题按出错次数取前 20 道，临时组一张练习卷直接开答。
+ * 错题可能跨科目，先取错得最多的那个科目，避免一张卷子混着不同题库。
+ * 这类卷子带 kind=wrongbook，不出现在试卷列表和学习台「新卷」里。
+ */
+app.post('/wrongbook/redo', auth.requireUser, (req, res) => {
+  const rows = db.prepare(
+    `SELECT q.id, t.subject_id FROM wrong_book w
+       JOIN questions q ON q.id = w.question_id
+       JOIN topics t ON t.id = q.topic_id
+      WHERE w.user_id = ? AND w.mastered = 0
+      ORDER BY w.times DESC, w.last_wrong_at DESC`
+  ).all(req.user.id);
+  if (!rows.length) return back(res, '/wrongbook', '', '错题本里没有待攻克的题目');
+
+  const bySubject = new Map();
+  for (const r of rows) {
+    const sid = Number(r.subject_id);
+    if (!bySubject.has(sid)) bySubject.set(sid, []);
+    bySubject.get(sid).push(Number(r.id));
+  }
+  let subjectId = 0;
+  let ids = [];
+  for (const [sid, list] of bySubject) {
+    if (list.length > ids.length) { subjectId = sid; ids = list; }
+  }
+  ids = ids.slice(0, 20);
+
+  const d = new Date();
+  const stamp = `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')} `
+    + `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+  try {
+    const paperId = papers.createManualPaper({
+      title: `错题重练 · ${stamp}`,
+      subjectId,
+      questionIds: ids,
+      createdBy: req.user.id,
+      kind: 'wrongbook'
+    });
+    const attemptId = papers.startAttempt(req.user.id, paperId);
+    return res.redirect(303, '/attempt/' + attemptId);
+  } catch (e) {
+    return back(res, '/wrongbook', '', e.message || '组卷失败');
+  }
 });
 
 /** 超限时直接把错题本连同说明返回，不进 500 报错页 */
